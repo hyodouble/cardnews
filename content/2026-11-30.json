@@ -1,0 +1,100 @@
+{
+ "date": "2026-11-30",
+ "weekday": "월요일",
+ "topic": "Love Thermometer (사랑의 온도탑): Community Chest of Korea (사랑의열매) year-end campaign. Hope 2027 campaign Dec 1 2026 to Jan 31 2027 (62 days), target ₩465bn, +₩15bn (3.3%) on last year; 1°C per 1% = ₩4.65bn; towers in Gwanghwamun and all 17 provinces; launch Dec 1 2pm Gwanghwamun south. Hope 2026: target ₩450bn, day one ₩130bn, start 28.9°C, four financial groups ₩80bn on day one; final ₩512.4bn, 113.9°C, first time over ₩500bn. Tower since 1998 in front of Seoul City Hall. Salvation Army kettles first Dec 15 1928, Myeongdong and ~20 spots, ₩848.67 first year; QR giving now. 2027 allocation basic living support 48.1%. 2025 Social Survey: legacy giving intent 22.2%, lowest since 2011; Beautiful Foundation giving rate 57.1% (2025) vs 61.2% (2021).",
+ "title": "In Korea, Charity Has a Thermometer",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "STARTS DECEMBER 1.",
+   "headline": "In Korea, charity has **a giant thermometer**.",
+   "note": "The whole country watches it climb all winter."
+  },
+  {
+   "type": "content",
+   "headline": "A tower **in the square**",
+   "body": "Every December 1, a tall red thermometer goes up in Gwanghwamun Square in Seoul, and one in every province. It stays for 62 days, until January 31."
+  },
+  {
+   "type": "stat",
+   "stat": "1°C",
+   "headline": "for every **₩4.65 billion**",
+   "body": "This winter's goal is ₩465 billion. Each 1% raised pushes the red line up one degree. Hit the goal and it reads 100°C."
+  },
+  {
+   "type": "content",
+   "headline": "Last winter it **boiled over**",
+   "body": "The goal was ₩450 billion. The tower ended at 113.9°C with ₩512 billion, the first time the campaign ever passed ₩500 billion."
+  },
+  {
+   "type": "content",
+   "headline": "Day one is **for companies**",
+   "body": "Big firms and banks give at the launch, live on the news. Last year ₩130 billion came in on the first day, and the tower opened at 28.9°C."
+  },
+  {
+   "type": "content",
+   "headline": "A winter ritual **since 1998**",
+   "body": "The first tower stood in front of Seoul City Hall in 1998. Now the evening news reports the temperature, and a slow week makes headlines."
+  },
+  {
+   "type": "content",
+   "headline": "Plus the **red kettles**",
+   "body": "On the street, Salvation Army bell ringers stand by red kettles, a Korean habit since December 1928. Today many kettles take a QR code too."
+  },
+  {
+   "type": "content",
+   "headline": "Where the **money goes**",
+   "body": "Almost half, 48.1%, goes to basic living costs for low-income families. Donors can now pick a cause and a region online."
+  },
+  {
+   "type": "content",
+   "headline": "But **fewer people** give",
+   "body": "The share of Koreans who say they donated fell from 61% in 2021 to 57% in 2025. The tower keeps hitting 100, leaning on big gifts."
+  },
+  {
+   "type": "cta",
+   "headline": "Korea, explained **by a Korean.**",
+   "body": "Follow for the context behind the things Korea does.",
+   "button": "FOLLOW @whatshotkorea",
+   "layout": "Headline and button centered low.",
+   "graphic": "Gwanghwamun Square at winter dusk, blurred behind the text.",
+   "design_note": "Use the account's established CTA treatment and amber highlight."
+  }
+ ],
+ "caption": "In Korea, charity has a giant thermometer.\n\nFrom December 1, a red tower in Seoul's main square rises one degree for every 1% of the national goal. Last winter it ended at 113.9°C.\n\nDoes your country have a winter giving ritual like this?",
+ "hashtags": [
+  "#korea",
+  "#southkorea",
+  "#koreanculture",
+  "#koreanlife",
+  "#seoul",
+  "#gwanghwamun",
+  "#charity",
+  "#explainkorea",
+  "#whatshotkorea",
+  "#livinginkorea"
+ ],
+ "reply": "Visiting Seoul in December or January? The thermometer stands in Gwanghwamun Square, near Gwanghwamun Station on Line 5, and its digital board shows the current temperature. You'll also hear Salvation Army bells near Myeongdong and big stations, and many kettles take QR payments, so no cash needed.",
+ "fact_check": [
+  "1·2장: 희망2027나눔캠페인 2026-12-01~2027-01-31 62일, 광화문광장 포함 17개 시·도 온도탑, 출범식 12/1 14시 광화문 남측 (아시아경제·세계일보·문화일보 2026-11-24).",
+  "3장: 목표액 4650억(전년 대비 150억, 3.3%↑), 1%인 46억5000만원마다 1도 (같은 보도).",
+  "4장: 희망2026 목표 4500억, 최종 5124억·113.9도, 사상 첫 5000억 돌파 (검색 요약 속 기사 1건, 원문 재확인 권장).",
+  "5장: 희망2026 첫날 1300억, 시작 28.9도, 4대 금융그룹 800억 (더나은미래·헤럴드경제 2025-12-01).",
+  "6장: 1998년부터 서울시청 앞 온도탑 (2004년 보도 인용). 저녁 뉴스·헤드라인은 매년 '썰렁한 온도탑' 류 보도(서울신문 2017-12-29) 근거한 일반화.",
+  "7장: 구세군 자선냄비 1928-12-15 명동 등 첫 등장 (서울신문 2013-12-07), QR 기부 (머니투데이 2023-12-29).",
+  "8장: 2027 배분 기초생계지원 48.1%, 기부 분야·지역 직접 선택 디지털 모금 (경인매일·문화일보 2026-11).",
+  "9장: 아름다운재단 기빙코리아 기부 참여율 2021 61.2% → 2023 59.8% → 2025 57.1%. 개인 소액 감소+대기업 의존은 해석."
+ ],
+ "photo_prompts": {
+  "hook": "Realistic editorial photograph of a tall red thermometer-shaped charity tower standing in a wide city plaza in Seoul at winter dusk, mountains and modern buildings faintly behind, cold blue sky, warm lights, square 1:1, no text, no letters, no numbers, no logos, no people's faces, calm lower third for text overlay.",
+  "content2": "Realistic editorial photograph of a wide open stone plaza in central Seoul in early December, bare trees with warm string lights, a traditional palace gate faintly in the distance, square 1:1, no text, no letters, no numbers, no signs, no logos, no people, calm lower third for text overlay.",
+  "stat": "Realistic close-up editorial photograph of a glowing red liquid column inside a large glass thermometer tube against a dark winter evening sky, square 1:1, no text, no letters, no numbers, no scale marks, no logos, calm center for a large number overlay.",
+  "content4": "Realistic editorial photograph of a red thermometer charity tower lit brightly at night in a snowy city plaza, the red column filled to the very top, light snow falling, square 1:1, no text, no letters, no numbers, no logos, no people, calm lower third for text overlay.",
+  "content5": "Realistic editorial photograph of a large oversized ceremonial donation check board held up on a stage at an outdoor winter ceremony, seen from behind the crowd, blurred, square 1:1, no text, no letters, no numbers, no logos, no faces, calm lower third for text overlay.",
+  "content6": "Realistic editorial photograph of a grand historic city hall building in Seoul at winter night with warm lights and a decorated tree in front, square 1:1, no text, no letters, no numbers, no signs, no logos, no people, calm lower third for text overlay.",
+  "content7": "Realistic editorial photograph of a red charity kettle hanging from a red tripod stand on a busy Seoul shopping street at night in winter, a gloved hand ringing a small handbell beside it, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay.",
+  "content8": "Realistic editorial photograph of a volunteer's gloved hands carrying a box of rice and briquettes up a narrow hillside alley in Seoul in winter, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay.",
+  "content9": "Realistic editorial photograph of a single coin dropping into a red charity kettle on a quiet winter street, shallow depth of field, cold evening light, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay.",
+  "cta": "Realistic editorial photograph of Gwanghwamun Square in Seoul at winter dusk with warm lights, gently blurred, square 1:1, no text, no letters, no numbers, no signs, no logos, no people, calm center for text overlay."
+ }
+}
