@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-01",
+ "weekday": "화요일",
+ "topic": "Card installments (카드 할부): at Korean checkouts the cashier asks 일시불(pay at once) or how many months. Built into every credit card, no app. BOK 2024 payment survey: credit card 46.2% of payments by count, cash 15.9%. Splitting usually allowed from ₩50,000. Interest-free (무이자) 2-3 months common; 6-month interest-free disappeared early 2025. Installment fee rates 7.90-19.95% a year (Credit Finance Association), legal max 20%. Seven card firms earned ₩3.6 trillion installment fees in 2025 (+4.17%). Installment Transactions Act: ₩200,000+ and 3+ months, 7-day withdrawal right and right to refuse remaining payments (e.g. gym closes). Personal card installment balance ₩23.14 trillion Feb 2026, +5.0% yoy; small (<₩100k) installments rising.",
+ "title": "In Korea, the Cashier Asks How Many Months",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "PAY ONCE, OR SPLIT IT?",
+   "headline": "In Korea, the cashier asks **how many months**.",
+   "note": "Splitting a bill into monthly parts is a normal checkout question."
+  },
+  {
+   "type": "content",
+   "headline": "\"Ilsibul (일시불)?\"",
+   "body": "Hand over a credit card and staff ask: pay at once, or split it? You say \"three months\" and the card does the rest. No app, no loan form."
+  },
+  {
+   "type": "stat",
+   "stat": "46.2%",
+   "headline": "of payments are **by credit card**",
+   "body": "That's Korea's single most used way to pay, by number of payments. Cash is just 15.9%. So the split option is always one question away."
+  },
+  {
+   "type": "content",
+   "headline": "From **about ₩50,000**",
+   "body": "Most card firms let you split purchases of around ₩50,000 (about $35) or more. A new phone, a winter coat, even a big dinner."
+  },
+  {
+   "type": "content",
+   "headline": "Sometimes it's **interest-free**",
+   "body": "Stores and card firms often offer 2 to 3 months with no interest, called mu-ija (무이자). The longer 6-month deals mostly disappeared in early 2025."
+  },
+  {
+   "type": "content",
+   "headline": "Otherwise it **costs you**",
+   "body": "Regular installments charge about 8% to 20% a year, close to the legal cap of 20%. Card firms made ₩3.6 trillion from these fees in 2025."
+  },
+  {
+   "type": "content",
+   "headline": "No **separate app** needed",
+   "body": "In many countries, paying in parts means signing up for a \"buy now, pay later\" app. In Korea, it's a question at the register."
+  },
+  {
+   "type": "content",
+   "headline": "The law **has your back**",
+   "body": "Split ₩200,000 or more over 3+ months and you can cancel within 7 days. If the gym shuts down, you can refuse the payments still left."
+  },
+  {
+   "type": "content",
+   "headline": "Small bills, **big balance**",
+   "body": "Koreans owed ₩23 trillion in card installments in February 2026, up 5% in a year. More people now split even purchases under ₩100,000."
+  },
+  {
+   "type": "cta",
+   "headline": "Korea, explained **by a Korean.**",
+   "body": "Follow for the context behind the things Korea does.",
+   "button": "FOLLOW @whatshotkorea",
+   "layout": "Headline and button centered low.",
+   "graphic": "A Seoul shop counter with a card terminal, blurred behind the text.",
+   "design_note": "Use the account's established CTA treatment and amber highlight."
+  }
+ ],
+ "caption": "In Korea, the cashier asks how many months you want to split your credit card bill into.\n\nPay at once, or in 3, 6 or 12 monthly parts. It's built into every Korean credit card, no app needed, sometimes even interest-free.\n\nHow do people in your country pay for big things a little at a time?",
+ "hashtags": [
+  "#korea",
+  "#southkorea",
+  "#koreanculture",
+  "#koreanlife",
+  "#creditcard",
+  "#personalfinance",
+  "#seoul",
+  "#explainkorea",
+  "#whatshotkorea",
+  "#livinginkorea"
+ ],
+ "reply": "One trick Koreans share: if something costs ₩200,000 or more, split it over 3+ months even if you have the cash, at least while it's interest-free. That way the law lets you cancel within 7 days, and if the shop goes under you can stop the payments still left. What protection do you get when you pay in parts back home?",
+ "fact_check": [
+  "2장: 결제 때 '일시불로 하시겠어요?' 묻는 관행은 일반 경험. 앱·대출 신청 없음은 카드 기본 기능이라는 일반 설명.",
+  "3장: 한국은행 2024 지급수단 이용행태 조사(2025-03 발표) 건수 기준 신용카드 46.2%, 현금 15.9%.",
+  "4장: 할부는 5만원 이상 구매 때 가능 (한경 생글생글 2018-04 기사). 법령 근거는 못 찾음, 카드사 약관 관행. 그래서 'about ₩50,000', 'Most card firms'로 표현.",
+  "5장: 2024-10 부활한 6개월 무이자가 2025년 초 사라짐 (다음 2025-02-13 기사), 2~3개월·부분 무이자로 축소 (비즈팩트).",
+  "6장: 할부 수수료율 하단 7.90~10.00%, 상단 19.90~19.95%, 법정최고금리 20% (여신금융협회 인용 기사). 7개 전업카드사 2025 할부수수료 수익 3조6024억 (+4.17%, CEO스코어데일리).",
+  "7장: 해외 BNPL 비교는 일반화.",
+  "8장: 할부거래법 20만원 이상·3개월 이상, 7일 철회권, 항변권(남은 할부금 거절) (KB국민카드·신한카드 안내, 토스피드).",
+  "9장: 개인 신용카드 할부 잔액 2026-02 23조1424억, 전년 대비 5.00% 증가 (여신금융협회 집계, 비즈팩트). 10만원 이하 소액 할부 증가는 업계 전언."
+ ],
+ "photo_prompts": {
+  "hook": "Realistic editorial photograph of a hand holding a credit card over a small card payment terminal on a wooden shop counter in a cozy Seoul store, warm light, shallow depth of field, square 1:1, no text, no letters, no numbers, no logos, no faces, calm lower third for text overlay.",
+  "content2": "Realistic editorial photograph of a cashier's hands taking a credit card across a clean modern convenience store counter in Seoul, card terminal in front, soft evening light, square 1:1, no text, no letters, no numbers, no screens with writing, no logos, no faces, calm lower third for text overlay.",
+  "stat": "Realistic close-up editorial photograph of several plain credit cards fanned out on a dark slate surface, dramatic soft light, square 1:1, no text, no letters, no numbers, no logos, no card brand marks, calm center for a large number overlay.",
+  "content4": "Realistic editorial photograph of a new smartphone box and a folded winter coat on a shop counter next to a card payment terminal, warm store lighting, square 1:1, no text, no letters, no numbers, no logos, no faces, calm lower third for text overlay.",
+  "content5": "Realistic editorial photograph of a busy department store floor in Seoul in winter with warm lights and shopping bags, blurred shoppers seen from behind, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay.",
+  "content6": "Realistic editorial photograph of a paper monthly bill and a credit card on a kitchen table beside a calculator and a cup of tea, soft morning light, square 1:1, no readable text, no letters, no numbers, no logos, no faces, calm lower third for text overlay.",
+  "content7": "Realistic editorial photograph of a person's hand tapping a credit card on a payment terminal at a small Seoul cafe counter, coffee cups in background, shallow depth of field, square 1:1, no text, no letters, no numbers, no logos, no faces, calm lower third for text overlay.",
+  "content8": "Realistic editorial photograph of an empty, closed-down gym with rows of treadmills in dim light and a metal shutter half down, square 1:1, no text, no letters, no numbers, no signs, no logos, no people, calm lower third for text overlay.",
+  "content9": "Realistic editorial photograph of a pile of small shopping receipts and a credit card on a desk under a lamp at night, slightly messy, square 1:1, no readable text, no letters, no numbers, no logos, no faces, calm lower third for text overlay.",
+  "cta": "Realistic editorial photograph of a warmly lit small shop counter in Seoul at night with a card payment terminal, gently blurred, square 1:1, no text, no letters, no numbers, no signs, no logos, no people, calm center for text overlay."
+ }
+}
