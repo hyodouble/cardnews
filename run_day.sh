@@ -91,7 +91,7 @@ fi
 
 step "publishing"
 if [ "$yes" != 1 ]; then
-    read -r -p "Post '$title' to Instagram, Facebook and Threads? [y/N] " answer
+    read -r -p "Post '$title' to Instagram and Threads? [y/N] " answer
     if [ "$answer" != "y" ]; then
         echo "left unpublished. To post it later:  $PY publish_today.py $DATE"
         exit 0
@@ -108,4 +108,3 @@ else
     echo "Instagram can answer 403 and post anyway, so check before retrying:"
     echo "  $PY -c \"import os,post; post.load_env(); ig=os.environ['IG_USER_ID']; print(post.call(f'{post.GRAPH}/{ig}/media',{'fields':'id,timestamp','limit':'3','access_token':os.environ['PAGE_TOKEN']},'GET'))\""
 fi
-echo "Facebook's first comment does not go up through the API. Paste the 'reply' from $content by hand."

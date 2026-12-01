@@ -207,8 +207,7 @@ def main(argv):
     targets = [
         ("instagram", post_instagram, reply_graph,
          os.environ.get("IG_USER_ID"), page_token),
-        ("facebook", post_facebook, reply_graph,
-         os.environ.get("FB_PAGE_ID"), page_token),
+        # Facebook dropped 2026-12-01: no reach worth the run. post_facebook stays for a revert.
         ("threads", post_threads, reply_threads,
          os.environ.get("THREADS_USER_ID"), os.environ.get("THREADS_TOKEN")),
     ]

@@ -1,6 +1,6 @@
 # cardnews 작업 규칙
 
-하루 1편 카드뉴스를 Instagram·Threads·Facebook에 올리는 레포. 편 내용은 `content/<날짜>.json`, 렌더는 `make_cards.py`, 발행은 `run_day.sh`.
+하루 1편 카드뉴스를 Instagram·Threads에 올리는 레포. Facebook은 2026-12-01부터 올리지 않는다 (조회 없음, 사용자 결정). 편 내용은 `content/<날짜>.json`, 렌더는 `make_cards.py`, 발행은 `run_day.sh`.
 
 ## 주제
 - 새 편은 조사·작성 전에 주제 후보 2~3개를 한국어 한 줄씩 보여주고, 사용자가 고른 뒤에 진행한다. 혼자 정하고 검색부터 시작하지 않는다 (2026-11-12~).
