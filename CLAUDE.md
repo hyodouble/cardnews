@@ -29,9 +29,8 @@
 
 ## 역할 분담
 - Claude: 주제 내용과 사진 프롬프트(`content/<날짜>.json`, `photo_prompts`) 작성.
-- 이미지 생성·저장(`assets/<날짜>/<key>.png`)은 Codex 담당. 이후 Claude가 이미지를 검수(정사각형, 키와 슬라이드 일치)하고 `make_cards.py`로 렌더한다.
-- `codex exec`에는 이미지 도구가 없어 Mac Chrome의 Gemini를 쓴다. `assets/<날짜>/CODEX_TASK.md`를 쓰고 `codex exec -s workspace-write -C ~/cardnews "Follow assets/<날짜>/CODEX_TASK.md exactly." < /dev/null`을 백그라운드로 실행한다. `< /dev/null`이 없으면 stdin 대기로 멈춘다.
-- Codex 한도가 소진됐으면 Claude가 Chrome으로 직접 만든다.
+- 이미지 생성·저장(`assets/<날짜>/<key>.png`)은 Haiku 서브에이전트 `gemini-image-maker`(~/.claude/agents/)가 Chrome Gemini로 한다 (2026-12-01~, 토큰 절약). `Agent(subagent_type="gemini-image-maker", prompt="<날짜>")`로 부르고, 돌아온 `assets/<날짜>/sheet.png` 한 장으로 Claude가 검수(글씨·얼굴·키와 슬라이드 일치)한 뒤 `make_cards.py`로 렌더한다. 불량 키만 파일을 지우고 다시 부른다.
+- 서브에이전트가 Chrome 도구를 못 쓰거나 실패하면 Claude가 같은 절차로 직접 만든다. Codex는 Gemini 로그인 실패가 반복돼 쓰지 않는다.
 
 ## Source photos are not in the repo (2026-11-14)
 
