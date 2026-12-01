@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-02",
+ "weekday": "수요일",
+ "topic": "Hospital caregiving (간병) in Korea: in most wards nurses treat, but daily care (washing, feeding, toileting) falls to family sleeping on a guardian bed (보호자 침대) or a privately hired caregiver (간병인). Daily rate ₩120,000-140,000 (Seoul Caregivers Association via Newstomato). Households hiring one pay ₩3.7M a month on average (KIHASA via Daum report). Private caregiving spending about ₩10 trillion a year (SNU estimate), from ₩3.6T in 2008. Long-term care hospital caregivers: 60s 54%, under 40 1.0%, foreigners 46.4% (Segye 2025-07). Integrated nursing care service (간호·간병통합서비스) covers 86,443 beds, 34.4% participation (2025-06). Govt 2026-07-28: pilot insurance coverage of caregiving at about 500 long-term care hospitals from 2027 to 2030, patient share 100% to about 30%, about 85,000 patients.",
+ "title": "In Korea, the Hospital Bed Comes With a Bed for Family",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "WHO WASHES THE PATIENT?",
+   "headline": "In Korea, a hospital bed comes with **a bed for family**.",
+   "note": "A narrow folding bench beside the patient, for whoever stays the night."
+  },
+  {
+   "type": "content",
+   "headline": "Nurses treat, **family stays**",
+   "body": "In most Korean wards, nurses handle medicine and checks. Washing, feeding and trips to the toilet fall to family, who sleep on a narrow guardian bed (bohoja chimdae) next to the patient."
+  },
+  {
+   "type": "stat",
+   "stat": "₩130,000",
+   "headline": "a day for **a private caregiver**",
+   "body": "Families who can't stay hire a ganbyeongin (간병인), a paid caregiver who lives at the bedside. The going rate is about ₩120,000 to ₩140,000 (about $90) a day."
+  },
+  {
+   "type": "content",
+   "headline": "Insurance **doesn't cover it**",
+   "body": "National health insurance pays for the treatment, not the caregiver. Households that hire one spend about ₩3.7 million (about $2,500) a month on average."
+  },
+  {
+   "type": "content",
+   "headline": "**₩10 trillion** a year",
+   "body": "That's roughly what Koreans pay out of pocket for caregiving each year, by one Seoul National University estimate. In 2008 it was ₩3.6 trillion."
+  },
+  {
+   "type": "content",
+   "headline": "Who the **caregivers** are",
+   "body": "In long-term care hospitals, 54% of caregivers are in their 60s and only 1% are under 40. Almost half are foreigners, many of them Korean-Chinese."
+  },
+  {
+   "type": "content",
+   "headline": "The **no-guardian ward**",
+   "body": "Some wards let nurses and aides do all the care, covered by insurance, with no family overnight. But only about a third of eligible beds run this way."
+  },
+  {
+   "type": "content",
+   "headline": "Words for **the strain**",
+   "body": "Korean news now uses terms like ganbyeong siljik (losing your job to caregiving) and ganbyeong pasan (going broke from it)."
+  },
+  {
+   "type": "content",
+   "headline": "Help is **on the way**",
+   "body": "From 2027, the government plans to test insurance cover for caregivers in about 500 long-term care hospitals, cutting the patient's share from 100% to around 30%."
+  },
+  {
+   "type": "cta",
+   "headline": "Korea, explained **by a Korean.**",
+   "body": "Follow for the context behind the things Korea does.",
+   "button": "FOLLOW @whatshotkorea",
+   "layout": "Headline and button centered low.",
+   "graphic": "A quiet Korean hospital corridor at night, blurred behind the text.",
+   "design_note": "Use the account's established CTA treatment and amber highlight."
+  }
+ ],
+ "caption": "In Korea, a hospital bed often comes with a second, narrower bed beside it. It's for family.\n\nNurses give the treatment, but washing, feeding and the night shift fall to relatives, or to a caregiver paid about ₩130,000 a day out of pocket.\n\nWho looks after patients in hospital where you live?",
+ "hashtags": [
+  "#korea",
+  "#southkorea",
+  "#koreanculture",
+  "#koreanlife",
+  "#hospital",
+  "#caregiving",
+  "#healthcare",
+  "#explainkorea",
+  "#whatshotkorea",
+  "#livinginkorea"
+ ],
+ "reply": "If you're ever admitted in Korea, ask whether the hospital has a \"ganho-ganbyeong tonghap\" ward (간호간병통합병동). There, nurses and aides do the daily care, insurance covers most of it, and nobody has to sleep on the guardian bed. Beds there fill up fast, so ask on day one. How does it work in your country?",
+ "fact_check": [
+  "2장: 일반 병동에서 씻기기·식사·배변은 보호자 또는 간병인 몫, 보호자 침대 관행. 일반 경험·서울시 간호간병통합서비스 안내(보호자·간병인 상주와 대비).",
+  "3장: 간병인 일당 12만~14만원 (서울간병인협회 자료, 뉴스토마토). ₩130,000은 중간값, 달러는 약 90달러 환산.",
+  "4장: 간병비 건강보험 비급여, 본인부담 100% (2026-07-28 복지부 발표 기사). 간병인 고용 가구 월평균 370만원 (한국보건사회연구원 인용, 다음 간병 리포트).",
+  "5장: 사적 간병비 연 10조원 (서울대 연구팀 추정, MTN 2026-07-28), 2008년 3조6000억 (한국의료패널, 같은 계열 기사).",
+  "6장: 요양병원 간병인 60대 54%, 40대 미만 1.0%, 외국인 46.4% (세계일보 2025-07-06, 대한요양병원협회 조사). 중국동포 다수는 정성 보도.",
+  "7장: 간호·간병통합서비스 2025-06 기준 86,443병상, 병상 참여율 34.4% (연구실장 발표 인용 기사). '약 3분의 1'로 표현.",
+  "8장: 간병 실직·간병 파산 표현 (뉴시스 '간병 지옥' 기획 등).",
+  "9장: 2026-07-28 정부 발표, 요양병원 간병비 급여화 시범사업 2027 상반기~2030, 약 500곳, 본인부담 100%→30% 안팎 (머니투데이·다음). 일부 보도는 하반기, 그래서 'From 2027 ... plans to test'로 표현."
+ ],
+ "photo_prompts": {
+  "hook": "Realistic editorial photograph of a Korean hospital room at night, a patient bed with white sheets and beside it a narrow low folding guardian bench bed with a thin blanket, soft dim light, square 1:1, no text, no letters, no numbers, no logos, no faces, calm lower third for text overlay.",
+  "content2": "Realistic editorial photograph of a family member's hands holding an elderly patient's hand on a hospital bed blanket, IV line visible, soft warm light, square 1:1, no text, no letters, no numbers, no logos, no faces, calm lower third for text overlay.",
+  "stat": "Realistic editorial photograph of a quiet hospital room corner with a folded towel, a washbasin and a small stool beside a bed rail, dramatic soft light, square 1:1, no text, no letters, no numbers, no logos, no people, calm center for a large number overlay.",
+  "content4": "Realistic editorial photograph of a hospital bill envelope and a pile of Korean banknotes on a bedside table next to a paper cup, soft light, square 1:1, no readable text, no letters, no numbers, no logos, no faces, calm lower third for text overlay.",
+  "content5": "Realistic editorial photograph of a long bright hospital corridor in Seoul with rows of patient room doors and a wheelchair parked at the side, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay.",
+  "content6": "Realistic editorial photograph of an older woman caregiver in a plain apron seen from behind, gently pushing an elderly patient in a wheelchair down a hospital hallway, soft light, square 1:1, no text, no letters, no numbers, no logos, no faces, calm lower third for text overlay.",
+  "content7": "Realistic editorial photograph of a calm, tidy multi-bed hospital ward with a nurse in scrubs seen from behind checking an IV pole, no visitors, soft daylight, square 1:1, no text, no letters, no numbers, no logos, no faces, calm lower third for text overlay.",
+  "content8": "Realistic editorial photograph of a tired adult sitting on the edge of a narrow guardian bed in a dim hospital room at night, head lowered, seen from behind, square 1:1, no text, no letters, no numbers, no logos, no faces, calm lower third for text overlay.",
+  "content9": "Realistic editorial photograph of morning sunlight coming through a hospital window onto an empty made-up bed and a neatly folded guardian bench, hopeful mood, square 1:1, no text, no letters, no numbers, no logos, no people, calm lower third for text overlay.",
+  "cta": "Realistic editorial photograph of a quiet Korean hospital corridor at night with soft ceiling lights, gently blurred, square 1:1, no text, no letters, no numbers, no signs, no logos, no people, calm center for text overlay."
+ }
+}
