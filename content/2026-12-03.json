@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-03",
+  "weekday": "목요일",
+  "topic": "Lonely death (고독사, godoksa) in Korea: 3,924 in 2024, up 7.2% from 3,661 (MOHW 2024 survey, 2025-11-27); 81.7% men; men in 50s 26.2% + 60s 27.8%. Autopsy study 2017-2021: found on average 26.6 days after death, about half found by neighbors/landlords noticing smell (KIHASA journal). Special cleaning (특수청소) industry: studio quotes about ₩1M-3.5M (vendor guides). Unclaimed deaths 3,603 (2021) to 7,171 (2025), 74.9% had relatives who refused (MOHW data via Rep. Kwon Chil-seung). Milk safety-check program since 2003 (Oksu Central Church, Maeil sponsor), ~6,500 homes. Seoul 'Loneliness Hello 120' 24h line from 2025-04 (120 then 5), 33,000+ calls first year. 2021 Lonely Death Prevention Act.",
+  "title": "In Korea, There's a Job Cleaning the Homes of People Who Died Alone",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "WHO FINDS THEM?",
+      "headline": "In Korea, there's a job: **cleaning the homes of people who died alone**.",
+      "note": "The word for this kind of death is godoksa. The country now counts it every year."
+    },
+    {
+      "type": "content",
+      "headline": "**Godoksa**, a lonely death",
+      "body": "Godoksa (고독사) means someone living alone dies and is found only after time has passed. A 2021 law defined it and made the government count it."
+    },
+    {
+      "type": "stat",
+      "stat": "3,924",
+      "headline": "lonely deaths **in 2024**",
+      "body": "Up 7% from 3,661 the year before, according to the Ministry of Health and Welfare. That's more than ten a day."
+    },
+    {
+      "type": "content",
+      "headline": "Mostly **men in their 50s and 60s**",
+      "body": "About 82% were men. Men in their 50s and 60s alone made up more than half, often after losing a job, a marriage or contact with family."
+    },
+    {
+      "type": "content",
+      "headline": "Found **weeks later**",
+      "body": "One study of autopsy records found people were discovered on average 26.6 days after death. About half were found because a neighbor or landlord noticed the smell."
+    },
+    {
+      "type": "content",
+      "headline": "Then the **special cleaners** come",
+      "body": "Teams in protective suits remove the bedding, the flooring and everything that can't be saved. A small studio can cost ₩1 million to ₩3 million (about $700 to $2,000)."
+    },
+    {
+      "type": "content",
+      "headline": "Sometimes **no one claims the body**",
+      "body": "Unclaimed deaths doubled from 3,603 in 2021 to 7,171 in 2025. In 3 out of 4 cases there was family, but they refused or couldn't take the body."
+    },
+    {
+      "type": "content",
+      "headline": "**Milk** as a safety check",
+      "body": "Since 2003, a charity has delivered milk to elderly people living alone. If yesterday's carton is still at the door, the delivery worker calls the local community center."
+    },
+    {
+      "type": "content",
+      "headline": "A hotline **for loneliness**",
+      "body": "Since 2025, anyone in Seoul can dial 120 and press 5 to talk to someone, 24 hours a day. It took more than 33,000 calls in its first year."
+    },
+    {
+      "type": "cta",
+      "headline": "Korea, explained **by a Korean.**",
+      "body": "Follow for the context behind the things Korea does.",
+      "button": "FOLLOW @whatshotkorea",
+      "layout": "Headline and button centered low.",
+      "graphic": "A quiet Seoul apartment hallway at night with one warm lit door, gently blurred behind the text.",
+      "design_note": "Use the account's established CTA treatment and amber highlight."
+    }
+  ],
+  "caption": "In Korea, there's a job cleaning the homes of people who died alone.\n\nThe word is godoksa, a lonely death. 3,924 people in 2024, mostly men in their 50s and 60s, often found weeks later because a neighbor noticed the smell.\n\nIs there a word for this where you live?",
+  "hashtags": [
+    "#korea",
+    "#southkorea",
+    "#koreanlife",
+    "#koreansociety",
+    "#loneliness",
+    "#godoksa",
+    "#mentalhealth",
+    "#explainkorea",
+    "#whatshotkorea",
+    "#livinginkorea"
+  ],
+  "reply": "Japan has the same word: kodokushi. Korea borrowed the idea and now tracks it by law. A charity here uses milk deliveries as a daily check, and an unopened carton is the alarm. If someone in your life lives alone, maybe today's a good day to call them. Does your country do anything like this?",
+  "fact_check": [
+    "1·6장: 특수청소(고독사 현장 청소) 업체 존재, 원룸 견적 약 100만~350만원 (미소 등 업체 가이드, 숨고 도봉구 105만원 사례). 공식 통계 아님이라 '₩1M to ₩3M' 범위로.",
+    "2장: 고독사예방법 2021-04-01 시행, 정의와 실태조사 의무.",
+    "3장: 2024년 고독사 3,924명, 2023년 3,661명, +7.2% (보건복지부 2025-11-27 보도자료, 경향·뉴시스). 3924/366=10.7명/일.",
+    "4장: 남성 3,205명 81.7%, 50대 남성 26.2%·60대 남성 27.8% 합 54% (같은 발표). 실직·이혼·관계 단절 해석은 기사 해설.",
+    "5장: 법의부검 연구(2017~2021) 평균 26.6일, 악취로 이웃·관리인·임대인 발견 50.9% (한국보건사회연구원 보건사회연구 43권4호).",
+    "7장: 무연고 사망자 2021 3,603 → 2025 7,171, 연고자 인수 거부·기피 74.9% (복지부 자료, 권칠승 의원실, 스플/파이낸셜뉴스 2026-03).",
+    "8장: (사)어르신의 안부를 묻는 우유배달, 2003 옥수중앙교회 시작, 우유 남아 있으면 가족·주민센터 연락, 2026 약 6,511가구 (더팩트·머니투데이).",
+    "9장: 서울시 외로움안녕120, 2025-04-01 시작, 120 후 5번, 24시간, 1년간 3만3천여 건 (서울시 미디어허브)."
+  ],
+  "photo_prompts": {
+    "hook": "Realistic editorial photograph of a small empty Korean studio apartment, a bare mattress and taped-up cardboard boxes, a cleaner in a white protective suit seen from behind holding a box, cold window light, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay.",
+    "content2": "Realistic editorial photograph of a single pair of worn men's slippers by the door of a dim, quiet Korean one-room apartment, soft late afternoon light, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+    "stat": "Realistic editorial photograph of a Seoul apartment block at dusk with many windows, only a few lit, moody blue tones, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm center for a large number overlay.",
+    "content4": "Realistic editorial photograph of a middle-aged man in a plain jacket seen from behind, sitting alone on a bench by a small Seoul alley at evening, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay.",
+    "content5": "Realistic editorial photograph of a closed apartment door in a Korean building hallway with a pile of unopened mail and flyers on the floor in front of it, fluorescent light, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+    "content6": "Realistic editorial photograph of two cleaners in white protective suits and masks seen from behind carrying sealed bags out of a small apartment, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay.",
+    "content7": "Realistic editorial photograph of a simple funeral altar with white chrysanthemums and an empty plain frame, no mourners, quiet room, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+    "content8": "Realistic editorial photograph of a small white milk carton in a cloth delivery bag hanging on an old apartment door handle, morning light, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+    "content9": "Realistic editorial photograph of an older person's hand holding a smartphone to the ear by a window at night, warm lamp light, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay.",
+    "cta": "Realistic editorial photograph of a quiet Seoul apartment hallway at night with one warm lit door, gently blurred, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm center for text overlay."
+  }
+}
