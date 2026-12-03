@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-04",
+ "weekday": "금요일",
+ "topic": "Floor noise (cheungganso-eum) in Korean apartments: 65.8% of homes are apartments (2025 housing census); direct impact noise limit 39 dB day / 34 dB night (1-minute Leq), tightened 4 dB in Jan 2023; Neighbor Noise Center about 33,000 phone consultations a year (33,027 in 2024), only 88 measured cases over the limit in 2024; woofer revenge treated as stalking (Daejeon District Court appeal, Jan 2024, 6 months suspended); violent crimes tied to floor noise 11 (2016) to 110 (2021) in court rulings (CCEJ/KBS); post-construction floor noise check since Aug 2022.",
+ "title": "In Korea, Your Neighbor's Footsteps Have a Legal Limit",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "WHO'S STOMPING UPSTAIRS?",
+   "headline": "In Korea, your upstairs neighbor's **footsteps have a legal limit**.",
+   "note": "It's called cheungganso-eum, noise between floors. The government measures it in decibels."
+  },
+  {
+   "type": "content",
+   "headline": "Two in three homes **are apartments**",
+   "body": "About 66% of Korean homes are apartments. Your ceiling is someone else's floor, and the top complaint isn't music. It's footsteps."
+  },
+  {
+   "type": "stat",
+   "stat": "39 dB",
+   "headline": "the daytime limit **for footsteps**",
+   "body": "Averaged over one minute. At night it drops to 34 dB, quieter than a library. Both limits were lowered by 4 dB in 2023."
+  },
+  {
+   "type": "content",
+   "headline": "There's a **government hotline**",
+   "body": "A national neighbor noise center takes about 33,000 calls a year. Staff can visit, sit in the downstairs home and measure the noise."
+  },
+  {
+   "type": "content",
+   "headline": "But it's **rarely over the line**",
+   "body": "In 2024, only 88 measured cases went over the legal limit. Most of the noise that keeps people awake is technically allowed."
+  },
+  {
+   "type": "content",
+   "headline": "So some people **fight back**",
+   "body": "Some mount woofer speakers on their ceiling to blast the people upstairs. In 2024 a Korean court gave one man 6 months, suspended, treating it as stalking."
+  },
+  {
+   "type": "content",
+   "headline": "Some fights **turn violent**",
+   "body": "A review of court rulings found violent crimes linked to floor noise, from assault to arson and murder, rose from 11 in 2016 to 110 in 2021."
+  },
+  {
+   "type": "content",
+   "headline": "So Koreans **walk softly**",
+   "body": "Thick play mats for kids, slippers indoors, notes in the elevator. Heavy walkers even get a nickname: balmangchi, the heel hammer."
+  },
+  {
+   "type": "content",
+   "headline": "New buildings **get tested**",
+   "body": "Since 2022, new apartments are checked for floor noise after they're built, before anyone moves in. Builders that fail can be told to fix the floors."
+  },
+  {
+   "type": "cta",
+   "headline": "Korea, explained **by a Korean.**",
+   "body": "Follow for the context behind the things Korea does.",
+   "button": "FOLLOW @whatshotkorea",
+   "layout": "Headline and button centered low.",
+   "graphic": "A quiet Korean apartment tower at night with rows of lit windows, gently blurred behind the text.",
+   "design_note": "Use the account's established CTA treatment and amber highlight."
+  }
+ ],
+ "caption": "In Korea, your upstairs neighbor's footsteps have a legal limit.\n\n39 dB by day, 34 dB at night. There's a government hotline, people who measure the noise from your living room, and courts that call revenge speakers stalking.\n\nHow loud is your upstairs neighbor?",
+ "hashtags": [
+  "#korea",
+  "#southkorea",
+  "#koreanlife",
+  "#koreanapartment",
+  "#apartmentlife",
+  "#neighbors",
+  "#noise",
+  "#explainkorea",
+  "#whatshotkorea",
+  "#livinginkorea"
+ ],
+ "reply": "One habit here: when a family with small kids moves in, they often leave fruit or a snack at the downstairs door with a note saying sorry in advance. It buys a lot of patience. Does anyone do that where you live?",
+ "fact_check": [
+  "2장: 아파트 비중 65.8% (2025 인구주택총조사, 2026-07 발표, 뉴스1).",
+  "3장: 직접충격소음 1분 등가 주간 39dB·야간 34dB, 2023-01 시행 4dB 강화 (환경부, YTN·뉴시스). 도서관 약 40dB는 통상 비교값.",
+  "4장: 이웃사이센터 1단계 전화상담 2024년 33,027건, 2025년 약 3.3만 건 (기사 인용). 방문상담·현장측정 단계 있음.",
+  "5장: 현장 측정 기준 초과 2021 41, 2022 64, 2023 77, 2024 88건 (뉴시스 2025-10-22).",
+  "6장: 우퍼 보복소음 대전지법 항소심 2024-01 남편 징역 6월 집유 2년, 스토킹처벌법 (서울신문·YTN).",
+  "7장: 층간소음 관련 5대 강력범죄 2016 11건 → 2021 110건, 경실련 판결문 분석(KBS 제공). 경찰 공식 통계 아님.",
+  "8장: 발망치·매트·슬리퍼·엘리베이터 쪽지는 생활 관행 (통계 아님).",
+  "9장: 층간소음 사후확인제 2022-08 시행, 미달 시 보완시공 권고(2023-12 국토부가 준공 보류까지 강화 방안 발표). 강화 시행 여부 미확인이라 '고치라고 할 수 있다'까지만."
+ ],
+ "photo_prompts": {
+  "hook": "Realistic editorial photograph looking up at the white ceiling of a dim Korean apartment living room at night, a ceiling light off, a person lying on a sofa seen from behind with a hand over their forehead, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay.",
+  "content2": "Realistic editorial photograph of rows of identical high-rise Korean apartment towers in a large complex, daytime, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+  "stat": "Realistic editorial photograph of a handheld sound level meter on a living room table in a Korean apartment, soft evening light, the display blank and dark, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm center for a large number overlay.",
+  "content4": "Realistic editorial photograph of a technician in a plain work jacket seen from behind setting up a sound measuring device on a tripod in a Korean apartment living room, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay.",
+  "content5": "Realistic editorial photograph of a person sitting up in bed at night in a dark Korean apartment bedroom, seen from behind, looking up at the ceiling, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay.",
+  "content6": "Realistic editorial photograph of a black subwoofer speaker mounted upside down against a white living room ceiling, wires hanging, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+  "content7": "Realistic editorial photograph of an empty Korean apartment stairwell at night with a single fluorescent light and a closed metal door, tense mood, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+  "content8": "Realistic editorial photograph of a thick soft play mat covering a Korean apartment living room floor with a pair of indoor slippers and a few toys, warm light, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+  "content9": "Realistic editorial photograph of an unfinished new apartment room with bare concrete floor and a tapping machine for floor impact testing in the middle, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+  "cta": "Realistic editorial photograph of a quiet Korean apartment tower at night with rows of warm lit windows, gently blurred, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm center for text overlay."
+ }
+}
