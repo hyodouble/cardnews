@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-05",
+ "weekday": "토요일",
+ "topic": "Section speed enforcement (gugan dansok) in Korea: cameras at the start and end of a stretch compute average speed; first section Dec 26, 2007, Yeongdong Expressway Dundae Tunnel, 7.4 km; unmanned enforcement cameras 30,248 at end of April 2026 (8,982 at end of 2019), about one per 3.95 km of road; camera fines about ₩1.31 trillion in 2025; start point, end point and average all measured, only the largest violation fined (2025 guideline); Jungnyeong Tunnel 2017: 9,009 of 13,722 tickets at start/end points; rear-facing cameras 31 (2023) to 691 (Aug 2025); Korea Transport Institute June 2025: crashes about 50% lower than comparison roads; passenger car fine ₩40,000 for up to 20 km/h over.",
+ "title": "In Korea, the Speed Camera Times You for Miles",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "SLOWED DOWN FOR THE CAMERA?",
+   "headline": "In Korea, a speed camera **times you for miles**.",
+   "note": "It's called gugan dansok, section enforcement. Braking at the camera doesn't save you."
+  },
+  {
+   "type": "content",
+   "headline": "Two cameras, **one stopwatch**",
+   "body": "One camera reads your plate at the start of a stretch, another at the end. Divide the distance by your time, and that's your average speed."
+  },
+  {
+   "type": "stat",
+   "stat": "30,248",
+   "headline": "traffic cameras **on Korean roads**",
+   "body": "That's about one every 4 km. At the end of 2019 there were fewer than 9,000. Camera fines brought in about ₩1.3 trillion in 2025."
+  },
+  {
+   "type": "content",
+   "headline": "It started **in a tunnel**",
+   "body": "The first section opened in December 2007: 7.4 km through a mountain tunnel on the road to Gangneung. Tunnels and long bridges are still favorite spots."
+  },
+  {
+   "type": "content",
+   "headline": "Your GPS **warns you first**",
+   "body": "Korean navigation apps announce every camera out loud and show your running average inside a section. Nobody can say they didn't know."
+  },
+  {
+   "type": "content",
+   "headline": "It has **three chances** to catch you",
+   "body": "Your speed at the start, at the end, and the average in between. At one tunnel, two in three tickets came from the start or end camera, not the average."
+  },
+  {
+   "type": "content",
+   "headline": "Braking and speeding **has a name**",
+   "body": "Slowing only at the camera and flooring it after is called kangaroo driving. So Korea added rear-facing cameras: 31 in 2023, 691 by August 2025."
+  },
+  {
+   "type": "content",
+   "headline": "The fine **starts at ₩40,000**",
+   "body": "About $30 for a car going up to 20 km/h over. It goes to the car's owner, with no license points, and only the worst of the three readings counts."
+  },
+  {
+   "type": "content",
+   "headline": "And it **seems to work**",
+   "body": "A 2025 Korea Transport Institute study found about half as many crashes on enforced sections as on similar roads without them."
+  },
+  {
+   "type": "cta",
+   "headline": "Korea, explained **by a Korean.**",
+   "body": "Follow for the context behind the things Korea does.",
+   "button": "FOLLOW @whatshotkorea",
+   "layout": "Headline and button centered low.",
+   "graphic": "A Korean expressway at dusk with light trails, gently blurred behind the text.",
+   "design_note": "Use the account's established CTA treatment and amber highlight."
+  }
+ ],
+ "caption": "In Korea, a speed camera can time you for miles.\n\nOne camera at the start, one at the end, and your average speed in between. Your GPS warns you, and there are still more than 30,000 cameras on the road.\n\nDoes your country use average speed cameras?",
+ "hashtags": [
+  "#korea",
+  "#southkorea",
+  "#koreanlife",
+  "#drivinginkorea",
+  "#roadtrip",
+  "#speedcamera",
+  "#koreatravel",
+  "#explainkorea",
+  "#whatshotkorea",
+  "#livinginkorea"
+ ],
+ "reply": "Small detail: on a long Korean highway trip, the navigation voice talks almost nonstop. Camera ahead, section starts, your average is fine, section ends. Some drivers say it's the most talkative passenger they've had. Do apps announce cameras where you live, or is that banned?",
+ "fact_check": [
+  "2장: 구간단속 원리 시점·종점 번호판 인식 후 평균속도 산출 (경찰청 설명, 언론 다수).",
+  "3장: 무인단속장비 2026-04 말 30,248대, 2019 말 8,982대, 도로 3.95km당 1대, 2025년 교통과태료 약 1조3,122억원 (매일경제 2026-06-22, 경찰청 자료).",
+  "4장: 2007-12-26 영동고속도로 둔내터널 강릉방면 7.4km 첫 도입 (학술논문 인용 경찰청 자료).",
+  "5장: 내비 단속 안내·구간 평균속도 표시는 티맵·카카오내비 기능 (생활 관행, 통계 아님).",
+  "6장: 시점·종점·평균 3중 측정, 죽령터널 2017년 13,722건 중 9,009건(65.7%) 시·종점 (매일신문 2026-09-24).",
+  "7장: 캥거루 운전 용어, 후면 단속장비 2023 31대→2024 294대→2025-08 691대 (경찰청 자료 인용 보도).",
+  "8장: 승용차 20km/h 이하 과태료 4만원, 무인단속 과태료는 소유주 부과·벌점 없음, 초과폭 가장 큰 1건만 부과 (경찰청 교통단속처리지침 2025-09, 매일신문). $30은 환산 근사.",
+  "9장: 한국교통연구원 2025-06 분석, 비교군 대비 사고 49.97% 감소 (매일신문 인용). 원문 미확인이라 'seems to'."
+ ],
+ "photo_prompts": {
+  "hook": "Realistic editorial photograph of a Korean expressway at dusk seen from the driver's seat, a gantry with speed cameras ahead over the lanes, red tail lights, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay.",
+  "content2": "Realistic editorial photograph of a gray overhead camera gantry spanning a multi-lane Korean expressway, daytime, light traffic, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+  "stat": "Realistic editorial photograph of a single roadside speed camera on a pole beside a Korean city road at blue hour, soft blurred car lights, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm center for a large number overlay.",
+  "content4": "Realistic editorial photograph inside a long Korean highway tunnel with orange lights and a camera mounted on the tunnel wall, cars far ahead, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+  "content5": "Realistic editorial photograph of a smartphone in a dashboard mount showing a blurred navigation map with no readable text, car driving on a highway at night, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay.",
+  "content6": "Realistic editorial photograph of a long straight Korean expressway curving into mountains, two camera gantries visible far apart, aerial view, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+  "content7": "Realistic editorial photograph of the rear of a motorcycle and a car driving away on a Korean city road, a camera pole behind them, motion blur, square 1:1, no text, no letters, no numbers, no license plates, no signs, no logos, no faces, calm lower third for text overlay.",
+  "content8": "Realistic editorial photograph of a white envelope and a cup of coffee on a car's passenger seat, soft morning light, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+  "content9": "Realistic editorial photograph of a calm Korean expressway with evenly spaced cars moving at steady speed through green hills, daytime, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+  "cta": "Realistic editorial photograph of a Korean expressway at dusk with long light trails, gently blurred, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm center for text overlay."
+ }
+}
