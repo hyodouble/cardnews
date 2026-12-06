@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-07",
+ "weekday": "월요일",
+ "topic": "Korea's casinos: 18 operating casinos, 17 foreigner-only (passport check at the door; 8 on Jeju), only Kangwon Land open to Korean citizens. Kangwon Land opened 2000-10-28 in Gohan, Jeongseon, a dying coal-mining town, under the 1995 Special Act on abandoned mine areas; main casino 2003. Rules: entry tax ₩9,000 in cash since 2016 (₩5,000 at opening), foreigners exempt; visits counted by calendar date, more than 15 days a month for 2 straight months triggers an entry ban; family can request an entry ban (1 year, 3 years, permanent), temporary 10-day ban on email/fax since 2022; annual sales cap and per-bet cap. Koreans gambling in legal casinos abroad can still be punished under Criminal Code Art. 3 (nationality principle) and Art. 246, except a 'temporary amusement' exception. 2025 total casino gaming revenue about ₩3.7 trillion; foreigner-only casinos ₩2.26 trillion.",
+ "title": "Korea Has 18 Casinos. Koreans Can Enter One.",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "PASSPORT, PLEASE.",
+   "headline": "Korea has 18 casinos. **Koreans can enter one.**",
+   "note": "The rest are for foreigners only."
+  },
+  {
+   "type": "content",
+   "headline": "**Foreigners only** at the door",
+   "body": "Casinos in Seoul, Busan, Incheon and eight on Jeju check your passport at the entrance. A Korean ID gets you turned away."
+  },
+  {
+   "type": "content",
+   "headline": "The one exception is **in the mountains**",
+   "body": "Kangwon Land sits in Jeongseon, three hours from Seoul. It is the only casino where Korean citizens can legally play."
+  },
+  {
+   "type": "content",
+   "headline": "Built to **save a coal town**",
+   "body": "When the coal mines closed, the towns emptied out. A 1995 law let one casino open there as a replacement industry. It opened in 2000."
+  },
+  {
+   "type": "stat",
+   "stat": "15 days",
+   "headline": "a month, **at most**",
+   "body": "Visits are counted by date, not hours. Go more than 15 days a month for two months in a row and you are banned for a while."
+  },
+  {
+   "type": "content",
+   "headline": "You **pay to walk in**",
+   "body": "Koreans pay a ₩9,000 entry tax, about $6, in cash only. Foreigners don't pay it."
+  },
+  {
+   "type": "content",
+   "headline": "Your **family can ban you**",
+   "body": "A spouse or parent can ask the casino to keep you out for one year, three years, or for good. One email starts a 10-day ban right away."
+  },
+  {
+   "type": "content",
+   "headline": "Vegas **doesn't count**",
+   "body": "Korean law follows its citizens abroad. Gambling in a legal casino in Macau or Las Vegas can still be prosecuted at home, unless it was just a little fun."
+  },
+  {
+   "type": "content",
+   "headline": "Still, the money **is big**",
+   "body": "Korea's casinos made about ₩3.7 trillion in 2025, roughly $2.6 billion. Over 60% came from the casinos Koreans can't enter."
+  },
+  {
+   "type": "cta",
+   "headline": "Korea, explained **by a Korean.**",
+   "body": "Follow for the context behind the things Korea does.",
+   "button": "FOLLOW @whatshotkorea",
+   "layout": "Headline and button centered low.",
+   "graphic": "Soft blurred casino lights in warm gold and red behind the text.",
+   "design_note": "Use the account's established CTA treatment and amber highlight."
+  }
+ ],
+ "caption": "Korea has 18 casinos, and Korean citizens are allowed into exactly one.\n\nThe others check passports at the door. The one that lets Koreans in was built in an old coal town, charges an entry tax, counts how many days you come, and lets your family ban you.\n\nWho is allowed into casinos where you live?",
+ "hashtags": [
+  "#korea",
+  "#southkorea",
+  "#koreanlife",
+  "#casino",
+  "#kangwonland",
+  "#koreanlaw",
+  "#koreatravel",
+  "#explainkorea",
+  "#whatshotkorea",
+  "#livinginkorea"
+ ],
+ "reply": "Gambling is mostly illegal for Koreans, but not all of it. Horse racing, bike racing, boat racing, the lottery and sports betting are legal because the government runs or licenses them. So a Korean can bet on a horse in Seoul on Sunday, but can't sit at a blackjack table one subway stop away. Does your country draw the line somewhere similar?",
+ "fact_check": [
+  "1·2장: 운영 중 카지노 18곳(강원랜드 포함), 외국인 전용 17곳 (문체부 2025 총게임수익 발표, 국가도박관리위원회 자료 인용 보도). 제주 외국인 전용 8곳 (제주도 2025 매출 발표). 내국인 출입 불가는 관광진흥법 제28조.",
+  "3·4장: 강원랜드 정선군 고한읍 폐광지대, 1995 폐광지역개발지원에 관한 특별법, 2000-10-28 스몰카지노 개장, 2003-04 메인카지노 (서울신문·경향신문). '서울에서 3시간'은 차량 기준 근사.",
+  "5장: 출입일수는 날짜로 집계, 월 15일 초과 2개월 연속 시 일정 기간 출입 정지 (뉴시스 2023, 2026 보도). 'for a while'로 기간 단정 피함.",
+  "6장: 입장세 9,000원(개별소비세 6,300·교육세 1,890·부가세 810), 2016-01-01부터, 현금만, 외국인·해외이주자 면제 (비즈한국). $6은 환산 근사.",
+  "7장: 가족요청 출입제한 1년·3년·영구, 2022-01-01부터 이메일·팩스 신청 즉시 10일 임시 제한 (파이낸셜뉴스·한국경제 2021-12-22).",
+  "8장: 형법 제3조 내국인 국외범, 제246조 도박죄, 단서 '일시 오락' 예외, 대법원 2002도2518 (로톡·법률신문).",
+  "9장: 2025 국내 카지노 총게임수익 약 3조7천억원, 외국인 전용 2조2,600억원 = 약 61% (문체부·국가도박관리위원회 인용 보도). $2.6B 환산 근사.",
+  "댓글: 합법 사행산업 경마·경륜·경정·복권·체육진흥투표권(사행산업통합감독위원회 소관)."
+ ],
+ "photo_prompts": {
+  "hook": "Realistic editorial photograph of an empty casino floor with rows of green felt gaming tables and warm golden ceiling lights, softly blurred, moody, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+  "content2": "Realistic editorial photograph close up of a hand holding a closed dark blue passport at a hotel style reception counter, warm casino lights blurred behind, square 1:1, no text on the passport, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay.",
+  "content3": "Realistic editorial photograph of a large modern resort building on a forested mountain ridge in Gangwon Korea, steep green mountains around, late afternoon light, seen from far away, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+  "content4": "Realistic editorial photograph of an old abandoned coal mine entrance in a Korean mountain valley, rusty rail tracks leading into a dark tunnel, black coal dust on the ground, overcast sky, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+  "stat": "Realistic editorial photograph of a plain paper wall calendar with empty blank squares and no printed numbers, a few squares crossed out with a red pen, dim warm light, square 1:1, no text, no letters, no numbers, no logos, no faces, no people, calm center for a large number overlay.",
+  "content6": "Realistic editorial photograph of a few folded Korean won paper banknotes in a hand at a small glass ticket window, warm light, shallow depth of field, square 1:1, no readable text, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay.",
+  "content7": "Realistic editorial photograph of a closed heavy glass door with golden handles at a casino entrance, seen from outside at night, warm light inside softly blurred, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+  "content8": "Realistic editorial photograph of a bright desert city skyline at night full of glowing resort towers, seen from far away, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+  "content9": "Realistic editorial photograph of stacks of colorful casino chips on green felt, shallow depth of field, warm light, square 1:1, no text, no letters, no numbers, no printed values, no logos, no faces, no people, calm lower third for text overlay.",
+  "cta": "Realistic editorial photograph of soft blurred casino lights in warm gold and red, bokeh, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm center for text overlay."
+ }
+}
