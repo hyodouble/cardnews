@@ -27,8 +27,8 @@
   },
   {
    "type": "stat",
-   "stat": "15 days",
-   "headline": "a month, **at most**",
+   "stat": "15",
+   "headline": "days a month, **at most**",
    "body": "Visits are counted by date, not hours. Go more than 15 days a month for two months in a row and you are banned for a while."
   },
   {
