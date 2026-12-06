@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-08",
+ "weekday": "화요일",
+ "topic": "Drinking in public in Korea is legal by default: no national open-container law. Han River park picnics with delivered chicken and beer; convenience stores sell alcohol 24 hours with outdoor tables. Since 2021-06-30 (National Health Promotion Act Art. 8-4, amended 2020-12-29) local governments may designate no-drinking zones by ordinance, fine up to ₩100,000. Examples: Busan Millak waterfront park (July 2023), Geumcheon-gu 3 parks (2025-05-26, fines from 2025-08-01), Tapgol Park (2025-11-20, fines from 2026). Seoul floated a Han River ban in 2021 and did not go ahead. What is punished is drunken disturbance: Minor Offenses Act Art. 3, up to ₩100,000; at a government office or police station up to ₩600,000.",
+ "title": "In Korea, You Can Drink in the Park",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "OPEN CONTAINER? GO AHEAD.",
+   "headline": "In Korea, you can **drink in the park.**",
+   "note": "Beer by the river is legal. Only a few spots say no."
+  },
+  {
+   "type": "content",
+   "headline": "No **open-container law**",
+   "body": "Korea has no national rule against drinking outdoors. A beer on a park bench, on the street or at the beach is legal by default."
+  },
+  {
+   "type": "content",
+   "headline": "The **Han River picnic**",
+   "body": "On summer nights, Seoul's riverside parks fill with people on mats with fried chicken and beer, delivered right to the grass."
+  },
+  {
+   "type": "content",
+   "headline": "Beer **at 3 a.m.**",
+   "body": "Convenience stores sell beer and soju around the clock. Many put plastic tables outside, and people drink right there."
+  },
+  {
+   "type": "stat",
+   "stat": "2021",
+   "headline": "the year **towns got a say**",
+   "body": "A health law change let cities mark no-drinking zones by local rule. Drink there and the fine is up to ₩100,000, about $70."
+  },
+  {
+   "type": "content",
+   "headline": "Playgrounds **come first**",
+   "body": "Most zones are children's parks and small neighborhood parks. One Seoul district made three parks alcohol-free in 2025."
+  },
+  {
+   "type": "content",
+   "headline": "Even a **famous old park**",
+   "body": "Tapgol Park in central Seoul, where older men have gathered for decades, became a no-drinking zone in November 2025."
+  },
+  {
+   "type": "content",
+   "headline": "Being **drunk** is the problem",
+   "body": "What police fine is a drunk scene, like shouting or fighting in public: up to ₩100,000. Do it inside a police station and it's up to ₩600,000."
+  },
+  {
+   "type": "content",
+   "headline": "The river **stays open**",
+   "body": "Seoul floated a Han River drinking ban in 2021 and backed off. Busan did ban it at one seaside park in 2023."
+  },
+  {
+   "type": "cta",
+   "headline": "Korea, explained **by a Korean.**",
+   "body": "Follow for the context behind the things Korea does.",
+   "button": "FOLLOW @whatshotkorea",
+   "layout": "Headline and button centered low.",
+   "graphic": "A riverside park at night with city lights reflecting on the water, gently blurred behind the text.",
+   "design_note": "Use the account's established CTA treatment and amber highlight."
+  }
+ ],
+ "caption": "In Korea, opening a beer in a public park is legal.\n\nThere is no national open-container law. Towns can mark no-drinking zones, mostly playgrounds and small parks, but the Han River is still a picnic spot with chicken and beer.\n\nCan you drink in a park where you live?",
+ "hashtags": [
+  "#korea",
+  "#southkorea",
+  "#koreanlife",
+  "#hanriver",
+  "#chimaek",
+  "#soju",
+  "#koreatravel",
+  "#explainkorea",
+  "#whatshotkorea",
+  "#livinginkorea"
+ ],
+ "reply": "Korea is strict about drunk driving but relaxed about drinking outside. A police checkpoint can stop every car on the road, while a few blocks away people drink beer on the grass by the river and nobody blinks. The line is drawn at the behavior, not the bottle. Where you live, is the bottle itself the problem?",
+ "fact_check": [
+  "1·2장: 국가 단위 공공장소 음주 금지법 없음. 금주구역은 지자체 조례로만 지정 (국민건강증진법 제8조의4, 2020-12-29 개정·2021-06-30 시행).",
+  "3장: 한강공원 치맥·배달존 (서울시 미디어허브 2021 한강공원 금주 설명자료).",
+  "4장: 편의점 주류 판매 시간 제한 없음, 외부 테이블 음주 흔함 (일반 관행).",
+  "5장: 과태료 10만원 이하, 금액은 조례마다 다름 (중랑구 5만, 금천구 10만). $70 환산 근사.",
+  "6장: 금천구 2025-05-26 공원 3곳 금주공원 지정, 8-1부터 과태료 (아시아경제 2025-05-26). 대구 수성구 62곳, 북구 어린이공원 8곳 (매일신문 2024-01-24).",
+  "7장: 탑골공원 2025-11-20 금주구역 지정, 2026년부터 단속 (서울신문 2025-12-01).",
+  "8장: 경범죄처벌법 제3조 제1항 음주소란 10만원 이하 벌금·구류·과료, 제3조 제3항 관공서 주취소란 60만원 이하. 경찰서는 관공서에 포함.",
+  "9장: 서울시 2021년 한강공원 금주 검토, 시민 절반 이상 한강 음주 반대였지만 '당장 금지 안해' (서울신문 2021-09-02), 2024년에도 진척 없음 (YTN 2024-01-05). 부산 수영구 민락수변공원 2023-07 금주구역 지정."
+ ],
+ "photo_prompts": {
+  "hook": "Realistic editorial photograph of a picnic mat on grass by a wide river at dusk in Seoul, an open box of fried chicken and two cans of beer with no labels, city bridge lights softly blurred in the background, square 1:1, no text, no letters, no numbers, no signs, no logos, no labels, no faces, calm lower third for text overlay.",
+  "content2": "Realistic editorial photograph of a single unlabeled beer can resting on a wooden park bench in a Korean city park in the evening, trees and apartment buildings softly blurred behind, square 1:1, no text, no letters, no numbers, no signs, no logos, no labels, no faces, no people, calm lower third for text overlay.",
+  "content3": "Realistic editorial photograph of a crowded riverside lawn in Seoul on a summer night, many small groups sitting on picnic mats seen from behind at a distance, a long lit bridge over the river, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces visible, calm lower third for text overlay.",
+  "stat": "Realistic editorial photograph of an empty green glass bottle with no label and a small clear glass on a plain outdoor plastic table at night, warm street light, square 1:1, no text, no letters, no numbers, no labels, no logos, no faces, no people, calm center for a large number overlay.",
+  "content4": "Realistic editorial photograph of a Korean convenience store at night seen from the sidewalk, bright interior light, two plastic tables with chairs and a parasol outside, a few unlabeled beer cans on a table, square 1:1, no text, no letters, no numbers, no signs, no logos, no labels, no faces, no people, calm lower third for text overlay.",
+  "content6": "Realistic editorial photograph of a small empty children's playground in a Korean apartment complex in daylight, colorful slide and swings, trees around, rubber ground surface in the foreground, photo fills the entire square frame edge to edge, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, quiet foreground in the lower third.",
+  "content7": "Realistic editorial photograph of a traditional Korean stone pagoda and old wooden gate in a small city park in Seoul, autumn trees, elderly people seen from behind sitting on benches far away, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces visible, calm lower third for text overlay.",
+  "content8": "Realistic editorial photograph of a Korean police patrol car parked on a city street at night with red and blue lights glowing, wet pavement reflecting the lights, square 1:1, no text, no letters, no numbers, no signs, no logos, no license plates, no faces, no people, calm lower third for text overlay.",
+  "content9": "Realistic editorial photograph of a seaside promenade park in Busan at night with a large lit suspension bridge over the sea in the background, empty benches along the water, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+  "cta": "Realistic editorial photograph of a riverside park in Seoul at night with city lights reflecting on the calm river water, gently blurred, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm center for text overlay."
+ }
+}
