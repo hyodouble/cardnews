@@ -215,7 +215,7 @@ def render_content(s, index, total, assets):
 
 
 def render_stat(s, index, total, assets):
-    img = scrim(photo(assets.get("stat", assets["hook"]), 0.4, blur=4), height_px=SIZE)
+    img = scrim(photo(assets.get(s.get("asset", "stat"), assets["hook"]), 0.4, blur=4), height_px=SIZE)
     d = chrome(img, index, total)
 
     head = head_block(d, s["headline"], 54)

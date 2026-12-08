@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-09",
+  "weekday": "수요일",
+  "topic": "In Korea, Christmas is a couples' holiday rather than a family one. Christmas Day has been a public holiday since 1949 (Presidential Decree No. 124, 1949-06-04); Buddha's Birthday was added only in 1975. Since 2023 Christmas also gets a substitute holiday. The 2025 census counted about 8.43 million Protestants and 3.30 million Catholics, under a quarter of the population. Family duty falls on Lunar New Year and Chuseok, so Christmas Eve became the big date night; hotels sell out, bakery chains take cake pre-orders from November, and Seoul Shilla's top 2026 Christmas cake costs ₩600,000 (50 made). On 2012-12-24 a mass singles meetup, 'Solo Daecheop', drew about 1,000 participants to Yeouido Park and fizzled in under 20 minutes.",
+  "title": "In Korea, Christmas Is for Couples",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "FAMILY DINNER? NOT TONIGHT.",
+      "headline": "In Korea, **Christmas is for couples.**",
+      "note": "Families get Lunar New Year. December 24 goes to dates."
+    },
+    {
+      "type": "content",
+      "headline": "A holiday **since 1949**",
+      "body": "Christmas Day was one of the first public holidays of the new republic in 1949. Buddha's Birthday joined only in 1975."
+    },
+    {
+      "type": "stat",
+      "stat": "1 in 4",
+      "headline": "Koreans who are **Christian**, at most",
+      "body": "The 2025 census counted about 11.7 million Protestants and Catholics in a country of 51 million. Most people celebrate without a church."
+    },
+    {
+      "type": "content",
+      "headline": "Family time is **taken**",
+      "body": "Lunar New Year and Chuseok are when Koreans travel home to their parents. Christmas comes with no family duty, so couples claimed it."
+    },
+    {
+      "type": "content",
+      "headline": "Christmas Eve is **date night**",
+      "body": "Restaurants and hotel rooms for December 24 book out weeks ahead, and lit-up streets fill with couples in matching scarves."
+    },
+    {
+      "type": "content",
+      "headline": "The **cake** is a must",
+      "body": "Bakery chains open Christmas cake pre-orders in November with early-bird discounts. A strawberry cream cake is the classic."
+    },
+    {
+      "type": "stat",
+      "stat": "600,000",
+      "headline": "**won** for one hotel cake",
+      "body": "This year a top Seoul hotel sells its Christmas cake for ₩600,000, over $400. It made only 50.",
+      "asset": "content7"
+    },
+    {
+      "type": "content",
+      "headline": "Singles **fought back**",
+      "body": "On Christmas Eve 2012, about 1,000 singles met in a Seoul park to find a date in one mass event. It was over in under 20 minutes."
+    },
+    {
+      "type": "content",
+      "headline": "Only the **25th** is off",
+      "body": "December 24 is a normal workday, so dates start after work. Since 2023, a Christmas that falls on a weekend gets a Monday off."
+    },
+    {
+      "type": "cta",
+      "headline": "Korea, explained **by a Korean.**",
+      "body": "Follow for the context behind the things Korea does.",
+      "button": "FOLLOW @whatshotkorea",
+      "layout": "Headline and button centered low.",
+      "graphic": "A Seoul street at night with warm Christmas lights, gently blurred behind the text.",
+      "design_note": "Use the account's established CTA treatment and amber highlight."
+    }
+  ],
+  "caption": "In Korea, Christmas is less about family and more about dates.\n\nIt has been a public holiday since 1949, but fewer than one in four Koreans is Christian. Family time belongs to Lunar New Year and Chuseok, so December 24 turned into the biggest date night of the year, cake included.\n\nWho do you spend Christmas with where you live?",
+  "hashtags": [
+    "#korea",
+    "#southkorea",
+    "#koreanlife",
+    "#koreanchristmas",
+    "#christmas",
+    "#christmaseve",
+    "#seoul",
+    "#explainkorea",
+    "#whatshotkorea",
+    "#livinginkorea"
+  ],
+  "reply": "The strange part is that a Christian holiday works like a second Valentine's Day in a country where most people are not Christian. Families still gather twice a year, on the lunar calendar, for Lunar New Year and Chuseok. That leaves December free, and couples took it. A single on Christmas Eve in Seoul gets asked the same question all month. Where you live, is Christmas for family or for dates?",
+  "fact_check": [
+    "2장: 1949-06-04 대통령령 제124호 「관공서의 공휴일에 관한 건」으로 12월 25일 '기독탄생일' 공휴일 지정. 부처님오신날은 1975년 공휴일 지정.",
+    "3장: 2025 인구주택총조사 종교 항목, 개신교 843만·천주교 330만·불교 518만 (위키트리 1177542, 경향신문 영문 2026-11-24). 합계 1,173만, 인구 약 5,100만 대비 23%라 '1 in 4, at most'.",
+    "4·5장: 설·추석 귀성 vs 성탄 연인 데이트는 일반 관행. 특급호텔 연말 '풀북' (MTN 2026-11-20).",
+    "6장: 파리바게뜨·투썸 등 11월 크리스마스 케이크 사전예약 할인 (세계일보 2026-11-26).",
+    "7장: 서울신라호텔 '더 파이니스트 리저브' 60만원, 한정 50개 (MTN 2026-11-23). 환율 약 1,450원 기준 $410.",
+    "8장: 2012-12-24 여의도공원 솔로대첩, 경찰 추산 3,500명 중 실제 참가 약 1,000명, 20분도 안 돼 끝남 (서울신문 2012-12-24).",
+    "9장: 12월 24일은 공휴일 아님. 2023년 5월 대체공휴일 대상에 성탄절·부처님오신날 추가."
+  ],
+  "photo_prompts": {
+    "hook": "Realistic editorial photograph of a young couple seen from behind walking hand in hand down a Seoul street at night decorated with warm Christmas string lights, both in winter coats, soft bokeh, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces visible, calm lower third for text overlay.",
+    "content2": "Realistic editorial photograph of a small decorated Christmas tree with warm lights standing beside a vintage dark wooden desk in an old Korean government office with tall windows, soft winter daylight, square 1:1, no text, no letters, no numbers, no paper with writing, no signs, no logos, no faces, no people, calm lower third for text overlay.",
+    "stat": "Realistic editorial photograph of a small red-brick church with a lit cross on its roof among apartment buildings in a Korean city at dusk, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm center for a large number overlay.",
+    "content4": "Realistic editorial photograph of a Korean family holiday table seen from above with plates of jeon pancakes, rice cake soup and side dishes on a low table, hands reaching in, square 1:1, no text, no letters, no numbers, no logos, no faces, calm lower third for text overlay.",
+    "content5": "Realistic editorial photograph of a cozy restaurant window seat at night with two glasses of wine, a candle and small Christmas decorations, a couple's hands touching on the table, city lights outside, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay.",
+    "content6": "Realistic editorial photograph of a round white strawberry cream Christmas cake topped with fresh strawberries and a small plain sugar Santa figure on a wooden table, soft warm light, square 1:1, no text, no letters, no numbers, no logos, no labels, no faces, no people, calm lower third for text overlay.",
+    "content7": "Realistic editorial photograph of an elegant luxury holiday cake with gold leaf and dark chocolate decorations on a marble pedestal in a hotel pastry boutique, dramatic soft lighting, square 1:1, no text, no letters, no numbers, no signs, no logos, no labels, no faces, no people, calm center for a large number overlay.",
+    "content8": "Realistic editorial photograph of a large crowd of young people in winter coats gathered on an open plaza in a Seoul park on a cold evening, seen from behind and from a distance, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces visible, calm lower third for text overlay.",
+    "content9": "Realistic editorial photograph of office workers in winter coats leaving a Seoul office building at dusk, seen from behind, Christmas lights on the trees along the sidewalk, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces visible, calm lower third for text overlay.",
+    "cta": "Realistic editorial photograph of a Seoul street at night with warm Christmas lights strung across, gently blurred, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm center for text overlay."
+  }
+}
