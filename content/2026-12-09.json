@@ -29,7 +29,8 @@
     {
       "type": "content",
       "headline": "Christmas Eve is **date night**",
-      "body": "Restaurants and hotel rooms for December 24 book out weeks ahead, and lit-up streets fill with couples in matching scarves."
+      "body": "Restaurants and hotel rooms for December 24 book out weeks ahead, and lit-up streets fill with couples in matching scarves.",
+      "asset": "content3"
     },
     {
       "type": "content",
@@ -91,11 +92,11 @@
     "content2": "Realistic editorial photograph of a small decorated Christmas tree with warm lights standing beside a vintage dark wooden desk in an old Korean government office with tall windows, soft winter daylight, square 1:1, no text, no letters, no numbers, no paper with writing, no signs, no logos, no faces, no people, calm lower third for text overlay.",
     "stat": "Realistic editorial photograph of a small red-brick church with a lit cross on its roof among apartment buildings in a Korean city at dusk, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm center for a large number overlay.",
     "content4": "Realistic editorial photograph of a Korean family holiday table seen from above with plates of jeon pancakes, rice cake soup and side dishes on a low table, hands reaching in, square 1:1, no text, no letters, no numbers, no logos, no faces, calm lower third for text overlay.",
-    "content5": "Realistic editorial photograph of a cozy restaurant window seat at night with two glasses of wine, a candle and small Christmas decorations, a couple's hands touching on the table, city lights outside, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay.",
     "content6": "Realistic editorial photograph of a round white strawberry cream Christmas cake topped with fresh strawberries and a small plain sugar Santa figure on a wooden table, soft warm light, square 1:1, no text, no letters, no numbers, no logos, no labels, no faces, no people, calm lower third for text overlay.",
     "content7": "Realistic editorial photograph of an elegant luxury holiday cake with gold leaf and dark chocolate decorations on a marble pedestal in a hotel pastry boutique, dramatic soft lighting, square 1:1, no text, no letters, no numbers, no signs, no logos, no labels, no faces, no people, calm center for a large number overlay.",
     "content8": "Realistic editorial photograph of a large crowd of young people in winter coats gathered on an open plaza in a Seoul park on a cold evening, seen from behind and from a distance, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces visible, calm lower third for text overlay.",
     "content9": "Realistic editorial photograph of office workers in winter coats leaving a Seoul office building at dusk, seen from behind, Christmas lights on the trees along the sidewalk, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces visible, calm lower third for text overlay.",
-    "cta": "Realistic editorial photograph of a Seoul street at night with warm Christmas lights strung across, gently blurred, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm center for text overlay."
+    "cta": "Realistic editorial photograph of a Seoul street at night with warm Christmas lights strung across, gently blurred, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, no people, calm center for text overlay.",
+    "content3": "Realistic editorial photograph of a cozy restaurant window seat at night with two glasses of wine, a candle and small Christmas decorations, a couple's hands touching on the table, city lights outside, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, calm lower third for text overlay."
   }
 }
