@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-10",
+  "weekday": "목요일",
+  "topic": "In Korea, every pet dog must be registered with the local government. Animal Protection Act Article 15 and Enforcement Decree Article 4 cover dogs two months or older kept in homes or as pets; the owner has 30 days (Decree Art. 10). Each dog gets a 15-digit number under KS C ISO 11784, country code 410 (Decree Annex 1). Owners choose an implanted microchip between the shoulder blades or an external tag that must be worn whenever the dog leaves home. The government fee is ₩10,000 for a chip and ₩3,000 for a tag (Enforcement Rule fee table). Fines for not registering are ₩200,000 / ₩400,000 / ₩600,000; no ID tag on a walk is ₩50,000 / ₩100,000 / ₩200,000 (Decree Annex 4). End of 2025: 3,602,944 dogs and 72,880 cats registered; of 231,440 dogs newly registered in 2025, 53.2% chose the external tag (MAFRA 2025 animal welfare survey, released 2026-06-29). In 2026 MAFRA ran two fine-free amnesty periods (May–June, September–October), the first followed by a July crackdown.",
+  "title": "In Korea, Your Dog Needs an ID Number",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "NO NUMBER, NO EXCUSE.",
+      "headline": "In Korea, **your dog needs an ID number.**",
+      "note": "Skip it, and the fine starts at ₩200,000."
+    },
+    {
+      "type": "content",
+      "headline": "At **two months** old",
+      "body": "Every pet dog must be registered with the city once it turns two months old. The owner has 30 days to do it."
+    },
+    {
+      "type": "stat",
+      "stat": "15",
+      "headline": "**digits** in every dog's number",
+      "body": "The number follows an international standard and starts with 410, Korea's country code. One dog, one number, never reused."
+    },
+    {
+      "type": "content",
+      "headline": "A chip **or a tag**",
+      "body": "Owners choose a microchip under the skin between the shoulder blades, or an outside tag the dog must wear every time it leaves home."
+    },
+    {
+      "type": "content",
+      "headline": "The fee is **tiny**",
+      "body": "The city charges ₩10,000 for a chip and ₩3,000 for a tag, about $7 and $2. Most owners get it done at their vet.",
+      "asset": "content3"
+    },
+    {
+      "type": "stat",
+      "stat": "₩200,000",
+      "headline": "**fine** for an unregistered dog",
+      "body": "That's the first time. It rises to ₩400,000 the second time and ₩600,000 after that.",
+      "asset": "content6"
+    },
+    {
+      "type": "content",
+      "headline": "Walks need **a name tag**",
+      "body": "Outside, the dog must wear a tag with its name and the owner's phone number. Forget it, and that's a ₩50,000 fine."
+    },
+    {
+      "type": "stat",
+      "stat": "3.6M",
+      "headline": "dogs on the **national registry**",
+      "body": "By the end of 2025, about 3.6 million dogs were registered. Cats are optional, and 73,000 owners signed theirs up anyway.",
+      "asset": "content8"
+    },
+    {
+      "type": "content",
+      "headline": "Half pick **the tag**",
+      "body": "In 2025, 53% of newly registered dogs got an outside tag instead of a chip. Critics say a tag comes off right when a dog gets lost."
+    },
+    {
+      "type": "cta",
+      "headline": "Korea, explained **by a Korean.**",
+      "body": "Follow for the context behind the things Korea does.",
+      "button": "FOLLOW @whatshotkorea",
+      "layout": "Headline and button centered low.",
+      "graphic": "A dog on a leash walking along a Seoul riverside path, gently blurred behind the text.",
+      "design_note": "Use the account's established CTA treatment and amber highlight."
+    }
+  ],
+  "caption": "In Korea, every pet dog gets a government ID number.\n\nOnce a dog turns two months old, the owner has 30 days to register it with the city, by microchip or by an outside tag. Skip it and the fine starts at ₩200,000. About 3.6 million dogs are on the national registry.\n\nDo dogs need to be registered where you live?",
+  "hashtags": [
+    "#korea",
+    "#southkorea",
+    "#koreanlife",
+    "#dogsofkorea",
+    "#koreandog",
+    "#petregistration",
+    "#doglover",
+    "#explainkorea",
+    "#whatshotkorea",
+    "#livinginkorea"
+  ],
+  "reply": "The odd part is how often the rule gets forgiven. In 2026 the government ran two amnesty windows, in spring and early fall, when owners could register late with no fine. Each round brings a rush of sign-ups, and most of them pick the cheap outside tag, not the chip. The registry keeps growing, but nobody knows how many dogs are still off it. Where you live, does a dog need papers?",
+  "fact_check": [
+    "1·6장: 미등록 과태료 1차 20만·2차 40만·3차 이상 60만원 (동물보호법 시행령 별표 4 라목, 법 제101조제3항제4호).",
+    "2장: 등록대상동물 = 주택·준주택 또는 그 밖의 장소에서 반려 목적으로 기르는 월령 2개월 이상 개 (시행령 제4조). 등록대상 월령이 된 날부터 30일 이내 신청 (시행령 제10조제1항).",
+    "3장: 동물등록번호 15자리 = 국가코드 410 + 개체식별코드 12자리, KS C ISO 11784:2009. 이미 등록된 번호 재사용 불가 (시행령 별표 1).",
+    "4장: 내장형은 양쪽 어깨뼈 사이 피하 삽입, 외장형은 기르던 곳을 벗어날 때 반드시 부착 (시행령 별표 1 제3호).",
+    "5장: 등록 수수료 내장형 1만원, 외장형·등록인식표 3천원, 장치는 소유자가 구매 (시행규칙 수수료 별표). 환율 약 1,450원 기준 $7·$2.",
+    "7장: 외출 시 이름·소유자 연락처 등 표시한 인식표 부착 (법 제16조제2항제2호). 미부착 과태료 1차 5만·2차 10만·3차 20만원 (시행령 별표 4 자목).",
+    "8장: 2025년 말 누적 등록 개 3,602,944·고양이 72,880마리 (농식품부 2025 동물보호·복지 실태조사, 2026-06-29 발표). 고양이 등록은 선택.",
+    "9장: 2025년 신규 등록견 231,440마리 중 외장형 123,237마리(53.2%) (같은 조사, 데일리벳 보도).",
+    "댓글: 2026년 자진신고 기간 1차 5~6월·2차 9~10월, 1차 뒤 7월 집중단속 (농식품부·비건뉴스)."
+  ],
+  "photo_prompts": {
+    "hook": "Realistic editorial photograph of a small fluffy white dog on a leash sitting on a Seoul apartment complex sidewalk in winter, owner's legs in a coat beside it, soft daylight, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces visible, calm lower third for text overlay.",
+    "content2": "Realistic editorial photograph of a two-month-old puppy sitting on a soft blanket in a bright Korean apartment living room, square 1:1, no text, no letters, no numbers, no paper with writing, no signs, no logos, no people, calm lower third for text overlay.",
+    "stat": "Realistic editorial close-up photograph of a tiny glass-capsule pet microchip the size of a grain of rice resting on a fingertip in a veterinary clinic, shallow depth of field, square 1:1, no text, no letters, no numbers, no screens, no logos, no faces, calm center for a large number overlay.",
+    "content4": "Realistic editorial photograph of a veterinarian's gloved hands holding a handheld microchip scanner near the back of a calm medium-sized dog on an exam table, square 1:1, no text, no letters, no numbers, no screen content, no logos, no faces visible, calm lower third for text overlay.",
+    "content6": "Realistic editorial photograph of an empty dog leash and collar lying on a park bench in a Korean city park in winter, muted tones, square 1:1, no text, no letters, no numbers, no signs, no logos, no people, calm center for a large number overlay.",
+    "content7": "Realistic editorial close-up photograph of a blank round brass pet ID tag hanging from a red collar on a small brown dog during a walk, square 1:1, the tag completely blank and smooth, no engraving, no text, no letters, no numbers, no logos, no faces, calm lower third for text overlay.",
+    "content8": "Realistic editorial photograph of many people walking different breeds of dogs on leashes along the Han River park path in Seoul on a clear winter afternoon, seen from a distance, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces visible, calm center for a large number overlay.",
+    "content9": "Realistic editorial photograph of a slightly worried-looking small dog alone on an empty Seoul alley street at dusk with no collar, square 1:1, no text, no letters, no numbers, no signs, no logos, no people, calm lower third for text overlay.",
+    "cta": "Realistic editorial photograph of a dog on a leash walking along a Seoul riverside path at sunset, gently blurred, square 1:1, no text, no letters, no numbers, no signs, no logos, no faces, calm center for text overlay.",
+    "content3": "Realistic editorial photograph of a bright small Korean veterinary clinic reception counter with a dog on a leash waiting beside its owner's legs, square 1:1, no text, no letters, no numbers, no signs, no screens, no logos, no faces visible, calm lower third for text overlay."
+  }
+}
