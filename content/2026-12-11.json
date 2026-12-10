@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-11",
+  "weekday": "금요일",
+  "topic": "In Korea, smoking in a designated no-smoking zone carries a fine of up to ₩100,000 (National Health Promotion Act Art. 9, Art. 34(3)); districts set ₩50,000 or ₩100,000 for ordinance zones, facility owners face up to ₩5M. All restaurants, cafés and bars went fully smoke-free on 2015-01-01 regardless of size, and in-restaurant smoking rooms closed. Seoul had 301,063 no-smoking zones as of June 2025 (Newstomato 2025-11), over 90% indoor public facilities (Seoul city page); outdoor zones come from ordinances: subway exits and bus stops within 10m, parks, plazas; Seoul Station plaza from 2025-06-01. Since 2024-08-17 the zone around daycare centers, kindergartens and schools is 30m. From 2026-04-24 synthetic-nicotine liquid vapes count as tobacco, so every product is banned in zones. Since 2016-12-23 warnings cover at least 50% of the pack (Art. 9-2). Pack price ₩4,500 since 2015, about half the OECD average (₩9,869). Seoul admits a shortage of smoking areas and is piloting city-designed smoking booths (Cheongnyangni, 2025-05); about 120 inspectors for 300,000 zones.",
+  "title": "In Korea, the Wrong Spot to Smoke Costs ₩100,000",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "NOT HERE. NOT THERE EITHER.",
+      "headline": "In Korea, **the wrong spot to smoke costs ₩100,000.**",
+      "note": "And the list of wrong spots keeps growing."
+    },
+    {
+      "type": "content",
+      "headline": "Indoors? **Nowhere.**",
+      "body": "Since 2015, every restaurant, café and bar is smoke-free, no matter how small. Even the glass smoking rooms inside them had to close."
+    },
+    {
+      "type": "stat",
+      "stat": "301,063",
+      "headline": "**no-smoking zones** in Seoul alone",
+      "body": "That was the count in June 2025. Most are indoor public places, but the outdoor list is the one smokers notice."
+    },
+    {
+      "type": "content",
+      "headline": "Outside, **too**",
+      "body": "Cities ban smoking within 10 meters of subway exits and bus stops, in parks and on plazas. Seoul Station's front square joined the list in 2025.",
+      "asset": "content4"
+    },
+    {
+      "type": "content",
+      "headline": "**30 meters** from any school",
+      "body": "Since 2024, the zone around every daycare, kindergarten and school stretches 30 meters past the fence.",
+      "asset": "content3"
+    },
+    {
+      "type": "stat",
+      "stat": "₩100,000",
+      "headline": "**fine** for lighting up in a zone",
+      "body": "About $70. Some city districts charge ₩50,000. A shop owner who allows it can be fined up to ₩5 million.",
+      "asset": "content6"
+    },
+    {
+      "type": "content",
+      "headline": "Vapes **count**",
+      "body": "In April 2026, liquid vapes made with lab-made nicotine were finally classed as tobacco. Now every kind of product is banned in a zone.",
+      "asset": "content7"
+    },
+    {
+      "type": "content",
+      "headline": "Half the pack **is a warning**",
+      "body": "Since 2016, graphic photos of disease must cover half of every pack. Yet a pack still costs ₩4,500, about half the OECD average.",
+      "asset": "content8"
+    },
+    {
+      "type": "content",
+      "headline": "So where **can you smoke?**",
+      "body": "Seoul admits there aren't enough places. The city is now testing its own smoking booths, so smokers stop drifting into alleys.",
+      "asset": "content9"
+    },
+    {
+      "type": "cta",
+      "headline": "Korea, explained **by a Korean.**",
+      "body": "Follow for the context behind the things Korea does.",
+      "button": "FOLLOW @whatshotkorea",
+      "layout": "Headline and button centered low.",
+      "graphic": "A quiet Seoul street at dusk, gently blurred behind the text.",
+      "design_note": "Use the account's established CTA treatment and amber highlight."
+    }
+  ],
+  "caption": "In Korea, lighting up in the wrong spot costs up to ₩100,000.\n\nEvery restaurant, café and bar has been smoke-free since 2015. Outside, cities keep adding zones: subway exits, bus stops, parks, 30 meters around every school. Seoul alone counts more than 300,000 no-smoking zones.\n\nWhere you live, where are smokers still allowed?",
+  "hashtags": [
+    "#korea",
+    "#southkorea",
+    "#koreanlife",
+    "#seoul",
+    "#smokefree",
+    "#livinginkorea",
+    "#koreatravel",
+    "#explainkorea",
+    "#whatshotkorea",
+    "#seoullife"
+  ],
+  "reply": "The catch is enforcement. Seoul has about 120 inspectors for 300,000 zones, so most people never see a fine. What they do see is crowds of smokers just outside a zone line, in alleys and behind buildings, which is why the city now builds booths. Meanwhile the price hasn't moved since 2015, and talk of a ₩10,000 pack keeps coming back. Where you live, is smoking getting harder or easier?",
+  "fact_check": [
+    "1·6장: 금연구역 흡연 10만원 이하 과태료 (국민건강증진법 제9조·제34조제3항). 조례 구역은 자치구에 따라 5만 또는 10만원, 시설 관리자 500만원 이하 (서울시 복지분야 누리집). 환율 약 1,450원 기준 $70.",
+    "2장: 2015-01-01부터 면적과 관계없이 모든 음식점(커피전문점·호프집 포함) 금연, 음식점 내 흡연실 폐쇄 (복지부 2014-12 발표, 서울신문·WHO FCTC).",
+    "3장: 서울 금연구역 2025년 6월 기준 30만1063곳 (뉴스토마토 2025-11-12). 90% 이상이 실내 공중이용시설 (서울시 누리집).",
+    "4장: 서울시 조례 지하철역 출입구 10m·가로변 버스정류소 10m·도시공원 (서울시·구로구), 서울역광장 2025-06-01부터 과태료 10만원 (서울신문 2025-05-29).",
+    "5장: 2024-08-17부터 어린이집·유치원·초중고 경계 30m 금연구역 (복지부, 디지털데일리 2024-08-16).",
+    "7장: 2026-04-24부터 합성니코틴 액상형 전자담배도 담배로 규제, 금연구역에서 모든 담배제품 사용 금지 (디지털데일리 2026-04-19, 뉴시스).",
+    "8장: 2016-12-23부터 경고그림·문구 담뱃갑 면적 50% 이상 (법 제9조의2). 2015년 이후 4,500원 유지, OECD 평균 9,869원의 절반 수준 (뉴시스 2026-02-27, 쿠키뉴스).",
+    "9장: 서울시 '도심에 적정한 흡연구역이 부족' 인정, 서울형 흡연부스 2025-05-26 청량리역 광장 시범 (서울시 2025-05).",
+    "댓글: 서울 금연지도원 약 120명 (뉴스토마토 2025-11-12). 복지부 '현재 가격 인상 검토 안 함', 1만원 논의 (뉴스1)."
+  ],
+  "photo_prompts": {
+    "hook": "Realistic editorial photograph of a man's hand holding an unlit cigarette near a Seoul subway station entrance on a cold winter evening, shot from behind at waist height, blurred city lights, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content2": "Realistic editorial photograph of a cozy Korean pub interior with wooden tables, empty glasses and clean clear air, no ashtrays, warm lighting, no people, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "stat": "Realistic editorial photograph of a wide Seoul plaza with office towers in winter daylight, a few pedestrians seen from far behind, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content4": "Realistic editorial photograph of a Seoul city bus stop shelter on a quiet street in winter, people waiting seen from behind, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content6": "Realistic editorial photograph of a crushed cigarette butt on a clean gray stone pavement in Seoul, shallow depth of field, cold light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content7": "Realistic editorial close-up photograph of a sleek plain unbranded vape device lying on a dark café table beside a coffee cup, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content8": "Realistic editorial close-up photograph of a hand taking a plain white unbranded cigarette pack out of a coat pocket, the pack surface blank, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content9": "Realistic editorial photograph of a modern glass outdoor smoking booth on a Seoul street corner at dusk, two blurred figures inside seen from behind, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "cta": "Realistic editorial photograph of a quiet Seoul street at dusk with warm shop lights, gently blurred, no people, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content3": "Realistic editorial photograph of a Korean elementary school fence and gate with an empty schoolyard beyond it on a winter morning, no people, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay."
+  }
+}
