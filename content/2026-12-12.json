@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-12",
+  "weekday": "토요일",
+  "topic": "Korean apartment security guards (경비원). 53.1% of households live in apartments (2023 census). Police count 189,142 facility guards in 2023, 64,706 in their 60s and 50,234 aged 70+ (about 61%). In May 2020 guard Choi Hee-seok in Ui-dong, Gangbuk took his own life after weeks of assault and threats by a resident over a pushed car; the resident got 5 years (Supreme Court 2021-08). The 'guard abuse prevention' amendment to the Multi-Family Housing Management Act took effect 2021-10-21: guards may do cleaning help, recycling monitoring and sorting, notices, mailbox delivery, and parking management and parcel storage within security; valet parking, door-to-door parcel delivery and personal errands are banned; violations can bring a fine up to ₩10M after a correction order. Pyeongtaek 2024 survey: 36.2% of guard contracts under 3 months, 16% suffered abuse. Pressian 2025-07: 31 guards died of work-related cardio/cerebrovascular disease in 2024, most of any job.",
+  "title": "In Korea, Every Apartment Has a Guard",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "THE BUSIEST MAN IN THE BUILDING",
+      "headline": "In Korea, **every apartment has a guard.**",
+      "note": "He watches the gate. He also sorts your recycling."
+    },
+    {
+      "type": "content",
+      "headline": "Half the country **lives in apartments**",
+      "body": "53% of Korean households live in an apartment. Most complexes keep a guard in a small booth by the entrance, day and night."
+    },
+    {
+      "type": "stat",
+      "stat": "189,142",
+      "headline": "**building guards** in Korea",
+      "body": "That's the 2023 police count. About 6 in 10 are in their 60s or older. For many retirees, it's the job that's left."
+    },
+    {
+      "type": "content",
+      "headline": "Not **just the gate**",
+      "body": "Guards sort recycling, sweep paths, hold parcels and manage parking. For years many also parked residents' cars and ran their errands."
+    },
+    {
+      "type": "content",
+      "headline": "Then came **2020**",
+      "body": "In Seoul, a guard took his own life after weeks of assault by a resident who was angry about his car. The case shocked the country.",
+      "asset": "content3"
+    },
+    {
+      "type": "stat",
+      "stat": "₩10M",
+      "headline": "**max fine** for misusing a guard",
+      "body": "Since October 2021, the law lists what guards may do. Valet parking, carrying parcels to doors and personal errands are out. About $6,900.",
+      "asset": "content6"
+    },
+    {
+      "type": "content",
+      "headline": "What stays **on the list**",
+      "body": "Cleaning help, watching the recycling, posting notices, and storing parcels or managing parking to keep the complex safe."
+    },
+    {
+      "type": "content",
+      "headline": "**3-month** contracts",
+      "body": "In a 2024 survey in Pyeongtaek, 36% of guards were on contracts shorter than three months. Complaining can mean not being renewed."
+    },
+    {
+      "type": "content",
+      "headline": "Long shifts, **old hearts**",
+      "body": "Many still work 24 hours on, 24 off. In 2024, 31 guards died of work-linked heart or brain disease, more than in any other job."
+    },
+    {
+      "type": "cta",
+      "headline": "Korea, explained **by a Korean.**",
+      "body": "Follow for the context behind the things Korea does.",
+      "button": "FOLLOW @whatshotkorea",
+      "layout": "Headline and button centered low.",
+      "graphic": "A quiet apartment complex at dusk, gently blurred behind the text.",
+      "design_note": "Use the account's established CTA treatment and amber highlight."
+    }
+  ],
+  "caption": "In Korea, almost every apartment complex has a guard at the gate.\n\nHe sorts the recycling, holds parcels and manages parking, and most guards are over 60. After a guard died in 2020 following a resident's abuse, a 2021 law spelled out what guards may and may not be asked to do.\n\nWhere you live, who looks after the building?",
+  "hashtags": [
+    "#korea",
+    "#southkorea",
+    "#koreanlife",
+    "#seoul",
+    "#apartmentlife",
+    "#livinginkorea",
+    "#koreanculture",
+    "#explainkorea",
+    "#whatshotkorea",
+    "#seoullife"
+  ],
+  "reply": "Not every complex keeps them now. Some have replaced guards with cameras and remote security to cut monthly fees, and it often comes down to a residents' vote. Others went the other way and hung banners thanking their guards. Where you live, does a building have a person at the door, or just a camera?",
+  "fact_check": [
+    "2장: 아파트 거주 가구 1172만, 53.1% (2023 인구주택총조사, 스마트투데이 보도).",
+    "3장: 시설경비원 18만9142명, 60대 6만4706명·70대 이상 5만234명 = 약 61% (경찰청 2023, 세계일보 2025-08-30). 아파트 한정 아님 → 'building guards'로 표기.",
+    "4장: 분리수거·청소·택배 보관·주차 관리, 과거 대리주차·심부름 관행 (국토부 2021-10 보도자료, 데일리안).",
+    "5장: 2020-05-10 강북구 우이동 경비원 최희석 씨, 입주민 폭행·협박 끝 사망, 가해자 징역 5년 확정 2021-08 (서울신문 2023-03-31, 머니투데이 2026-05).",
+    "6·7장: 공동주택관리법 시행령 개정 2021-10-21 시행. 허용: 미화 보조, 재활용 감시·정리, 안내문 게시, 우편함 투입, 위험 방지 범위의 주차관리·택배 보관. 금지: 대리주차, 택배 세대 배달, 개인 심부름 등. 위반 시 시정명령 후 1000만원 이하 과태료 (국토부, 아주경제 2021-10-21). 환율 1,450원 기준 $6,900.",
+    "8장: 평택 2024 조사 3개월 미만 계약 36.2%, 부당대우 16% (뉴시스 2024-12-27).",
+    "9장: 24시간 격일제 근무 일반적. 2024년 경비원 뇌심혈관계질병 사망 31명, 전 직종 1위 (프레시안 2025-07).",
+    "댓글: 관리비 절감 위한 무인경비 전환과 주민투표, 경비원 감사 현수막 사례 (보도 다수)."
+  ],
+  "photo_prompts": {
+    "hook": "Realistic editorial photograph of a small security guard booth at the entrance of a Korean apartment complex on a winter evening, warm light inside the booth, an older man in a dark uniform jacket seen from behind, tall apartment towers behind, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content2": "Realistic editorial photograph of rows of tall white Korean apartment towers at golden hour, wide view, many lit windows, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "stat": "Realistic editorial photograph of an older man in a dark security uniform walking away down an apartment complex path, seen from behind, winter trees, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content4": "Realistic editorial photograph of an outdoor recycling collection area in a Korean apartment complex with clear plastic bags of sorted bottles and flattened cardboard, an older man's gloved hands tidying the boxes, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content6": "Realistic editorial photograph of an underground apartment parking garage in Korea with neatly parked cars, cool fluorescent light, no people, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content7": "Realistic editorial photograph of plain cardboard parcels stacked neatly on shelves inside a small apartment guard room, blank boxes with no labels, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content8": "Realistic editorial close-up photograph of an older man's wrinkled hands holding a pen over a blank sheet of paper on a small wooden desk, the paper completely blank, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content9": "Realistic editorial photograph of a small guard booth window at dawn with a thermos and a mug on the sill, fog over apartment towers behind, tired quiet mood, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "cta": "Realistic editorial photograph of a quiet Korean apartment complex at dusk with warm windows and a lit guard booth at the entrance, softly blurred, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content3": "Realistic editorial photograph of an empty security guard booth at night in a Korean apartment complex, a single lamp on, a folded uniform jacket on the chair, quiet and somber mood, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay."
+  }
+}
