@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-13",
+ "weekday": "일요일",
+ "topic": "Korean restaurants put kitchen scissors on the table. Used to cut grilled meat (samgyeopsal, galbi) on the grill, cold noodles (naengmyeon) in the bowl, and whole kimchi leaves. Korea Times 2015 column: scissors began at naengmyeon restaurants in the 1970s and spread to almost every Korean restaurant. Practical: no cutting board, cuts food on a hot grill without scratching it. Many foreigners find it startling at first.",
+ "title": "In Korea, Dinner Comes With Scissors",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "THE TOOL ON EVERY TABLE",
+   "headline": "In Korea, **dinner comes with scissors.**",
+   "note": "Not in the kitchen. Right next to your plate."
+  },
+  {
+   "type": "content",
+   "headline": "Meat gets cut **on the grill**",
+   "body": "At a Korean barbecue, a long strip of pork belly goes on whole. When it browns, someone grabs the tongs and scissors and snips it into bite-size pieces."
+  },
+  {
+   "type": "content",
+   "headline": "\"Cut your **noodles?**\"",
+   "body": "Order naengmyeon, Korea's cold noodles, and the server may ask that first. Two snips in an X, and the chewy strands are easy to eat."
+  },
+  {
+   "type": "content",
+   "headline": "Kimchi **too**",
+   "body": "Kimchi often comes out as whole leaves. Instead of a knife and a board, you just cut it in the dish."
+  },
+  {
+   "type": "stat",
+   "stat": "1970s",
+   "headline": "when scissors **hit the table**",
+   "body": "They started at naengmyeon restaurants. Today you'll find a pair in almost every Korean restaurant."
+  },
+  {
+   "type": "content",
+   "headline": "Why **not a knife?**",
+   "body": "No cutting board needed. It cuts meat while it sits on the hot grill without scratching the pan. One tool handles meat, noodles and kimchi."
+  },
+  {
+   "type": "content",
+   "headline": "Food scissors **only**",
+   "body": "These are sturdy kitchen scissors, kept for food and washed with the dishes. Nobody brings the pair from the office drawer."
+  },
+  {
+   "type": "content",
+   "headline": "Not just **barbecue**",
+   "body": "Long rice cakes in tteokbokki, grilled eel, a whole roast chicken, japchae noodles. If it's too long to eat, a pair of scissors comes out."
+  },
+  {
+   "type": "content",
+   "headline": "Tip: **let them cut**",
+   "body": "At many barbecue places the staff cook and cut for you. If they hand you the scissors, the grill is yours."
+  },
+  {
+   "type": "cta",
+   "headline": "Korea, explained **by a Korean.**",
+   "body": "Follow for the context behind the things Korea does.",
+   "button": "FOLLOW @whatshotkorea",
+   "layout": "Headline and button centered low.",
+   "graphic": "A Korean barbecue table with a grill and scissors, gently blurred behind the text.",
+   "design_note": "Use the account's established CTA treatment and amber highlight."
+  }
+ ],
+ "caption": "In Korea, a pair of scissors comes to the table with dinner.\n\nThey cut pork belly on the grill, cold noodles in the bowl and kimchi in the dish. Scissors started at cold noodle restaurants in the 1970s, and now almost every Korean restaurant has them.\n\nWhere you live, what would people say if a waiter brought scissors?",
+ "hashtags": [
+  "#korea",
+  "#southkorea",
+  "#koreanfood",
+  "#koreanbbq",
+  "#seoul",
+  "#koreanculture",
+  "#naengmyeon",
+  "#explainkorea",
+  "#whatshotkorea",
+  "#seoulfood"
+ ],
+ "reply": "Scissors aren't only for restaurants. Most Korean home kitchens keep a pair just for food, and people cut green onions, seaweed and even pizza with them. A lot of visitors find it strange at first, then buy a pair to take home. Where you live, what do you use to cut meat at the table?",
+ "fact_check": [
+  "1·2장: 고깃집에서 삼겹살·갈비를 불판 위에서 집게와 가위로 자르는 관행 (Korea Times 2015-07-19 칼럼, korea.net 영상).",
+  "3장: 냉면집에서 '잘라 드릴까요?' 묻고 가위로 자르는 관행. 질긴 메밀면 때문이라는 설명은 블로그 설명이라 단정하지 않고 '먹기 쉬워진다'로만 씀.",
+  "4장: 김치를 포기·잎 그대로 내고 가위로 자르는 관행 (korea.net 영상: 고기·냉면·김치를 가위로 자름).",
+  "5장: 식당 가위는 1970년대 냉면 전문점에서 시작돼 지금은 거의 모든 한식당에서 씀 (Korea Times 2015-07-19).",
+  "6장: 도마 필요 없음, 불판 위에서 자르고 팬을 긁지 않음 (여러 가이드 공통 설명, 사실 단정 아님).",
+  "7장: 주방가위는 음식용으로 따로 씀. 위생 규제 근거는 찾지 못해 법·규정 언급은 뺌 (위키트리 기사: 용도 분리돼 위생 문제로 보기 어렵다).",
+  "8장: 떡볶이 긴 떡, 장어구이, 통닭, 잡채도 가위로 자르는 관행 (korea.net 영상·외국인 가이드 다수, 일반 관행). 이웃 나라 비교는 사용자 지시로 뺌.",
+  "9장: 많은 고깃집에서 직원이 굽고 잘라 줌 (외국인 가이드 다수). 모든 곳이 그렇지는 않아 'many'로 씀.",
+  "댓글: 가정에서 파·김·피자를 가위로 자름, 외국인이 사 가는 사례 (일반 관행, 수치 없음)."
+ ],
+ "photo_prompts": {
+  "hook": "Realistic editorial photograph of a Korean barbecue table, a hand holding stainless kitchen scissors cutting a strip of sizzling pork belly on a round grill, side dishes around, warm restaurant light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content2": "Realistic editorial close-up photograph of tongs holding a long strip of browned pork belly over a Korean charcoal grill while scissors snip it into bite-size pieces, smoke rising, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content3": "Realistic editorial photograph from above of a stainless bowl of Korean cold buckwheat noodles in icy broth with sliced cucumber, pear and half a boiled egg, a pair of kitchen scissors cutting the noodles, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content4": "Realistic editorial close-up photograph of whole red napa cabbage kimchi leaves on a small white dish being cut with kitchen scissors, restaurant table, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content6": "Realistic editorial close-up photograph of kitchen scissors cutting thick grilled pork directly on a hot round grill plate, no cutting board, sizzling, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content7": "Realistic editorial photograph of several sturdy stainless kitchen scissors and tongs drying in a dish rack in a restaurant kitchen, clean bright light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content8": "Realistic editorial photograph from above of a shallow pan of red spicy Korean rice cakes tteokbokki with long cylinder rice cakes, a pair of kitchen scissors cutting one rice cake in half, table setting, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content9": "Realistic editorial photograph of a restaurant server's hands in an apron cutting meat on a Korean barbecue grill for guests, guests' hands blurred at the edges, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "cta": "Realistic editorial photograph of a Korean barbecue table with a round grill, scissors and tongs resting on the side, warm light, softly blurred, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "stat": "Realistic editorial photograph of an old-style Korean noodle restaurant table with a stainless bowl of cold noodles and a pair of scissors beside it, nostalgic warm tone, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay."
+ }
+}
