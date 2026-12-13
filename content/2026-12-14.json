@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-14",
+ "weekday": "월요일",
+ "topic": "Many Korean barbecue restaurants use stools whose seat lifts open to a storage box, so guests put coats and bags inside to keep the grill smoke smell out. Many also hand out aprons, have ceiling exhaust pipes over each grill, and keep fabric deodorizer spray near the door or counter (Wikitree 2026-06-24 essay by a foreign writer). Winter coats are hard to wash, so it matters most in winter.",
+ "title": "In Korea, Your Chair Has a Closet",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "LIFT THE SEAT",
+   "headline": "In Korea, **your chair has a closet.**",
+   "note": "At a barbecue place, your coat goes inside the stool."
+  },
+  {
+   "type": "content",
+   "headline": "Lift **the lid**",
+   "body": "Many Korean barbecue places seat you on square stools. The cushion is a lid. Open it and there's a box underneath, just big enough for a coat and a bag."
+  },
+  {
+   "type": "content",
+   "headline": "Why? **The smoke**",
+   "body": "The grill sits in the middle of your table. Pork fat and charcoal smoke get into everything nearby, and a wool coat holds on to that smell for days."
+  },
+  {
+   "type": "content",
+   "headline": "Coat in, **lid down**",
+   "body": "Locals do it without thinking. Sit down, lift the seat, drop the coat and bag in, close it, then order. Out of the air, out of the smell."
+  },
+  {
+   "type": "content",
+   "headline": "An apron **for you**",
+   "body": "Many places also hand you an apron before the meat goes on. Grease spits off a hot grill, and nobody wants it on their sweater."
+  },
+  {
+   "type": "content",
+   "headline": "A pipe **over every grill**",
+   "body": "Look up. Many barbecue places hang a metal exhaust pipe above each table and pull it down close to the grill to suck the smoke away."
+  },
+  {
+   "type": "content",
+   "headline": "A spray **by the door**",
+   "body": "Some places keep a bottle of fabric deodorizer near the exit or the counter. After the meal, people spray their coat, their bag, even their hair."
+  },
+  {
+   "type": "content",
+   "headline": "Winter **makes it matter**",
+   "body": "You can wash a T-shirt tonight. A winter coat you can't, so in December the seat box fills up first."
+  },
+  {
+   "type": "content",
+   "headline": "Tip: **check your seat**",
+   "body": "If the stool has a seam under the cushion, it probably opens. Not sure? Ask the staff where your coat goes. They'll point at your chair."
+  },
+  {
+   "type": "cta",
+   "headline": "Korea, explained **by a Korean.**",
+   "body": "Follow for the context behind the things Korea does.",
+   "button": "FOLLOW @whatshotkorea",
+   "layout": "Headline and button centered low.",
+   "graphic": "A Korean barbecue table with a grill and stools, gently blurred behind the text.",
+   "design_note": "Use the account's established CTA treatment and amber highlight."
+  }
+ ],
+ "caption": "At many Korean barbecue places, the chair opens up.\n\nLift the cushion and there's a box for your coat and bag, so they don't come home smelling like grilled pork. Add an apron, a smoke pipe over the grill and a deodorizer spray by the door, and you get a whole system for one problem: the smell.\n\nWhere you live, how do you keep barbecue smoke off your clothes?",
+ "hashtags": [
+  "#korea",
+  "#southkorea",
+  "#koreanbbq",
+  "#koreanfood",
+  "#seoul",
+  "#koreanculture",
+  "#koreatravel",
+  "#explainkorea",
+  "#whatshotkorea",
+  "#seoulfood"
+ ],
+ "reply": "If your stool doesn't open, look for a big plastic bag. Some places give one out so you can wrap your coat before hanging it up. And if you forget everything, a lot of people just hang the coat outside on the balcony overnight when they get home. What's the smelliest food you've had to air out after?",
+ "fact_check": [
+  "1·2·4장: 고깃집 의자 밑 수납공간에 외투·가방을 넣어 냄새가 덜 배게 함 (위키트리 2026-06-24 외국인 필자 에세이, 해외 리뷰 여러 건). 모든 곳이 그렇지 않아 'many'로 씀.",
+  "3장: 테이블 가운데 불판 연기·기름 냄새가 옷에 뱀 (일반 관행·리뷰 공통).",
+  "5장: 앞치마 제공 (외국인 식당 가이드, 일반 관행). 'many'로 씀.",
+  "6장: 테이블마다 천장 배기 덕트 (일반 관행, 수치 없음).",
+  "7장: 입구·계산대 근처 섬유탈취제, 외투·머리카락·가방에 뿌림 (위키트리 2026-06-24). 'some'으로 씀.",
+  "8장: 겨울 외투는 매번 빨기 어려워 더 중요 (위키트리 2026-06-24).",
+  "9장: 직원에게 물으면 의자를 알려 줌 (일반 관행, 단정 피함).",
+  "댓글: 외투용 비닐봉투 제공하는 곳 있음, 집에 와서 베란다에 걸어 둠 (일반 관행, 'some'·'a lot of people'로 씀)."
+ ],
+ "photo_prompts": {
+  "hook": "Realistic editorial photograph of a Korean barbecue restaurant, a square wooden stool with its cushion lid lifted open showing a storage box with a folded winter coat inside, round grill table behind, warm light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content2": "Realistic editorial photograph close-up of a hand lifting the padded lid of a square Korean barbecue restaurant stool, revealing an empty storage box inside, warm restaurant light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content3": "Realistic editorial photograph of smoke rising from pork belly on a charcoal grill in the middle of a Korean restaurant table, side dishes around, hazy warm light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content4": "Realistic editorial photograph of a hand placing a dark wool coat and a handbag into the open storage box under a stool seat at a Korean barbecue restaurant, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content5": "Realistic editorial photograph of a red restaurant apron folded on a Korean barbecue table next to a round grill and side dishes, warm light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content6": "Realistic editorial photograph of a shiny metal exhaust pipe hanging from the ceiling down over a round charcoal grill on a Korean restaurant table, smoke being pulled up, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content7": "Realistic editorial photograph of a plain white fabric deodorizer spray bottle with no label on a wooden counter near a restaurant exit, coats hanging blurred behind, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content8": "Realistic editorial photograph of a row of empty square stools at a Korean barbecue restaurant in winter, low angle, no people in the frame, one lid slightly open with a puffy winter coat sleeve sticking out, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content9": "Realistic editorial photograph close-up of the seam under the cushion of a square restaurant stool, a finger pointing at the gap, Korean barbecue table blurred behind, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "cta": "Realistic editorial photograph of a Korean barbecue table with a round grill and square stools, warm light, softly blurred, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay."
+ }
+}
