@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-15",
+ "weekday": "화요일",
+ "topic": "In Korean winters, disposable iron-powder hot packs are an everyday item. Convenience stores sell them for about ₩1,000-1,800 each and often run 1+1 or 2+1 deals (GS25/CU listings on pyony.com). Types: shake pocket packs, stick-on packs for clothing, foot packs for shoes, reusable click packs, rechargeable warmers. Seoul has heated seats at 3,433 of 4,220 city bus shelters (Seoul 2023 press release). Korea Consumer Agency: 197 of 226 hot pack injury reports from 2015 to June 2018 were burns; never put on bare skin or use while sleeping.",
+ "title": "In Korea, Every Pocket Is Warm",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "WINTER ESSENTIAL",
+   "headline": "In Korea, **every pocket is warm.**",
+   "note": "Koreans carry their own little heater all winter."
+  },
+  {
+   "type": "content",
+   "headline": "Meet **the hot pack**",
+   "body": "A small paper pouch full of iron powder. Tear the plastic open and it slowly heats up as the iron meets the air. It stays warm for hours."
+  },
+  {
+   "type": "content",
+   "headline": "At **every counter**",
+   "body": "Every convenience store stacks them by the register in winter. One costs about ₩1,000 to ₩1,800, and 1+1 or 2+1 deals are everywhere."
+  },
+  {
+   "type": "content",
+   "headline": "One for **your pocket**",
+   "body": "The classic one goes in your coat pocket. Shake it, hold it, and your hands stay warm while you wait for the bus or walk to the subway."
+  },
+  {
+   "type": "content",
+   "headline": "One that **sticks**",
+   "body": "Stick-on packs go on the outside of your undershirt, on your back or belly. Your hands stay free, and your whole body feels warmer."
+  },
+  {
+   "type": "content",
+   "headline": "One for **your shoes**",
+   "body": "Foot packs are made to heat up even inside a shoe, where there's little air. Put them on top of your socks, under your toes."
+  },
+  {
+   "type": "content",
+   "headline": "Even **the bus stop** is warm",
+   "body": "In Seoul, most bus shelters have heated seats in winter. In 2023 the city counted them at 3,433 of its 4,220 shelters."
+  },
+  {
+   "type": "content",
+   "headline": "Hot, **but careful**",
+   "body": "They get hotter than you think. In Korea's consumer agency reports, 197 of 226 hot pack injuries were burns. Never put one on bare skin."
+  },
+  {
+   "type": "content",
+   "headline": "Tip: **don't sleep with it**",
+   "body": "Take it off before bed, and move it around every couple of hours. Done? It goes in the general trash bag."
+  },
+  {
+   "type": "cta",
+   "headline": "Korea, explained **by a Korean.**",
+   "body": "Follow for the context behind the things Korea does.",
+   "button": "FOLLOW @whatshotkorea",
+   "layout": "Headline and button centered low.",
+   "graphic": "A snowy Seoul street at night, gently blurred behind the text.",
+   "design_note": "Use the account's established CTA treatment and amber highlight."
+  }
+ ],
+ "caption": "In a Korean winter, almost everyone has a hot pack somewhere.\n\nA pouch of iron powder that heats up when you open it, sold at every convenience store counter for about a dollar. One for your pocket, one stuck on your back, one in your shoes. Seoul even heats the seats at most bus stops.\n\nHow do you stay warm when you're waiting outside in winter?",
+ "hashtags": [
+  "#korea",
+  "#southkorea",
+  "#koreanwinter",
+  "#seoul",
+  "#koreanculture",
+  "#koreatravel",
+  "#koreatips",
+  "#explainkorea",
+  "#whatshotkorea",
+  "#seoulwinter"
+ ],
+ "reply": "Visiting in winter? Grab a few at the first convenience store you see. They're light, cheap and fit in any pocket. Check the package too: most list how many hours they last, so pick a long one for a full day out. Which do you think you'd use most, the pocket one or the stick-on one?",
+ "fact_check": [
+  "2장: 철가루가 공기와 만나 산화하며 발열, 몇 시간 지속 (핫이슈캐치 11/5 핫팩 글, 제품 표시 10~24시간).",
+  "3장: 편의점 핫팩 1,200~1,800원, 1+1·2+1 행사 (펴니 GS25 푸르내 90g 1,300원·140g 1,400원·붙이는 40g 1,200원·쿠키런 180g 1,800원, CU 웅이 특대형 1,500원 1+1). '약 ₩1,000~₩1,800'로 씀.",
+  "4·5·6장: 주머니·붙이는·발 핫팩 종류와 사용 위치 (11/5 글). 붙이는 건 내복 위, 발 핫팩은 양말 위.",
+  "7장: 서울 시내버스 정류소 승차대 4,220곳 중 3,433곳 온열의자 (서울시 미디어허브 2023 '정류소 온열의자 3,433개소 확대'). 'most'로 씀.",
+  "8장: 한국소비자원 2015~2018.6 핫팩 위해사례 226건 중 197건 화상(87.2%).",
+  "9장: 잘 때 쓰지 않기, 2시간마다 위치 바꾸기, 다 쓴 건 종량제 봉투 (11/5 글 안전수칙).",
+  "댓글: 포장에 지속시간 표시 (일반 표시 관행)."
+ ],
+ "photo_prompts": {
+  "hook": "Realistic editorial photograph of a gloved hand holding a plain white disposable hand warmer pouch on a snowy Seoul street at night, warm city lights blurred behind, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content2": "Realistic editorial photograph close-up of hands tearing open a plain clear plastic wrapper around a plain white disposable hand warmer pouch, soft winter light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content3": "Realistic editorial photograph of a Korean convenience store checkout counter with a basket full of plain unbranded hand warmer packets beside the register, bright store lighting, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content4": "Realistic editorial photograph of a hand sliding a plain white hand warmer pouch into the pocket of a long black padded winter coat, at a city bus stop in winter, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content5": "Realistic editorial photograph of a plain white adhesive heat patch stuck on the back of a gray thermal undershirt, seen from behind at shoulder level, soft indoor light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content6": "Realistic editorial photograph of a thin plain white toe warmer patch stuck under the toes of a wool sock, next to a winter boot on a wooden floor, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content7": "Realistic editorial photograph of an empty glass bus shelter on a snowy Seoul street at dusk with a long bench seat, faint warm glow on the seat, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content8": "Realistic editorial photograph of a plain white hand warmer pouch resting on top of a knitted sweater sleeve, with a slight warm red tint of skin visible at the wrist edge suggesting heat, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "content9": "Realistic editorial photograph of a cozy bedroom at night with a used plain white hand warmer pouch placed on a bedside table away from the bed, warm lamp light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+  "cta": "Realistic editorial photograph of a snowy Seoul street at night with warm shop lights, gently blurred, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay."
+ }
+}
