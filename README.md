@@ -363,3 +363,9 @@ python -c "import os,post; post.load_env(); ig=os.environ['IG_USER_ID']; print(p
 | 2026-11-15 (일) | Double parking: leave the car in neutral, phone number on the dashboard, push-to-move etiquette | published via API to Facebook and Threads on 2026-11-16; Instagram failed once fetching 04.png and went up on a retry; Instagram and Threads first comments went up, Facebook's was refused with OAuth 200 |
 | 2026-11-16 (월) | Free flu shot for kids, pregnant women and seniors: NIP schedule, ID check, nearby clinics | published via API to Instagram, Facebook and Threads on 2026-11-17; Instagram and Threads first comments went up, Facebook's was refused with OAuth 200 |
 | 2026-11-17 (화) | Fan death: the 1927 newspaper warning, 2006 consumer agency alert, door-open and timer habits, what science says | published via API to Instagram, Facebook and Threads on 2026-11-18; Threads failed once fetching slide 04 and went up on retry; Instagram and Threads first comments went up, Facebook's was refused with OAuth 200 |
+
+## License
+
+The code is released under the MIT License; see `LICENSE`. The fonts in
+`fonts/` are not covered by it: Anton, Pretendard and Archivo are distributed
+by their authors under the SIL Open Font License 1.1.
