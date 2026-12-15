@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-16",
+  "weekday": "수요일",
+  "topic": "Korean schools make students change into indoor shoes (silnaehwa) at the entrance. Students carry a cloth shoe bag; many carry outdoor shoes to the classroom because shoe racks lose them (Hankook Gyoyuk Sinmun, 2012). Walking in with outdoor shoes breaks school rules (same). Flat white canvas indoor shoes were standard; a 2002 teacher column said they twist after one wash. JoongAng 2017: white shoes were the norm until the mid-2000s and three-stripe slides were a rebel symbol; now most middle and high schools use three-stripe slides as indoor shoes, about 3,000 won a pair. Reason: outdoor dust and dirt in classrooms. Visitor tip: take shoes off where there is a step up, shoe rack or slippers.",
+  "title": "In Korea, School Has Its Own Shoes",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "SCHOOL RULES",
+      "headline": "In Korea, **school has its own shoes.**",
+      "note": "Students change their shoes at the door. Every single day."
+    },
+    {
+      "type": "content",
+      "headline": "Shoes off **at the door**",
+      "body": "At the school entrance, students take off their outdoor shoes and put on indoor ones. Outdoor shoes don't go into the classroom."
+    },
+    {
+      "type": "content",
+      "headline": "The **shoe bag**",
+      "body": "So kids carry a small cloth bag just for their indoor shoes. Many take their outdoor shoes up to class in it too, so they don't go missing from the shoe rack."
+    },
+    {
+      "type": "content",
+      "headline": "Forgot them? **Trouble.**",
+      "body": "Walking into class in outdoor shoes counts as breaking the school rules. Some kids end up in socks for the day."
+    },
+    {
+      "type": "content",
+      "headline": "Once, **all white**",
+      "body": "For years the standard was flat white canvas shoes. A teacher wrote in 2002 that most of them came back twisted after a single wash."
+    },
+    {
+      "type": "content",
+      "headline": "Then **the three stripes**",
+      "body": "By the mid-2000s, cheap three-stripe rubber slides were a sign of a rebel. By 2017, most middle and high schools used them as the indoor shoe. A pair costs about ₩3,000."
+    },
+    {
+      "type": "content",
+      "headline": "Why **bother?**",
+      "body": "Teachers say outdoor shoes bring dust, mud and smell into the room where kids spend the whole day. Clean floors stay clean."
+    },
+    {
+      "type": "content",
+      "headline": "Not just **for kids**",
+      "body": "Teachers wear indoor slippers too. So do many office workers, who keep a pair under the desk and switch the moment they sit down."
+    },
+    {
+      "type": "content",
+      "headline": "Tip: **look at the floor**",
+      "body": "Visiting? A step up, a shoe rack or a row of slippers at the door means shoes off. You'll see it in homes, some restaurants, clinics and temples."
+    },
+    {
+      "type": "cta",
+      "headline": "Korea, explained **by a Korean.**",
+      "body": "Follow for the context behind the things Korea does.",
+      "button": "FOLLOW @whatshotkorea",
+      "layout": "Headline and button centered low.",
+      "graphic": "A snowy Seoul street at night, gently blurred behind the text.",
+      "design_note": "Use the account's established CTA treatment and amber highlight."
+    }
+  ],
+  "caption": "In Korea, school comes with a second pair of shoes.\n\nStudents switch into indoor shoes at the entrance every morning and carry a little shoe bag everywhere. White canvas shoes used to be the rule. Now it's mostly three-stripe rubber slides, about ₩3,000 a pair.\n\nDid your school make you change shoes?",
+  "hashtags": [
+    "#korea",
+    "#southkorea",
+    "#koreanschool",
+    "#koreanculture",
+    "#seoul",
+    "#koreatravel",
+    "#koreatips",
+    "#explainkorea",
+    "#whatshotkorea",
+    "#studentlife"
+  ],
+  "reply": "Visiting a Korean home, a temple or a floor-seating restaurant? Look for a step up or a shoe rack at the door, and take your shoes off there. Clean socks without holes help a lot. Did you ever have to wear indoor shoes, at school or anywhere else?",
+  "fact_check": [
+    "2·3·4장: 현관에서 실내화로 갈아 신음, 실내화 주머니, 신발장 분실 우려로 실외화를 교실까지 들고 감, 실외화로 교실 가면 규칙 위반 (한국교육신문 2012.4.5 이영관 '학교 신발장에 신발이 없다'). '양말로 지냄'은 일반 경험으로 'Some kids'로 약하게 씀.",
+    "5장: 흰 실내화, 세탁 후 뒤틀림 (한국교육신문 2002.11.14 이근철 대구인지초 교사 '뒤틀린 하얀 실내화').",
+    "6장: 2000년대 중반까지 흰 실내화 대부분·삼선은 반항 상징, 요즘 대다수 중고교 삼선을 실내화로, 새로 사면 3,000원 (중앙일보 2017.6.30 '삼선 슬리퍼는 어떻게 국민 슬리퍼가 되었나').",
+    "7장: 흙먼지·냄새로 실외화 반대하는 교직원 (2012 한국교육신문).",
+    "8·9장: 교사·사무실 슬리퍼, 신발 벗는 곳 구분은 일반 생활 관행."
+  ],
+  "photo_prompts": {
+    "hook": "Realistic editorial photograph of a row of white indoor school shoes and colorful three-stripe rubber slides lined up on a wooden school shoe rack at a Korean school entrance, morning light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content2": "Realistic editorial photograph of a student's feet stepping out of sneakers and into white indoor slippers at a school entrance with a shiny clean floor, seen from knee level down, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content3": "Realistic editorial photograph of a small navy cloth drawstring shoe bag with white indoor shoes inside, hanging from a child's school desk hook in a bright classroom, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content4": "Realistic editorial photograph of a child's feet in white socks standing on a polished classroom floor next to a desk leg, no shoes, soft daylight, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content5": "Realistic editorial photograph of a pair of slightly twisted white canvas indoor school shoes drying on a balcony rail after washing, soft sunlight, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content6": "Realistic editorial photograph of a pair of blue rubber slides with three white stripes on a school hallway floor, plain design without any logo, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content7": "Realistic editorial photograph of a clean bright Korean school hallway with a glossy floor and classroom doors, empty, morning light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content8": "Realistic editorial photograph of a pair of gray indoor slippers under an office desk next to a pair of black leather shoes, office carpet, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content9": "Realistic editorial photograph of the entrance of a Korean home with a raised floor step, shoes left neatly on the lower tiles and slippers waiting on the wooden floor above, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "cta": "Realistic editorial photograph of a snowy Seoul street at night with warm shop lights, gently blurred, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay."
+  }
+}
