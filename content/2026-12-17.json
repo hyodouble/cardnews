@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-17",
+  "weekday": "목요일",
+  "topic": "In Korea a true statement can be criminal defamation. Criminal Act art. 307(1): publicly stating facts that damage reputation, up to 2 years or a fine up to 5M won. Online, Network Act art. 70(1): up to 3 years or 30M won when done with intent to defame. Exception: art. 310, true and solely for the public interest. Supreme Court 2012do10392 overturned a conviction over 9 postpartum center reviews. Supreme Court 2022do699 (2024-01-04) upheld guilt for the Bad Fathers site with a suspended 1M won fine. Constitutional Court upheld art. 307(1) 5-4 on 2021-02-25. In November 2025 the president asked for a review of abolishing it; a July 2026 bill would limit it to serious private secrets. Still in force in December 2026.",
+  "title": "In Korea, Telling the Truth Can Be a Crime",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "TRUE STORY, REAL CHARGE",
+      "headline": "In Korea, **telling the truth can be a crime.**",
+      "note": "Every word can be real, and you can still be charged."
+    },
+    {
+      "type": "content",
+      "headline": "True, and **still defamation**",
+      "body": "Say something in public that damages someone's reputation, and you can be charged. Proving it's true isn't always enough to save you."
+    },
+    {
+      "type": "content",
+      "headline": "Up to **two years**",
+      "body": "The maximum is two years in prison or a ₩5 million fine. Spreading a lie is punished harder, but the truth isn't automatically safe."
+    },
+    {
+      "type": "content",
+      "headline": "Online, **it's tougher**",
+      "body": "Post it on the internet to smear someone and the limit goes up: three years or ₩30 million, even if the post is true."
+    },
+    {
+      "type": "content",
+      "headline": "Nine **bad reviews**",
+      "body": "A customer posted nine reviews about problems at a postpartum care center. A court found them guilty. In 2012 the Supreme Court threw that out: the reviews helped other parents."
+    },
+    {
+      "type": "content",
+      "headline": "The **Bad Fathers** case",
+      "body": "A website showed the faces and names of parents who didn't pay child support. A jury said not guilty, 7 to 0. In 2024 the top court upheld a guilty verdict, with the fine suspended."
+    },
+    {
+      "type": "content",
+      "headline": "The **way out**",
+      "body": "If it's true and it's for the public interest, you're not punished. The hard part is that you may have to argue that after someone reports you."
+    },
+    {
+      "type": "content",
+      "headline": "Judges **split 5 to 4**",
+      "body": "In 2021 the Constitutional Court kept the law by one vote. One side said online damage can't be undone. The other said it scares people away from fair criticism."
+    },
+    {
+      "type": "content",
+      "headline": "It **might change**",
+      "body": "In 2025 the president asked for a review of scrapping it. A 2026 bill would punish only exposing serious private secrets. For now, the law still stands."
+    },
+    {
+      "type": "cta",
+      "headline": "Korea, explained **by a Korean.**",
+      "body": "Follow for the context behind the things Korea does.",
+      "button": "FOLLOW @whatshotkorea",
+      "layout": "Headline and button centered low.",
+      "graphic": "A snowy Seoul street at night, gently blurred behind the text.",
+      "design_note": "Use the account's established CTA treatment and amber highlight."
+    }
+  ],
+  "caption": "In Korea, \"but it's true\" doesn't always get you out of trouble.\n\nPublicly sharing a real fact that hurts someone's reputation can be a crime. There's an exception for the public interest, and the country's top judges split 5 to 4 on keeping the law.\n\nShould telling the truth ever be a crime?",
+  "hashtags": [
+    "#korea",
+    "#southkorea",
+    "#koreanlaw",
+    "#koreanculture",
+    "#seoul",
+    "#freespeech",
+    "#koreatips",
+    "#explainkorea",
+    "#whatshotkorea",
+    "#livinginkorea"
+  ],
+  "reply": "Leaving a bad review in Korea? Stick to what happened to you, skip the insults, and don't post a staff member's name or face. Reviews that help other customers have been protected in court. This is general info, not legal advice. Would you still post the review?",
+  "fact_check": [
+    "2·3장: 형법 307조 1항 사실적시 2년 이하 징역·금고 또는 500만원 이하 벌금 (뉴시스 2021.2.25, 네이트 2026.7.26). 법령 원문은 law.go.kr 조문 로딩 실패와 k-skill-proxy 502로 직접 대조 못 함.",
+    "4장: 정보통신망법 70조 1항 비방 목적+사실 3년 이하 또는 3천만원 이하 (로톡 2026 개정 해설).",
+    "5장: 대법원 2012.11.29. 2012도10392 판결문 직접 확인. 후기 9회, 원심 유죄를 파기. 임산부 의사결정에 도움, 공공의 이익.",
+    "6장: 대법원 2024.1.4. 2022도699, 1심 배심원 7명 전원 무죄, 2심 벌금 100만원 선고유예, 대법원 확정 (서울신문 2024.1.4). 운영자 이름은 안 씀.",
+    "7장: 형법 310조 진실한 사실로서 오로지 공공의 이익.",
+    "8장: 헌재 2021.2.25. 2017헌마1113 5대4 합헌 (뉴시스).",
+    "9장: 2025년 11월 대통령 폐지 검토 지시, 2026.7.24 사생활 중대 비밀만 처벌하는 개정안 발의 (국민일보·네이트 2026.7.26). 10/29 뉴스핌은 후속 입법 지연, 12/4 로톡 글도 현행으로 설명."
+  ],
+  "photo_prompts": {
+    "hook": "Realistic editorial photograph of a wooden judge's gavel lying next to a smartphone on a dark wooden desk, dramatic side light, dark blank phone screen, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content2": "Realistic editorial photograph of two people seen from behind whispering at a small cafe table in Seoul, rainy window, muted light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content3": "Realistic editorial photograph of an empty courtroom with wooden benches and a plain judge's bench, cold daylight from high windows, no flags, no emblems, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content4": "Realistic editorial photograph of hands typing on a laptop keyboard in a dark room at night, screen glow on the fingers, screen not visible, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content5": "Realistic editorial photograph of a quiet nursery room with a small empty baby crib and a folded white blanket, a smartphone lying face down on a chair, soft morning light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content6": "Realistic editorial photograph of a child's small sneakers beside an empty adult shoe space at a dim apartment entrance, one warm ceiling light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content7": "Realistic editorial photograph of an old brass balance scale on a wooden table beside a thick closed plain book, window light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content8": "Realistic editorial photograph of a row of nine empty high-backed black leather chairs behind a long wooden bench in a formal hall, symmetrical, soft light, no emblems, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content9": "Realistic editorial photograph of a stack of plain blank documents and a fountain pen on a large empty wooden conference table, evening window light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "cta": "Realistic editorial photograph of a snowy Seoul street at night with warm shop lights, gently blurred, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay."
+  }
+}
