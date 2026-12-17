@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-18",
+  "weekday": "금요일",
+  "topic": "School violence records in Korean college admissions. Nine levels of action, from a written apology to expulsion, go on the school record. Since the 2026 intake every university must reflect them in every admission track. In early admissions for 2026, nine flagship national universities (Seoul National excluded) had 180 applicants with a record and 162 were rejected. December 18, 2026 is the deadline for early admission results for the 2027 intake.",
+  "title": "In Korea, Bullying Can Cost You College",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "IT'S ON YOUR RECORD",
+      "headline": "In Korea, **bullying can cost you college.**",
+      "note": "Today is the deadline for early admission results. Some students were out before they applied."
+    },
+    {
+      "type": "content",
+      "headline": "Every school, **every applicant**",
+      "body": "Since the 2026 intake, all universities have to count a school violence record. Grades, essays, the national exam: no route in skips it."
+    },
+    {
+      "type": "content",
+      "headline": "**162 of 180** rejected",
+      "body": "Nine big national universities got 180 early applicants with a bullying record in that first year. 162 of them were turned down."
+    },
+    {
+      "type": "content",
+      "headline": "There are **nine levels**",
+      "body": "A local committee scores each case on how serious, how long and how deliberate it was. Level 1 is a written apology. Level 8 is a forced transfer. Level 9 is expulsion."
+    },
+    {
+      "type": "content",
+      "headline": "It **outlasts graduation**",
+      "body": "The lightest levels are erased when you graduate. A suspension, class change or forced transfer stays for up to four years after. Expulsion is never erased."
+    },
+    {
+      "type": "content",
+      "headline": "Some schools **won't let you apply**",
+      "body": "Of 20 major Seoul universities, 16 block or disqualify students with a record in at least some tracks. The other four take points off."
+    },
+    {
+      "type": "content",
+      "headline": "The case that **changed it**",
+      "body": "In 2023 people learned that a senior official's son got into the country's top university after a forced transfer for bullying. His appointment was canceled a day after it was made."
+    },
+    {
+      "type": "content",
+      "headline": "So families **go to court**",
+      "body": "In Seoul, two out of three lawsuits over these cases came from the accused side, not the victim's. Lawyers say many are trying to keep it off the record before applications."
+    },
+    {
+      "type": "content",
+      "headline": "Did it **stop bullying?**",
+      "body": "Not yet. In the 2026 national survey 2.9% of students said they'd been bullied, the highest since 2013. Supporters call the rule fair. Critics say teenagers need a second chance."
+    },
+    {
+      "type": "cta",
+      "headline": "Korea, explained **by a Korean.**",
+      "body": "Follow for the context behind the things Korea does.",
+      "button": "FOLLOW @whatshotkorea",
+      "layout": "Headline and button centered low.",
+      "graphic": "A quiet Korean school gate in winter, gently blurred behind the text.",
+      "design_note": "Use the account's established CTA treatment and amber highlight."
+    }
+  ],
+  "caption": "In Korea, what you did to a classmate can follow you to your college application.\n\nEvery university now has to count a school violence record. In the first year, nine big national universities turned down 162 of the 180 early applicants who had one.\n\nFair, or should teenagers get a second chance?",
+  "hashtags": [
+    "#korea",
+    "#southkorea",
+    "#koreanschool",
+    "#koreanculture",
+    "#seoul",
+    "#studentlife",
+    "#koreatips",
+    "#explainkorea",
+    "#whatshotkorea",
+    "#collegeadmissions"
+  ],
+  "reply": "If you've seen The Glory, this is the real-life side of it. In Korea a student, parent or teacher can report school violence by calling 117. Did your school keep a record of bullying, or did it just get forgotten?",
+  "fact_check": [
+    "1장: 2027학년도 수시 합격자 발표 12월 18일까지 (교육을 비추다, 대교협 기본사항). 지원 전 탈락은 6장 지원 제한 대학 근거.",
+    "2장: 2026학년도부터 수시·정시 모든 전형 의무 반영, 2027학년도도 동일 (교육을 비추다, 세계일보 2026.11.18). 국외고 출신 등 예외 있음.",
+    "3장: 서울대 제외 9개 거점 국립대 2026학년도 수시 180명 지원, 162명(90%) 불합격 (교육언론창, 진선미 의원실 자료). 전국은 수시 75.2%, 정시 90.2% 불합격 (세계일보).",
+    "4장: 1~9호 조치, 심각성·지속성·고의성·반성·화해 점수 (세계일보 2026.11.18, 시행령 19조).",
+    "5장: 1~3호 졸업과 동시 삭제, 4·5호 졸업 후 2년, 6~8호 4년, 9호 삭제 안 됨 (뉴시스 2023.4.12, 로톡). 4~7호는 졸업 직전 심의로 조기 삭제 가능이라 up to로 씀.",
+    "6장: 진학사 분석, 서울 20개 대학 중 16개 일부 또는 전 전형 제한, 4개는 감점 등 (2026.6.15 보도).",
+    "7장: 2023년 2월 국가수사본부장 임명 취소, 아들 전학 처분 후 서울대 정시 합격 (뉴시스 2023.3.9). 이름 안 씀.",
+    "8장: 서울 2021~2025.6 행정소송 438건 중 가해자 292건, 66.6% (뉴시스 2025.9.28).",
+    "9장: 2026년 1차 실태조사 피해응답률 2.9% (교육부 2026.9.9 보도자료), 2013년 이후 최고 (언론 보도).",
+    "댓글: 국번 없이 117 학교폭력 신고 (easylaw, korea.kr). 24시간 여부는 최신 확인 못 해 뺌."
+  ],
+  "photo_prompts": {
+    "hook": "Realistic editorial photograph of an empty Korean high school classroom at dusk, one desk pushed apart from the rows, a dark school backpack on its chair, cold window light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content2": "Realistic editorial photograph of a Korean university campus gate road lined with bare winter trees, a few students seen from behind walking uphill in padded coats, overcast light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content3": "Realistic editorial photograph of a long row of empty wooden chairs in a quiet university hallway, one student in a dark coat seen from behind sitting alone at the far end, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content4": "Realistic editorial photograph of a plain meeting room with a long table, empty chairs, closed blank folders and glasses of water, cold daylight through blinds, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content5": "Realistic editorial photograph of a graduation bouquet lying on a school desk beside a plain closed folder, empty classroom behind, soft winter sunlight, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content6": "Realistic editorial photograph of a closed heavy iron campus gate in winter seen from outside, a student in a dark coat seen from behind standing before it, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content7": "Realistic editorial photograph of an empty wooden podium with several unbranded microphones in a dim press room, one spotlight, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content8": "Realistic editorial photograph of a parent and a teenage student in school uniform seen from behind climbing the stone steps of a plain courthouse building, grey sky, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content9": "Realistic editorial photograph of an empty school corridor in Korea with a single student in uniform seen from behind sitting on the floor by the windows, late afternoon light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "cta": "Realistic editorial photograph of a quiet Korean school gate and playground in light snow at dusk, gently blurred, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay."
+  }
+}
