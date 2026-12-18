@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-19",
+  "weekday": "토요일",
+  "topic": "Tetraphobia in Korea. The Sino-Korean word for four, sa, sounds the same as the character for death. Many elevators show F instead of 4 or jump from 3 to 5, hospitals and funeral homes usually skip the fourth floor and room 4, Incheon Airport has no gate 4, 44 or 244, and KT's Koreasat satellites went from 3 to 5 in 2006. It is a habit, not a rule: plenty of buildings print a plain 4.",
+  "title": "In Korea, the Elevator Skips Floor 4",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "LOOK AT THE BUTTONS",
+      "headline": "In Korea, **the elevator skips floor 4.**",
+      "note": "Where the 4 should be, you often find an F. Or nothing at all."
+    },
+    {
+      "type": "content",
+      "headline": "Four sounds like **death**",
+      "body": "Korean counts with two sets of numbers. In the one borrowed from Chinese characters, four is 'sa'. Death is also 'sa'. Same sound, so the number got the bad luck."
+    },
+    {
+      "type": "content",
+      "headline": "**F** is for four",
+      "body": "Many elevators print F in place of 4. Some just go 3, 5, 6. The floor is still there. It just goes by another name."
+    },
+    {
+      "type": "content",
+      "headline": "Hospitals **skip it most**",
+      "body": "Nobody wants to recover from surgery on the death floor. Hospitals and funeral homes usually leave out the 4th floor or room 4. Some put the machine rooms there."
+    },
+    {
+      "type": "content",
+      "headline": "No **gate 4 or 13**",
+      "body": "Incheon, Korea's main airport, has no gate 4, 13, 44 or 244. It skips the Korean bad number and the Western one too."
+    },
+    {
+      "type": "content",
+      "headline": "Even **satellites**",
+      "body": "Korea's communication satellites are named Koreasat 1, 2, 3, then 5. When the next one launched in 2006, number 4 was skipped."
+    },
+    {
+      "type": "content",
+      "headline": "Nobody wants **unit 404**",
+      "body": "An apartment number full of 4s can be harder to sell. Some developers leave 4 out when they number the buildings in a complex."
+    },
+    {
+      "type": "content",
+      "headline": "It's a **habit, not a rule**",
+      "body": "No law asks for any of this. Plenty of buildings print a plain 4, and one of Seoul's biggest hospitals has a 4th floor. Most people just don't want to be the one who tests it."
+    },
+    {
+      "type": "content",
+      "headline": "Does your building **skip 13?**",
+      "body": "In many Western towers the 13th floor goes missing for the same reason. Every country has a number it would rather not press."
+    },
+    {
+      "type": "cta",
+      "headline": "Korea, explained **by a Korean.**",
+      "body": "Follow for the context behind the things Korea does.",
+      "button": "FOLLOW @whatshotkorea",
+      "layout": "Headline and button centered low.",
+      "graphic": "A quiet Korean apartment lobby with closed elevator doors, gently blurred behind the text.",
+      "design_note": "Use the account's established CTA treatment and amber highlight."
+    }
+  ],
+  "caption": "In Korea, the elevator often goes 3, F, 5.\n\nFour is 'sa' in Korean, the same sound as death. So hospitals skip the 4th floor, Incheon Airport has no gate 4, and Korea's satellites went straight from 3 to 5.\n\nWhich number does your country avoid?",
+  "hashtags": [
+    "#korea",
+    "#southkorea",
+    "#koreanculture",
+    "#koreansuperstition",
+    "#seoul",
+    "#koreatravel",
+    "#koreatips",
+    "#explainkorea",
+    "#whatshotkorea",
+    "#tetraphobia"
+  ],
+  "reply": "Korean has a second, native set of numbers, and in that one four is 'net', which carries no bad luck at all. The taboo only sticks to the Chinese-based 'sa'. Have you ever pressed an F button and wondered where floor 4 went?",
+  "fact_check": [
+    "1·3장: 엘리베이터 4층 F 표기 또는 3층에서 5층으로 (Korea JoongAng Daily 2022.10.15, 인사이트 2026.11.13).",
+    "2장: 한자어 수사 사(四)와 죽을 사(死) 발음 같음 (위키백과 Tetraphobia, 연세춘추 2024.3.4).",
+    "4장: 병원·장례식장 4층·4호실 거의 생략 (위키백과), 병원 4층에 기계실 두기도 (연세춘추).",
+    "5장: 인천공항 4·44·244번 게이트 없음 (Korea JoongAng Daily 2022.10.15). 공항 공식 확인은 못 함.",
+    "5장: 인천공항 4·44·244번 게이트 없음 (Korea JoongAng Daily 2022.10.15), 13번 없음은 사용자 확인(12/18). 공항 공식 자료로는 확인 못 함.",
+    "7장: 4가 여러 개 든 호수(404 등)는 부동산 가치에 영향 (위키백과), 단지 설계 때 4 뺌 (연세춘추). 가격 수치는 없어 can be harder로 씀.",
+    "8장: 법 규정 없음(관행). 서울아산병원 층 안내에 4F 있음 (amc.seoul.kr 안내 페이지).",
+    "9장: 서양 건물 13층 생략 (인사이트 2026.11.13). 이웃나라 비교는 뺌.",
+    "댓글: 고유어 수사 넷은 금기 아님. 일제강점기 기원설(2005 국가보훈처)은 논란이라 안 씀."
+  ],
+  "photo_prompts": {
+    "hook": "Realistic editorial close-up photograph of a brushed steel elevator button panel in a Korean apartment building, round backlit buttons in a vertical column, the button labels blurred and unreadable, one button glowing amber, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content2": "Realistic editorial photograph of an old Korean hanja calligraphy brush resting on an inkstone beside a blank sheet of rice paper, soft window light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content3": "Realistic editorial photograph of a person's finger in a dark coat sleeve about to press a round elevator button, labels blurred and unreadable, cool lobby light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content4": "Realistic editorial photograph of a long quiet Korean hospital corridor with closed white doors, a folded wheelchair against the wall, soft fluorescent light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content5": "Realistic editorial photograph of a bright modern airport departure gate area with rows of empty seats and large windows onto a parked airliner at dusk, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content6": "Realistic photograph of a communication satellite with gold foil and solar panels orbiting above the blue curve of the Earth, deep black space, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content7": "Realistic editorial photograph of a plain Korean apartment hallway with identical closed metal front doors with digital door locks, door plates blank, evening light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content8": "Realistic editorial photograph of a busy Korean hospital lobby seen from above with people walking, motion blur, warm light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content9": "Realistic editorial photograph looking up at a tall glass office tower against a pale sky, rows of identical windows, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "cta": "Realistic editorial photograph of a quiet Korean apartment lobby with closed stainless elevator doors at night, gently blurred, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay."
+  }
+}
