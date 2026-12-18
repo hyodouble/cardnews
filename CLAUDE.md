@@ -35,3 +35,17 @@
 ## Source photos are not in the repo (2026-11-14)
 
 `assets/**/*.png` is git-ignored and was removed from the whole history to keep the repo small. Only photos were removed; `content/`, `img/`, prompts and scripts are all still tracked. The photos stay in `assets/<date>/` on the machine that made them, so render a day on that same machine. A clone made before 2026-11-14 has the old history: copy its `assets/` aside, then `git fetch && git reset --hard origin/master`.
+
+## Agent skills
+
+### Issue tracker
+
+Issues are tracked in this repo's GitHub Issues (via the `gh` CLI). See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: one `GLOSSARY.md` and `docs/adr/` at the repo root, created lazily. See `docs/agents/domain.md`.
