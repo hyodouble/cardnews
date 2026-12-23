@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-20",
+  "weekday": "일요일",
+  "topic": "Sanggyeonrye, the formal meeting of both families before a Korean wedding. Usually 3 to 6 months before the wedding, at a hanjeongsik restaurant in a private room, often halfway between the two families' cities. The couple or the groom's side usually pays. Parents lead the talk; the date and the hall get settled. Slang: a 'sanggyeonrye free-pass face'.",
+  "title": "In Korea, Two Families Must Meet Before the Wedding",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "BEFORE THE WEDDING",
+      "headline": "In Korea, **two families must meet** before the wedding.",
+      "note": "It has a name: sanggyeonrye. The parents talk. The couple sweats."
+    },
+    {
+      "type": "content",
+      "headline": "**Parents meet parents**",
+      "body": "The couple has already decided. Now both sets of parents sit down for one formal meal, usually 3 to 6 months before the wedding. This is where the families say yes."
+    },
+    {
+      "type": "content",
+      "headline": "A **private room**, a set menu",
+      "body": "In one survey, 78% held it at a hanjeongsik place, a Korean course meal with many small dishes. Over half picked a city halfway between the two families."
+    },
+    {
+      "type": "content",
+      "headline": "Who **pays the bill?**",
+      "body": "The couple split it 38% of the time, the groom paid 36%, his parents 14%, her parents 5%. About ₩80,000 per person. Who pays is often agreed in advance."
+    },
+    {
+      "type": "content",
+      "headline": "Suits on, **phones away**",
+      "body": "Everyone dresses up. The parents lead the talk and praise each other's child. The couple mostly pours drinks, smiles and prays nobody brings up money."
+    },
+    {
+      "type": "content",
+      "headline": "The **date, the hall**",
+      "body": "Wedding date and venue usually get settled here. Talk about the new home or gifts can turn tense, so many couples sort the money out before this dinner."
+    },
+    {
+      "type": "content",
+      "headline": "A face that **passes**",
+      "body": "Koreans even have a phrase for it: a 'sanggyeonrye free-pass face'. A look so polite and trustworthy that any parent would approve on sight."
+    },
+    {
+      "type": "content",
+      "headline": "It used to **decide everything**",
+      "body": "In old Korea, families arranged the match and weighed each other's background. Today couples choose for themselves. The meeting is what's left: the formal yes."
+    },
+    {
+      "type": "content",
+      "headline": "Do your parents **meet first?**",
+      "body": "In many countries families first meet at the rehearsal dinner or the wedding itself. In Korea, it's a step most couples don't skip."
+    },
+    {
+      "type": "cta",
+      "headline": "Korea, explained **by a Korean.**",
+      "body": "Follow for the context behind the things Korea does.",
+      "button": "FOLLOW @whatshotkorea",
+      "layout": "Headline and button centered low.",
+      "graphic": "A quiet private dining room in a Korean restaurant with an empty set table, gently blurred behind the text.",
+      "design_note": "Use the account's established CTA treatment and amber highlight."
+    }
+  ],
+  "caption": "In Korea, before the wedding there's another big day: sanggyeonrye.\n\nBoth sets of parents meet for one formal dinner, usually in a private room at a Korean course-meal restaurant. The date gets set, the bill gets argued over, and the couple tries not to breathe.\n\nWhen did your family first meet your partner's?",
+  "hashtags": [
+    "#korea",
+    "#southkorea",
+    "#koreanculture",
+    "#koreanwedding",
+    "#seoul",
+    "#koreatravel",
+    "#koreatips",
+    "#explainkorea",
+    "#whatshotkorea",
+    "#sanggyeonrye"
+  ],
+  "reply": "Before the parents meet, each partner usually visits the other's family alone first, a nervous home visit with a gift of fruit in hand. The sanggyeonrye only comes after both sides have met the new person. Did your parents meet your partner's before the wedding, or on the day itself?",
+  "fact_check": [
+    "2·3·4장: 듀오 2030 기혼남녀 500명 상견례 설문 (파이낸셜뉴스 2024.3.4). 시기 3~6개월 전 36.0%(최다), 한정식 78.4%, 양가 중간 지점 53.2%, 비용 반반 38.4%·신랑 35.8%·신랑 부모 14.4%·신부 부모 5.2%, 1인 평균 약 8만원.",
+    "2장: 3~6개월 전은 최다 응답(36%)이라 usually로 씀.",
+    "4장: 누가 낼지 미리 합의 권장 (GQ Korea 2025.3.12).",
+    "5장: 정장, 부모가 대화 주도 (linguasia Korean in-laws, The Knot Korean wedding traditions). 마지막 문장은 농담.",
+    "6장: 상견례 전에 예물·신혼집 등 돈 문제 미리 정리 권장 (브런치 기혼자 후기, GQ Korea). 날짜·식장 정하는 자리라는 설명은 여러 가이드 공통.",
+    "7장: '상견례 프리패스상'은 흔한 신조어(기사·커뮤니티 다수).",
+    "8장: 전통 의혼(議婚), 양가가 혼담과 집안 따짐 (위키백과 Marriage in Korea, 사례).",
+    "9장: 다른 나라 일반론. 특정 나라 이름 안 씀.",
+    "댓글: 상견례 전 각자 상대 집 인사(과일 선물)는 일반 관행, 통계 없음."
+  ],
+  "photo_prompts": {
+    "hook": "Realistic editorial photograph of a private dining room in an upscale Korean restaurant, a long low table set with many small banchan dishes, brass spoons and chopsticks, six empty cushioned chairs, warm paper-screen light, square 1:1, no people, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content2": "Realistic editorial photograph of two pairs of older hands, one pair on each side of a restaurant table, a formal bow of greeting implied, dark suit sleeves and a hanbok-inspired silk sleeve, cropped at the wrists, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content3": "Realistic overhead photograph of a Korean hanjeongsik course meal, a table covered with many small ceramic dishes of banchan, grilled fish, japchae and soup, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content4": "Realistic editorial photograph of a small leather bill folder resting on the corner of a restaurant table beside a cup of barley tea, a hand in a suit sleeve reaching toward it, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content5": "Realistic editorial photograph of a young man's hands in a navy suit pouring from a green glass bottle into a small cup held out with two hands across a restaurant table, cropped below the shoulders, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content6": "Realistic editorial photograph of an elegant empty Korean wedding hall with rows of white chairs, a flower-lined aisle and soft chandelier light, square 1:1, no people, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content7": "Realistic editorial photograph of a young man from behind adjusting his tie in front of a restaurant's wooden sliding door, neat haircut, dark suit, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content8": "Realistic editorial photograph of a traditional Korean hanok courtyard with paper doors and a folded silk wedding cloth on a low wooden tray, soft morning light, square 1:1, no people, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "content9": "Realistic editorial photograph of a long dinner table outdoors with string lights and wine glasses, rehearsal dinner mood, gently blurred, square 1:1, no people, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay.",
+    "cta": "Realistic editorial photograph of a quiet private dining room in a Korean restaurant with an empty set table and paper-screen doors, gently blurred, square 1:1, no people, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, calm lower third for text overlay."
+  }
+}
