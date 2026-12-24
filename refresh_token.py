@@ -10,10 +10,9 @@ A page token derived from a long-lived user token does not expire, so this
 runs once per scope change rather than on a schedule.
 """
 import os
-import re
 import sys
 
-from post import GRAPH, call, load_env
+from post import GRAPH, call, load_env, save_env
 
 
 def main():
@@ -61,13 +60,7 @@ def main():
             print(f"WARNING: {want} still missing -- comments will fail",
                   file=sys.stderr)
 
-    # Rewrite in place so the comments and the other keys survive.
-    with open(".env", encoding="utf-8") as fh:
-        env = fh.read()
-    env = re.sub(r"^PAGE_TOKEN=.*$", "PAGE_TOKEN=" + token, env,
-                 count=1, flags=re.M)
-    with open(".env", "w", encoding="utf-8", newline="\n") as fh:
-        fh.write(env)
+    save_env("PAGE_TOKEN", token)
     print("PAGE_TOKEN updated in .env")
 
 

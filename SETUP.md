@@ -48,7 +48,7 @@ cp .env.example .env      # then fill it in, see below
 | `THREADS_USER_ID` | Threads profile id | In `.env.example`, not secret |
 | `PAGE_TOKEN` | Page token used for Instagram **and** Facebook publishing | Derived by `adopt_system_token.py` |
 | `SYSTEM_TOKEN` | Meta system-user token, no expiry | Meta business settings, see step 3 |
-| `THREADS_TOKEN` | Threads publishing token | Threads API, separate from the Graph tokens |
+| `THREADS_TOKEN` | Threads publishing token | Threads API, separate from the Graph tokens. Lasts 60 days; `post.py` renews it in the last two weeks. If nothing is published for that long it expires and has to be reissued by hand |
 | `APP_ID` / `APP_SECRET` | Meta app credentials | Only needed by the legacy `refresh_token.py` path |
 
 Only `PAGE_TOKEN`, `SYSTEM_TOKEN`, `THREADS_TOKEN` and `APP_SECRET` are secret.

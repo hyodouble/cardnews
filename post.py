@@ -37,6 +37,16 @@ def load_env(path=".env"):
             os.environ.setdefault(key.strip(), value.strip())
 
 
+def save_env(key, value, path=".env"):
+    """Rewrite one line in place so the comments and the other keys survive."""
+    with open(path, encoding="utf-8") as fh:
+        env = fh.read()
+    env = re.sub(rf"^{key}=.*$", lambda _: f"{key}={value}", env,
+                 count=1, flags=re.M)
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(env)
+
+
 def call(url, params, method="POST"):
     data = urllib.parse.urlencode(params).encode()
     if method == "GET":
@@ -49,6 +59,30 @@ def call(url, params, method="POST"):
     except urllib.error.HTTPError as exc:
         # Meta puts the actual reason in the body; the status line alone is useless.
         raise RuntimeError(f"{exc.code} {url}: {exc.read().decode()[:500]}") from None
+
+
+def fresh_threads_token(token):
+    """Renew the 60-day Threads token during its last two weeks.
+
+    An expired token cannot be renewed, only reissued by hand, so every publish
+    checks. A failed renewal must not stop the post: the old token still works
+    until it expires.
+    """
+    try:
+        expires = call(f"{THREADS}/debug_token",
+                       {"input_token": token, "access_token": token},
+                       "GET")["data"]["expires_at"]
+        if expires - time.time() > 14 * 86400:
+            return token
+        new = call("https://graph.threads.com/refresh_access_token",
+                   {"grant_type": "th_refresh_token", "access_token": token},
+                   "GET")["access_token"]
+        save_env("THREADS_TOKEN", new)
+    except Exception as exc:
+        print(f"threads token renewal FAILED: {exc}", file=sys.stderr)
+        return token
+    print("threads token renewed for 60 days")
+    return new
 
 
 def wait_ready(base, container_id, token, tries=20):
@@ -204,12 +238,15 @@ def main(argv):
 
     # Instagram publishing runs on the page token too, so one token covers both.
     page_token = os.environ.get("PAGE_TOKEN", "")
+    threads_token = os.environ.get("THREADS_TOKEN")
+    if threads_token:
+        threads_token = fresh_threads_token(threads_token)
     targets = [
         ("instagram", post_instagram, reply_graph,
          os.environ.get("IG_USER_ID"), page_token),
         # Facebook dropped 2026-12-01: no reach worth the run. post_facebook stays for a revert.
         ("threads", post_threads, reply_threads,
-         os.environ.get("THREADS_USER_ID"), os.environ.get("THREADS_TOKEN")),
+         os.environ.get("THREADS_USER_ID"), threads_token),
     ]
     posted = 0
     for name, fn, replier, target_id, token in targets:
