@@ -12,6 +12,7 @@ public URLs, never file uploads. The script turns each local path into
 BASE_URL/<path> and hands that to Meta.
 """
 import hashlib
+import itertools
 import json
 import re
 import os
@@ -103,19 +104,19 @@ def wait_ready(base, container_id, token, tries=20):
     raise TimeoutError(f"container {container_id} never finished")
 
 
-def post_instagram(urls, caption, ig_id, token):
+def post_instagram(images, caption, ig_id, token):
     # Meta rejects a carousel with one child, so a single image posts on its own.
-    if len(urls) == 1:
+    if len(images) == 1:
         container = call(f"{GRAPH}/{ig_id}/media",
-                         {"image_url": urls[0], "caption": caption,
+                         {**images[0], "caption": caption,
                           "access_token": token})["id"]
         wait_ready(GRAPH, container, token)
         return call(f"{GRAPH}/{ig_id}/media_publish",
                     {"creation_id": container, "access_token": token})
     children = [
         call(f"{GRAPH}/{ig_id}/media",
-             {"image_url": u, "is_carousel_item": "true", "access_token": token})["id"]
-        for u in urls
+             {**image, "is_carousel_item": "true", "access_token": token})["id"]
+        for image in images
     ]
     parent = call(f"{GRAPH}/{ig_id}/media", {
         "media_type": "CAROUSEL",
@@ -128,8 +129,9 @@ def post_instagram(urls, caption, ig_id, token):
                 {"creation_id": parent, "access_token": token})
 
 
-def post_facebook(urls, caption, page_id, token):
+def post_facebook(images, caption, page_id, token):
     """Unpublished photos first, then one post that carries them all."""
+    urls = [image["image_url"] for image in images]
     if len(urls) == 1:
         return call(f"{GRAPH}/{page_id}/photos",
                     {"url": urls[0], "message": caption, "access_token": token})
@@ -166,19 +168,19 @@ def fit_threads(caption):
     return head
 
 
-def post_threads(urls, caption, user_id, token):
-    if len(urls) == 1:
+def post_threads(images, caption, user_id, token):
+    if len(images) == 1:
         container = call(f"{THREADS}/{user_id}/threads",
-                         {"media_type": "IMAGE", "image_url": urls[0],
+                         {"media_type": "IMAGE", **images[0],
                           "text": fit_threads(caption), "access_token": token})["id"]
         wait_ready(THREADS, container, token)
         return call(f"{THREADS}/{user_id}/threads_publish",
                     {"creation_id": container, "access_token": token})
     children = [
         call(f"{THREADS}/{user_id}/threads",
-             {"media_type": "IMAGE", "image_url": u,
+             {"media_type": "IMAGE", **image,
               "is_carousel_item": "true", "access_token": token})["id"]
-        for u in urls
+        for image in images
     ]
     # Children are built asynchronously; a parent referencing an unfinished one
     # is rejected as an invalid carousel item.
@@ -213,7 +215,8 @@ def reply_threads(post_id, text, user_id, token):
                 {"creation_id": container, "access_token": token})
 
 
-def main(argv):
+def main(argv, alts=()):
+    """alts: one description per image, in the same order. May be left out."""
     reply = ""
     if "--reply" in argv:
         i = argv.index("--reply")
@@ -227,14 +230,15 @@ def main(argv):
     base = os.environ["BASE_URL"].rstrip("/")
     # ?v=<hash> makes the CDN fetch this exact render. Without it, a re-rendered
     # date (same path, new picture) went out with the old cached slides.
-    urls = []
-    for p in paths:
+    images = []
+    for p, alt in itertools.zip_longest(paths, alts[:len(paths)]):
         digest = hashlib.md5(open(p, "rb").read()).hexdigest()
         url = f"{base}/{p.replace(os.sep, '/')}?v={digest[:10]}"
         with urllib.request.urlopen(url) as r:
             if hashlib.md5(r.read()).hexdigest() != digest:
                 sys.exit(f"Pages still serves an older {p} -- wait for the deploy, then retry")
-        urls.append(url)
+        # Meta takes 1,000 characters of alt text on both platforms.
+        images.append({"image_url": url, **({"alt_text": alt[:1000]} if alt else {})})
 
     # Instagram publishing runs on the page token too, so one token covers both.
     page_token = os.environ.get("PAGE_TOKEN", "")
@@ -255,7 +259,7 @@ def main(argv):
             print(f"{name} skipped: missing id or token in .env", file=sys.stderr)
             continue
         try:
-            result = fn(urls, caption, target_id, token)
+            result = fn(images, caption, target_id, token)
             posted += 1
             print(name, result)
         except Exception as exc:  # one dead platform must not block the others

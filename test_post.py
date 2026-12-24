@@ -1,10 +1,13 @@
 """Self-check for the parts of post.py that are easy to get wrong."""
+import glob
+import json
 import os
 import sys
 import tempfile
 import time
 
 import post
+import publish_today
 
 
 def test_wait_ready_polls_until_finished():
@@ -78,6 +81,38 @@ def test_threads_token_renews_only_near_expiry():
     post.call = meta(3)
     assert post.fresh_threads_token("old") == "new"
     assert saved == [("THREADS_TOKEN", "new")]
+
+
+def test_every_slide_goes_out_with_its_words():
+    sent = []
+
+    def fake_call(url, params, method="POST"):
+        sent.append(params)
+        return {"id": "1", "status": "FINISHED", "status_code": "FINISHED"}
+
+    post.call, post.time.sleep = fake_call, lambda _: None
+    images = [{"image_url": "a", "alt_text": "one"}, {"image_url": "b"}]
+    for publish in (post.post_instagram, post.post_threads):
+        sent.clear()
+        publish(images, "caption", "1", "tok")
+        children = [p for p in sent if p.get("is_carousel_item")]
+        assert [(p["image_url"], p.get("alt_text")) for p in children] \
+            == [("a", "one"), ("b", None)], children
+        sent.clear()
+        publish(images[:1], "caption", "1", "tok")
+        assert sent[0]["alt_text"] == "one", sent[0]
+
+
+def test_alt_text_reads_like_the_slide():
+    assert publish_today.alt_text({
+        "type": "hook", "kicker": "MERRY CHRISTMAS",
+        "headline": "In Korea, you spend **Christmas with Kevin.**",
+        "note": "Yes, that Kevin?", "layout": "not on the slide",
+    }) == "MERRY CHRISTMAS. In Korea, you spend Christmas with Kevin. Yes, that Kevin?"
+    for path in glob.glob("content/*.json"):
+        with open(path, encoding="utf-8") as fh:
+            for slide in json.load(fh).get("slides", []):  # a greeting day has none
+                assert 0 < len(publish_today.alt_text(slide)) <= 1000, (path, slide)
 
 
 def test_windows_paths_become_urls():

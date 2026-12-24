@@ -29,6 +29,17 @@ def log(message):
         fh.write(line + "\n")
 
 
+def alt_text(slide):
+    """The words on the slide, in reading order.
+
+    A slide is a picture of text. Without this, neither a screen reader nor a
+    search engine can read any of it.
+    """
+    words = [slide.get(key, "").replace("**", "").strip()
+             for key in ("kicker", "stat", "headline", "body", "note", "button")]
+    return " ".join(w if w[-1] in ".?!\"" else w + "." for w in words if w)
+
+
 def main(argv):
     os.chdir(os.path.dirname(os.path.abspath(__file__)))
     date = argv[1] if len(argv) > 1 else datetime.date.today().isoformat()
@@ -56,7 +67,7 @@ def main(argv):
 
     log(f"{date}: publishing {day['title']}")
     try:
-        posted = post.main(argv)
+        posted = post.main(argv, [alt_text(s) for s in day.get("slides", [])])
     except SystemExit as exc:  # post.py exits on unreachable images
         log(f"{date}: post.py stopped -- {exc}")
         return 1
