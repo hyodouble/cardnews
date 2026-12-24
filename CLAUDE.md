@@ -49,3 +49,7 @@ Default vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-
 ### Domain docs
 
 Single-context: one `GLOSSARY.md` and `docs/adr/` at the repo root, created lazily. See `docs/agents/domain.md`.
+
+## STATUS.md
+
+작업을 끝낼 때 `STATUS.md`도 고쳐서 같이 커밋한다. 아이폰 앱(channel-dash)이 이 파일을 읽는다. `지금:` 한 줄에 현재 상태를 쓰고, `## 할 일`에는 사용자가 시작하거나 눌러야 끝나는 일만 `- [ ] 2026-12-25 할 일 https://주소` 형식으로 쓴다. 날짜는 마감이고, 날짜와 주소는 있을 때만 쓴다. 끝난 줄은 지운다. 이 레포는 공개라 개인정보를 쓰지 않는다.
