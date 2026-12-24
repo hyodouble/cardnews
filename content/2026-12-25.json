@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-25",
+  "weekday": "금요일",
+  "topic": "Spending Christmas with Kevin. In Korea, 'I'll be home with Kevin' is a joke meaning no date and no plans, just Home Alone on TV. The film sold about 780,000 tickets in Seoul in 1991, reached Korean TV as a KBS Christmas special in 1993, and movie channels still run the series every Christmas.",
+  "title": "In Korea, You Spend Christmas With Kevin",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "MERRY CHRISTMAS",
+      "headline": "In Korea, you spend **Christmas with Kevin.**",
+      "note": "Yes, that Kevin. The kid from Home Alone."
+    },
+    {
+      "type": "content",
+      "headline": "\"I'll be home **with Kevin**\"",
+      "body": "Ask a Korean about Christmas plans and you may hear this. It means no date, no party, just the couch and Home Alone on TV."
+    },
+    {
+      "type": "content",
+      "headline": "A joke **for singles**",
+      "body": "Christmas in Korea is a big day for couples. So if you're single, you say you have plans with Kevin. He's home alone too."
+    },
+    {
+      "type": "content",
+      "headline": "On TV **since 1993**",
+      "body": "Public broadcaster KBS ran Home Alone as a Christmas special in 1993, then again the next year. Other channels joined in, and a habit was born."
+    },
+    {
+      "type": "content",
+      "headline": "Three movies, **back to back**",
+      "body": "This year one movie channel booked Home Alone 1, 2 and 3 in a row on Christmas Eve. Then all three again on Christmas Day."
+    },
+    {
+      "type": "content",
+      "headline": "It opened **in July**",
+      "body": "Home Alone reached Korean theaters in the summer of 1991. It still sold about 780,000 tickets in Seoul alone. Christmas TV did the rest."
+    },
+    {
+      "type": "content",
+      "headline": "Kevin has **a rival**",
+      "body": "Harry Potter marathons run at Christmas too. One cable channel even asked viewers to spend the day with Harry instead of Kevin."
+    },
+    {
+      "type": "content",
+      "headline": "Kevin **in 4K**",
+      "body": "This Christmas Day, the Korean Film Archive in Seoul is showing Home Alone 2 in 4K for the first time in Korea. Tickets are free."
+    },
+    {
+      "type": "content",
+      "headline": "Fans **younger than the movie**",
+      "body": "The high schoolers who made the Kevin joke in 2016 weren't even born when it came out. They know him from TV, every December. Who's on your TV at Christmas?"
+    },
+    {
+      "type": "cta",
+      "headline": "Korea, explained **by a Korean.**",
+      "body": "Follow for the context behind the things Korea does.",
+      "button": "FOLLOW @whatshotkorea",
+      "layout": "Headline and button centered low.",
+      "graphic": "A cozy Korean living room at night with a small Christmas tree and a glowing TV, gently blurred behind the text.",
+      "design_note": "Use the account's established CTA treatment and amber highlight."
+    }
+  ],
+  "caption": "Merry Christmas from Korea, where a lot of people are spending the day with Kevin.\n\nHome Alone has been a Christmas TV regular here since the 1990s. So \"I'll be home with Kevin\" became the standard joke for anyone without a date.\n\nWhat movie is always on TV at Christmas where you live?",
+  "hashtags": [
+    "#korea",
+    "#southkorea",
+    "#koreanculture",
+    "#christmasinkorea",
+    "#homealone",
+    "#seoul",
+    "#koreatips",
+    "#explainkorea",
+    "#whatshotkorea",
+    "#merrychristmas"
+  ],
+  "reply": "The Korean title is 'Na Hollo Jibe', which means 'Alone at Home'. In 1997, Korean TV aired part 1 and part 2 across Christmas Eve and Christmas Day, and people have been meeting Kevin in December ever since. Are you with family, with a date, or with Kevin today?",
+  "fact_check": [
+    "2·3·7장: 고등학생들이 'I'll just be at home with Kevin'이라고 답함, 케이블 채널 해리포터 마라톤 광고 문구 '케빈 대신 해리포터' (Resonate 2016.12.26).",
+    "4장: 1993년 KBS 성탄 특선, 이듬해 재방영, 1996년 MBC 속편 방영 (전남일보/진일보 2026.12). 단일 출처.",
+    "5장: OCN 12/24 19:10부터 1·2·3편, 12/25 13:30부터 1·2·3편 (톱스타뉴스 2026.12.24, OCN 공식 편성표 인용).",
+    "6장: 서울 관객 약 78만 명 (전남일보/진일보 2026.12), 한국 개봉 1991.7.6 (The Numbers).",
+    "8장: 한국영상자료원 기획전, 12/25 나 홀로 집에 2 국내 최초 4K 복원판 상영, 관람료 무료 (연합뉴스 2026.12.9).",
+    "9장: 2016년 기사 속 고등학생들은 영화 개봉 때 태어나지 않음 (Resonate 2016.12.26). 폴란드 이야기는 사용자 지시로 뺌.",
+    "사진: 영화 장면·배우 얼굴 안 씀(저작권·초상).",
+    "댓글: 1997년 이브와 당일에 1·2편 연속 방송 (전남일보/진일보 2026.12)."
+  ],
+  "photo_prompts": {
+    "hook": "Realistic editorial photograph of a cozy modern Korean apartment living room at night, a glowing TV screen with a soft abstract snowy light, a small Christmas tree with warm lights, one person on a sofa seen from behind under a blanket, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, no movie characters, calm lower third for text overlay.",
+    "content2": "Realistic editorial photograph of two feet in thick red winter socks resting on a low wooden coffee table in a Korean living room, a TV glowing softly out of focus, Christmas lights in the background, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, no movie characters, calm lower third for text overlay.",
+    "content3": "Realistic editorial photograph of one person in a padded coat seen from behind walking alone past a bright Christmas light display on a Seoul street, blurred couples in the distance seen from behind, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, no movie characters, calm lower third for text overlay.",
+    "content4": "Realistic editorial photograph of an old 1990s box television glowing with soft blank light in a retro Korean living room with a yellow linoleum floor, a small tinsel Christmas tree beside it, no people, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, no movie characters, calm lower third for text overlay.",
+    "content5": "Realistic editorial photograph of a hand holding a plain black TV remote toward a softly glowing blurred screen in a dark living room, a bowl of tangerines on the table, fairy lights, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, no movie characters, calm lower third for text overlay.",
+    "content6": "Realistic editorial photograph of a crowded 1990s style movie theater seen from the back row, silhouettes of the audience from behind, a bright blank white screen, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, no movie characters, calm lower third for text overlay.",
+    "content7": "Realistic editorial photograph of a pair of plain round glasses and a striped knitted scarf on a sofa armrest next to a bowl of popcorn, warm Christmas lights behind, no people, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, no movie characters, calm lower third for text overlay.",
+    "content8": "Realistic editorial photograph of a small modern cinema hall with empty red seats and a projector beam lighting a blank screen, a small Christmas wreath on the wall, no people, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, no movie characters, calm lower third for text overlay.",
+    "content9": "Realistic editorial photograph of two Korean teenagers seen from behind sitting on a living room floor under a shared blanket, watching a softly glowing blurred TV, a bowl of tangerines and small Christmas lights beside them, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, no movie characters, calm lower third for text overlay.",
+    "cta": "Realistic editorial photograph of a cozy Korean living room at night with a small Christmas tree, a tray of tangerines and a softly glowing TV, gently blurred, no people, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, no movie characters, calm lower third for text overlay."
+  }
+}
