@@ -67,7 +67,8 @@ def main(argv):
 
     log(f"{date}: publishing {day['title']}")
     try:
-        posted = post.main(argv, [alt_text(s) for s in day.get("slides", [])])
+        posted = post.main(argv, [alt_text(s) for s in day.get("slides", [])],
+                           topic=day.get("threads_topic", "Korea"))
     except SystemExit as exc:  # post.py exits on unreachable images
         log(f"{date}: post.py stopped -- {exc}")
         return 1

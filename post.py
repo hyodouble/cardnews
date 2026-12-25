@@ -11,6 +11,7 @@ Images must already be pushed to GitHub Pages -- the Meta APIs only accept
 public URLs, never file uploads. The script turns each local path into
 BASE_URL/<path> and hands that to Meta.
 """
+import functools
 import hashlib
 import itertools
 import json
@@ -168,11 +169,13 @@ def fit_threads(caption):
     return head
 
 
-def post_threads(images, caption, user_id, token):
+def post_threads(images, caption, user_id, token, topic=""):
+    # One topic per post, on the post itself and not on its slides. This is not a hashtag.
+    text = {"text": fit_threads(caption), **({"topic_tag": topic} if topic else {})}
     if len(images) == 1:
         container = call(f"{THREADS}/{user_id}/threads",
-                         {"media_type": "IMAGE", **images[0],
-                          "text": fit_threads(caption), "access_token": token})["id"]
+                         {"media_type": "IMAGE", **images[0], **text,
+                          "access_token": token})["id"]
         wait_ready(THREADS, container, token)
         return call(f"{THREADS}/{user_id}/threads_publish",
                     {"creation_id": container, "access_token": token})
@@ -189,7 +192,7 @@ def post_threads(images, caption, user_id, token):
     parent = call(f"{THREADS}/{user_id}/threads", {
         "media_type": "CAROUSEL",
         "children": ",".join(children),
-        "text": fit_threads(caption),
+        **text,
         "access_token": token,
     })["id"]
     wait_ready(THREADS, parent, token)
@@ -215,8 +218,9 @@ def reply_threads(post_id, text, user_id, token):
                 {"creation_id": container, "access_token": token})
 
 
-def main(argv, alts=()):
-    """alts: one description per image, in the same order. May be left out."""
+def main(argv, alts=(), topic=""):
+    """alts: one description per image, in the same order. May be left out.
+    topic: the Threads topic, 1 to 50 characters, no period and no ampersand."""
     reply = ""
     if "--reply" in argv:
         i = argv.index("--reply")
@@ -249,7 +253,7 @@ def main(argv, alts=()):
         ("instagram", post_instagram, reply_graph,
          os.environ.get("IG_USER_ID"), page_token),
         # Facebook dropped 2026-12-01: no reach worth the run. post_facebook stays for a revert.
-        ("threads", post_threads, reply_threads,
+        ("threads", functools.partial(post_threads, topic=topic), reply_threads,
          os.environ.get("THREADS_USER_ID"), threads_token),
     ]
     posted = 0

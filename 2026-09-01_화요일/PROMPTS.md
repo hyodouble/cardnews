@@ -122,7 +122,7 @@ Ends the set on the same city the first slide started in.
 
 ## 실제 생성 기록 (2026-08-31)
 
-Gemini 계정 `hoohihi123123@gmail.com`, 이미지 모드(Nano Banana 2)로 10장 전부 생성. 출력은 2048x2048.
+Gemini 이미지 모드(Nano Banana 2)로 10장 전부 생성. 출력은 2048x2048.
 
 - 06번은 첫 시도에서 미국 달러 지폐가 나와서 재생성했다. "must NOT be a US dollar, no green ink, no portrait, no numerals, plain pale beige and blue-grey"를 넣으니 해결.
 - 다운로드는 비동기다. 클릭 직후 바로 `~/Downloads`에서 최신 파일을 집으면 **이전 날짜 이미지를 집는다.** 실제로 06번이 08-29 등산 사진으로 덮였다가 다시 고쳤다. 파일 mtime이 방금 시각인지 확인하고 옮길 것.

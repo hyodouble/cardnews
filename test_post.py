@@ -103,6 +103,28 @@ def test_every_slide_goes_out_with_its_words():
         assert sent[0]["alt_text"] == "one", sent[0]
 
 
+def test_threads_topic_goes_on_the_post_only():
+    sent = []
+
+    def fake_call(url, params, method="POST"):
+        sent.append(params)
+        return {"id": "1", "status": "FINISHED"}
+
+    post.call, post.time.sleep = fake_call, lambda _: None
+    images = [{"image_url": "a"}, {"image_url": "b"}]
+    for count in (1, 2):
+        sent.clear()
+        post.post_threads(images[:count], "caption #korea", "1", "tok", topic="Korea")
+        assert [p["text"] for p in sent if p.get("topic_tag") == "Korea"] == ["caption"], sent
+    sent.clear()
+    post.post_threads(images, "caption", "1", "tok")
+    assert not any("topic_tag" in p for p in sent), sent
+    for path in glob.glob("content/*.json"):
+        with open(path, encoding="utf-8") as fh:
+            topic = json.load(fh).get("threads_topic", "Korea")
+        assert 1 <= len(topic) <= 50 and not set(topic) & set(".&\n\t"), (path, topic)
+
+
 def test_alt_text_reads_like_the_slide():
     assert publish_today.alt_text({
         "type": "hook", "kicker": "MERRY CHRISTMAS",
