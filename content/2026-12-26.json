@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-26",
+  "weekday": "토요일",
+  "topic": "Phones in Korean classrooms. Since March 1, 2026 the law bans smart devices during class in every elementary, middle and high school. Many schools collect phones in the morning, some students hand in an old one, and a school-day-long version is being piloted.",
+  "title": "In Korea, Using Your Phone in Class Is Against the Law",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "PHONES AWAY",
+      "headline": "In Korea, using your phone in class is **against the law.**",
+      "note": "Not just a school rule. A national law."
+    },
+    {
+      "type": "content",
+      "headline": "Every school, **every grade**",
+      "body": "It started on March 1, 2026. From first grade to the last year of high school, no phones during class. Tablets and other smart devices count too."
+    },
+    {
+      "type": "content",
+      "headline": "Many schools **collect them**",
+      "body": "A teachers' group checked schools that let kids bring phones. 90 of 147 gather them all up. You get yours back when the school day ends."
+    },
+    {
+      "type": "content",
+      "headline": "So some kids bring **a decoy**",
+      "body": "One high school teacher says some students hide a spare. Hand in the old phone, keep the real one. Every teacher now has to be a bit of a detective."
+    },
+    {
+      "type": "content",
+      "headline": "It was once **a rights violation**",
+      "body": "For ten years, Korea's human rights commission said collecting students' phones went too far. It got about 300 complaints. In 2024 it changed its mind."
+    },
+    {
+      "type": "content",
+      "headline": "Why **so strict?**",
+      "body": "In a 2025 government survey, 43% of Korean teens were at risk of relying on their phones too much. For middle schoolers it was almost half."
+    },
+    {
+      "type": "content",
+      "headline": "There are **exceptions**",
+      "body": "A student with a disability who needs a device can use one. So can a class that needs phones for a lesson. Emergencies count too. The school or teacher has to say yes."
+    },
+    {
+      "type": "content",
+      "headline": "Next up: **lunch break**",
+      "body": "The law only covers class time. Breaks are up to each school. But this fall the government began testing fully phone-free days, with 200 schools planned."
+    },
+    {
+      "type": "content",
+      "headline": "Not everyone **is happy**",
+      "body": "Some teachers and parents say kids focus better and talk to each other more. Many students don't like it. They say break time is theirs, and class devices help them learn. Fair rule, or too much?"
+    },
+    {
+      "type": "cta",
+      "headline": "Korea, explained **by a Korean.**",
+      "body": "Follow for the context behind the things Korea does.",
+      "button": "FOLLOW @whatshotkorea",
+      "layout": "Headline and button centered low.",
+      "graphic": "An empty Korean classroom in warm afternoon light, gently blurred behind the text.",
+      "design_note": "Use the account's established CTA treatment and amber highlight."
+    }
+  ],
+  "caption": "Since March, using your phone during class in Korea has been against the law. Every school, every grade.\n\nMany schools collect phones and give them back at the end of the day. Some kids hand in an old one and keep the real one in their bag.\n\nGood idea, or too much? What was the phone rule at your school?",
+  "hashtags": [
+    "#korea",
+    "#southkorea",
+    "#koreanschool",
+    "#koreanculture",
+    "#seoul",
+    "#studentlife",
+    "#koreatips",
+    "#explainkorea",
+    "#whatshotkorea",
+    "#phoneban"
+  ],
+  "reply": "The law passed in August 2025 with 115 votes for and 31 against. It doesn't say how schools should store the phones or what happens at lunch, so the school next door can have totally different rules. Teachers, would you want this law where you work?",
+  "fact_check": [
+    "1·2장: 초·중등교육법 제20조의5, 2026.3.1 시행, 초중고 수업 중 스마트기기 사용 금지 (경향 2026.2.19 조문 인용, Korea Herald 2025.8.27).",
+    "3장: 교총 2025.12 조사, 휴대전화 소지 허용 147개교 중 90개교(61.2%) 일괄 수거 (한국교육신문 no=106732). 종례 때 반환은 MBC·Korea Herald 사례.",
+    "4장: 경기 고교 교사 '공기계나 서브폰을 숨겨오는 학생들도 있다' (한국교육신문 no=106732). 교사 1명 증언. 마지막 문장은 표현.",
+    "5장: 인권위 2014년 이후 유사 진정 300여 건 인권침해 판단, 2024.10.7 전원위에서 변경 (문화일보, 한국교육신문 no=102779).",
+    "6장: 2025 스마트폰 과의존 실태조사 청소년 43.0%, 중학생 47.6% (과기정통부 2026.3.27, 머니투데이 등).",
+    "7장: 장애·특수교육, 교육 목적, 긴급 상황은 학교장·교원 허용 때 가능 (세계일보 2025.8.27, Korea Herald).",
+    "8장: 교육부 9월부터 희망 학교 200곳 '스마트폰 없는 학교' 시범, 내년 400곳 예정 (동아일보 2026.8.13). 계획 기사라 planned로 씀.",
+    "9장: 찬반 중립으로 씀(사용자 지시). 교사·학부모·학생 설문에서 친구와 보내는 시간·수업 집중 긍정 응답, 규칙 만족도는 학생이 교사·학부모보다 낮음 (서울신문 2026.12.23, 경기도교육연구원 30,111명). 일괄 보관에 학생 반발 심함 (MBC 2026). 수업용 기기까지 제한하면 학습권 침해라는 학생 의견 (동아일보 2026.8.13 서울 토론회). 쉬는 시간 허용 주장은 학생 인권 단체.",
+    "댓글: 찬성 115, 반대 31, 기권 17 (Korea Herald). 수거 방식·쉬는 시간은 학칙."
+  ],
+  "photo_prompts": {
+    "hook": "Realistic editorial photograph of a Korean high school classroom during a lesson, a student in school uniform seen from behind at a desk hiding a smartphone under the desk, morning window light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content2": "Realistic editorial photograph of a row of Korean elementary school students seen from behind at wooden desks with open notebooks, bright classroom, no devices on the desks, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content3": "Realistic editorial photograph of a hand placing a smartphone into a grey foam-lined storage case with many slots filled with phones, on a teacher's desk in a Korean classroom, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content4": "Realistic editorial photograph of close-up of an old scratched smartphone held out in one hand while the other hand slips a newer smartphone into a dark school backpack, Korean school hallway, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content5": "Realistic editorial photograph of a wooden gavel beside a plain switched-off smartphone on a dark wooden table, soft window light, no people, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content6": "Realistic editorial photograph of a Korean teenager seen from behind lying in bed in a dark bedroom, lit only by the glow of a smartphone, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content7": "Realistic editorial photograph of a student's hands using a plain tablet with a blank glowing screen next to an open science notebook and a small plant on a classroom desk, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content8": "Realistic editorial photograph of Korean students in school uniform seen from behind at long tables in a bright school cafeteria, metal lunch trays with rice, soup and side dishes, no phones anywhere, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content9": "Realistic editorial photograph of two groups of Korean high school students in uniform seen from behind, standing on opposite sides of a school hallway, one closed grey storage case on a table between them, neutral daylight, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "cta": "Realistic editorial photograph of an empty Korean classroom in warm afternoon light, tidy wooden desks, softly blurred, no people, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay."
+  }
+}
