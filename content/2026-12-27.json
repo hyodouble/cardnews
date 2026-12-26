@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-27",
+  "weekday": "일요일",
+  "topic": "Inherited debt in Korea. A parent's loans pass to the children together with the property. An heir who does nothing for three months is treated as having accepted everything, a refusal moves the debt to the next relative in line, and nobody warns that relative.",
+  "title": "In Korea, You Can Inherit Your Parents' Debt",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "FAMILY DEBT",
+      "headline": "In Korea, you can inherit **your parents' debt.**",
+      "note": "Do nothing for three months, and it's yours."
+    },
+    {
+      "type": "content",
+      "headline": "It all comes **as one package**",
+      "body": "When a parent dies, you don't just get the house and the savings. Loans, credit card debt and loans they co-signed for someone else come too."
+    },
+    {
+      "type": "content",
+      "headline": "Sometimes **nobody knew**",
+      "body": "In September, a woman told a radio law show that her dad had co-signed a relative's loan and never said a word. After he died, the lenders started calling her."
+    },
+    {
+      "type": "content",
+      "headline": "You get **three months**",
+      "body": "The clock starts when you learn you're an heir. To say no, you file papers at family court. Miss the deadline and it counts as a yes, unless you couldn't have known about the debt."
+    },
+    {
+      "type": "content",
+      "headline": "Spend it, **and it's yours**",
+      "body": "Sell your dad's house, or pay your own debts with his savings, and the law says you accepted everything. Refusing after that usually won't work."
+    },
+    {
+      "type": "content",
+      "headline": "Say no, and **it moves on**",
+      "body": "The debt doesn't go away. If the spouse and kids all refuse, it goes to the grandkids. Then parents, then siblings, then aunts, uncles and cousins."
+    },
+    {
+      "type": "content",
+      "headline": "And **nobody tells you**",
+      "body": "The court doesn't warn the next person in line. Some relatives only find out when a collector's letter shows up. That's when their own three months begin."
+    },
+    {
+      "type": "content",
+      "headline": "There's **a middle way**",
+      "body": "One person accepts with a limit, and the others refuse. The debt is paid only from what the parent left, never from your own pocket, and it stops there."
+    },
+    {
+      "type": "content",
+      "headline": "Even **kids** got stuck with it",
+      "body": "From 2016 to early 2021, about 80 minors filed for bankruptcy, most of them believed to be over inherited debt. Since late 2022, they get a second chance as adults. Should a child ever pay a parent's debt?"
+    },
+    {
+      "type": "cta",
+      "headline": "Korea, explained **by a Korean.**",
+      "body": "Follow for the context behind the things Korea does.",
+      "button": "FOLLOW @whatshotkorea",
+      "layout": "Headline and button centered low.",
+      "graphic": "A quiet Korean living room in warm late afternoon light, gently blurred behind the text.",
+      "design_note": "Use the account's established CTA treatment and amber highlight."
+    }
+  ],
+  "caption": "In Korea, a parent's debt can become yours. If you do nothing for three months, the law counts it as a yes.\n\nIn 2025, courts got 38,482 requests to refuse an inheritance, the most ever. And when you refuse, the debt goes to the next relative in line.\n\nShould a child ever have to pay a parent's debt?",
+  "hashtags": [
+    "#korea",
+    "#southkorea",
+    "#koreanfamily",
+    "#koreanculture",
+    "#seoul",
+    "#inheritance",
+    "#koreatips",
+    "#explainkorea",
+    "#whatshotkorea",
+    "#familydebt"
+  ],
+  "reply": "In the US, debt is usually paid from what the person left behind, and family usually don't owe the rest. Germany is closer to Korea: heirs take on the debt too, and they only get six weeks to refuse. What happens to a parent's debt where you live?",
+  "fact_check": [
+    "1·4장: 민법 제1019조 제1항, 상속개시 있음을 안 날부터 3개월 안에 가정법원에 포기 신고. 기간이 지나면 단순승인으로 봄(제1026조). 중대한 과실 없이 빚이 더 많은 줄 몰랐으면 안 날부터 3개월 안에 한정승인(제1019조 제3항). 찾기쉬운 생활법령정보 csmSeq=255, 매일신문 2026.10.13.",
+    "2장: 대출, 보증, 신용카드 채무도 조회 대상이고 함께 승계. 일부만 포기할 수 없음 (생활법령정보 csmSeq=255 상속재산 조사, 상속 포기).",
+    "3장: YTN 라디오 '조인섭 변호사의 상담소' 2026.9.4 사연. 아버지가 친척 보증을 섰고 가족에게 말하지 않음, 사망 뒤 채권자들이 딸에게 상환 요구 (아시아경제 영문 2026.9.4, Herald Business).",
+    "5장: 민법 제1026조 제1호. 상속 부동산을 팔아 등기를 넘긴 경우, 상속 예금으로 자기 빚을 갚은 경우는 단순승인 (생활법령정보). 장례비처럼 예외로 본 판례가 있어 usually로 씀.",
+    "6장: 민법 제1000조 순위. 배우자와 자녀가 모두 포기하면 손자녀, 다음 직계존속, 형제자매, 4촌 이내 방계혈족 (대법원 2023.3.23 2020그42 전원합의체 설명, 법률신문). 자녀만 포기하면 배우자가 단독 상속이라 the spouse and kids all refuse로 씀.",
+    "7장: 선순위자의 포기를 후순위자에게 알리는 제도가 없음, 독촉장이나 소장을 받고 아는 경우가 있음 (서울신문 2026.8.26). 후순위자의 3개월은 자신이 상속인이 된 것을 안 날부터 (대법원 2003다43681).",
+    "8장: 배우자 등 한 사람이 한정승인하고 나머지가 포기하면 다음 순위로 넘어가지 않음 (매일신문 2026.10.13).",
+    "9장: 2016~2021.3 미성년자 약 80명 개인파산 신청, 대부분 상속채무로 추정 (정부 합동브리핑 korea.kr newsId=156483768, 프레시안 2021.7.28). 2022.12.13 시행 민법 제1019조 제4항, 성년이 된 뒤 안 날부터 3개월 안에 한정승인.",
+    "캡션: 2025년 상속포기 신청 38,482건, 역대 최대. 2020년 21,545건, 2026년 상반기 21,449건 (대법원 자료, 서울신문 2026.8.26).",
+    "댓글: 미국은 보통 남긴 재산에서 갚고 가족은 자기 돈으로 갚지 않음 (FTC Debts and Deceased Relatives). 독일은 상속인이 빚을 책임지고(BGB 제1967조) 거절 기한은 6주(BGB 제1944조). 이웃 나라 비교 없음."
+  ],
+  "photo_prompts": {
+    "hook": "Realistic editorial photograph of an adult woman in black clothes seen from behind, standing in the doorway of her late father's small old Korean apartment living room, an empty armchair by the window, a tall stack of plain unmarked envelopes on a low wooden table, grey morning light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content2": "Realistic editorial photograph of one open wooden box on a table holding house keys, a plain blank bankbook and a thick stack of plain unmarked envelopes, two pairs of hands passing the box, soft window light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content3": "Realistic editorial photograph of a woman seen from behind at a kitchen table at night, holding a smartphone to her ear, plain unmarked envelopes spread on the table under a warm lamp, Korean apartment kitchen, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content4": "Realistic editorial photograph of a person in a dark coat seen from behind walking up wide stone steps toward the tall glass doors of a plain modern court building, holding a blank document folder, cool morning light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content5": "Realistic editorial photograph of close-up of a hand holding a set of house keys above a plain blank bankbook and some coins on a wooden table, old Korean apartment buildings softly blurred through the window, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content6": "Realistic editorial photograph of one plain white envelope being passed along a line of hands of different ages across a long wooden table, from an old wrinkled hand to a young hand, dark clothes, soft side light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content7": "Realistic editorial photograph of a hand pulling a plain white envelope out of a metal mailbox in the lobby of a Korean apartment building, rows of plain metal mailboxes, dim evening light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content8": "Realistic editorial photograph of a hand signing a blank form with a black pen next to a small glass jar half full of coins on a wooden desk, calm office daylight, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content9": "Realistic editorial photograph of a small child's school backpack and a pair of small sneakers beside a tall stack of plain unmarked envelopes on the floor of a Korean apartment entryway, soft daylight, no people, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "cta": "Realistic editorial photograph of a quiet Korean apartment living room in warm late afternoon light, one empty wooden chair near the window, softly blurred, no people, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay."
+  }
+}
