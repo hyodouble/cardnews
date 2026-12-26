@@ -137,6 +137,19 @@ def test_alt_text_reads_like_the_slide():
                 assert 0 < len(publish_today.alt_text(slide)) <= 1000, (path, slide)
 
 
+def test_slides_are_found_as_jpg_or_old_png():
+    here = os.getcwd()
+    with tempfile.TemporaryDirectory() as tmp:
+        os.chdir(tmp)
+        try:
+            os.makedirs("img/2026-01-01")
+            for name, expected in (("01.png", "png"), ("01.jpg", "jpg")):
+                open(f"img/2026-01-01/{name}", "w").close()
+                assert publish_today.slide_paths("2026-01-01") == [f"img/2026-01-01/01.{expected}"]
+        finally:
+            os.chdir(here)
+
+
 def test_windows_paths_become_urls():
     os.environ["BASE_URL"] = "https://hyodouble.github.io/cardnews/"
     base = os.environ["BASE_URL"].rstrip("/")

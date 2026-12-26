@@ -57,7 +57,7 @@ step "rendering"
 $PY make_cards.py "$content" "img/$DATE" "$folder/slides" || fail "make_cards.py failed"
 $PY make_brief.py "$content" "$folder"                    || fail "make_brief.py failed"
 
-slides=$(ls img/"$DATE"/*.png 2>/dev/null | wc -l | tr -d ' ')
+slides=$(ls img/"$DATE"/*.jpg 2>/dev/null | wc -l | tr -d ' ')
 [ "$slides" -eq 10 ] || fail "img/$DATE has $slides slides, needs 10"
 echo "10 slides in img/$DATE and in $folder"
 
@@ -72,7 +72,7 @@ git push || fail "git push failed -- the slides must be public before posting"
 step "waiting for GitHub Pages"
 base=$(sed -n 's/^BASE_URL=//p' .env | tr -d '\r' | head -1)
 [ -n "$base" ] || fail "no BASE_URL in .env"
-url="${base%/}/img/$DATE/01.png"
+url="${base%/}/img/$DATE/01.jpg"
 live=0
 for attempt in $(seq 1 20); do
     if [ "$(curl -s -o /dev/null -I -w '%{http_code}' --max-time 10 "$url")" = "200" ]; then

@@ -111,7 +111,7 @@ published) and a working copy on the desktop for eyeballing:
 ```
 ~/Desktop/koreahotshot/
   2026-09-04_금요일/
-    slides/        01.png … 10.png
+    slides/        01.jpg … 10.jpg
     README.md      caption, hashtags, fact-check flags, slide text
     PROMPTS.md     the ten Gemini prompts (also kept in the repo)
 ```

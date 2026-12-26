@@ -5,7 +5,7 @@ Usage:
     python make_cards.py content/2026-08-28.json [out_dir ...]
     python make_cards.py content/2026-08-28.json --reel   # img/<date>-reel
 
-Writes 01.png ... 10.png into every out_dir given (default: img/<date>).
+Writes 01.jpg ... 10.jpg into every out_dir given (default: img/<date>).
 The layout rules this implements are written down in DESIGN.md.
 """
 import json
@@ -276,7 +276,8 @@ def main(argv):
     for i, slide in enumerate(data["slides"], start=1):
         img = RENDERERS[slide["type"]](slide, i, total, assets)
         for out in out_dirs:
-            img.save(os.path.join(out, f"{i:02d}.png"))
+            # Meta turns every picture into JPG anyway; q92 comes out the same as PNG there.
+            img.save(os.path.join(out, f"{i:02d}.jpg"), quality=92, subsampling=0)
     print(f"{data['date']}: {total} slides -> {', '.join(out_dirs)}")
 
 

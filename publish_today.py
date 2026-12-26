@@ -40,6 +40,11 @@ def alt_text(slide):
     return " ".join(w if w[-1] in ".?!\"" else w + "." for w in words if w)
 
 
+def slide_paths(date):
+    """Slides are JPG since 2026-12-27. Older days and hand-made cards are PNG."""
+    return sorted(glob.glob(f"img/{date}/*.jpg") or glob.glob(f"img/{date}/*.png"))
+
+
 def main(argv):
     os.chdir(os.path.dirname(os.path.abspath(__file__)))
     date = argv[1] if len(argv) > 1 else datetime.date.today().isoformat()
@@ -54,7 +59,7 @@ def main(argv):
 
     # A greeting day is one image; a carousel day is ten. Anything in between is
     # a half-rendered day and must not go up.
-    paths = sorted(glob.glob(f"img/{date}/*.png"))
+    paths = slide_paths(date)
     if len(paths) not in (1, SLIDES):
         log(f"{date}: img/{date} has {len(paths)} images, needs 1 or {SLIDES}")
         return 1

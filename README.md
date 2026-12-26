@@ -31,7 +31,7 @@ including the Meta configuration and how the credentials travel.
 ```bash
 cp .env.example .env      # fill in the IDs and tokens once
 git add img/ && git commit -m "add slides" && git push
-python post.py --reply "first comment" "caption text" img/2026-08-28-1.png ...
+python post.py --reply "first comment" "caption text" img/2026-12-27/01.jpg ...
 ```
 
 Every post ships with one reply, left as a comment on Instagram and Facebook
@@ -168,7 +168,7 @@ rendered from a `ko` block on each slide; that was dropped on 2026-09-02 because
 the audience reads English and the second translation cost more to write than it
 returned. The old `ko` blocks are still in those files and are simply ignored.
 
-`make_cards.py` renders 1080x1080 PNGs in the account palette — four slide
+`make_cards.py` renders 1080x1080 JPGs in the account palette — four slide
 types (`hook`, `content`, `stat`, `cta`) picked per slide by its `type` field.
 It accepts several output directories so the repo copy and the desktop working
 copy are written in one pass. `make_brief.py` writes the human-facing README

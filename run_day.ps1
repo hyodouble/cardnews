@@ -56,7 +56,7 @@ if ($LASTEXITCODE -ne 0) { Fail "make_cards.py failed" }
 python make_brief.py $content $folder
 if ($LASTEXITCODE -ne 0) { Fail "make_brief.py failed" }
 
-$slides = Get-ChildItem "img/$Date" -Filter *.png
+$slides = Get-ChildItem "img/$Date" -Filter *.jpg
 if ($slides.Count -ne 10) { Fail "img/$Date has $($slides.Count) slides, needs 10" }
 Write-Host "10 slides in img/$Date and in $folder"
 
@@ -74,7 +74,7 @@ Step "waiting for GitHub Pages"
 $envLine = Select-String -Path ".env" -Pattern '^BASE_URL=(.+)$'
 if (-not $envLine) { Fail "no BASE_URL in .env" }
 $base = $envLine.Matches[0].Groups[1].Value.Trim()
-$url = "$($base.TrimEnd('/'))/img/$Date/01.png"
+$url = "$($base.TrimEnd('/'))/img/$Date/01.jpg"
 $live = $false
 foreach ($attempt in 1..20) {
     try {

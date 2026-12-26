@@ -45,7 +45,7 @@
 
 ## Slides before 2026-12 are not in the repo (2026-12-26)
 
-The public site had grown to 2 GB and GitHub Pages allows 1 GB, so the rendered slides of August to November were taken out of the tree (user decision). They stay in `img/` on the Mac and in the git history. Published posts are not affected: Instagram and Threads keep their own copies. The site grows by about 500 MB a month.
+The public site had grown to 2 GB and GitHub Pages allows 1 GB, so the rendered slides of August to November were taken out of the tree (user decision). They stay in `img/` on the Mac and in the git history. Published posts are not affected: Instagram and Threads keep their own copies. Since the 2026-12-27 edition the slides are saved as JPG (quality 92, about 4 MB an edition; PNG was 19 MB). Instagram and Threads turn every picture into JPG anyway, so posts look the same.
 
 ## Agent skills
 

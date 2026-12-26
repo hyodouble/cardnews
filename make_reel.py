@@ -30,15 +30,15 @@ def vertical(card):
 def main(argv):
     src = argv[1]
     hold = float(argv[2]) if len(argv) > 2 else HOLD
-    cards = sorted(f for f in os.listdir(src) if f[:2].isdigit() and f.endswith(".png"))
+    cards = sorted(f for f in os.listdir(src) if f[:2].isdigit() and f.endswith((".jpg", ".png")))
     if not cards:
-        sys.exit("no NN.png cards in " + src)
+        sys.exit("no NN.jpg cards in " + src)
 
     frames = os.path.join(src, "reel_frames")
     os.makedirs(frames, exist_ok=True)
     for name in cards:
         vertical(Image.open(os.path.join(src, name)).convert("RGB")).save(
-            os.path.join(frames, name))
+            os.path.join(frames, name), quality=95)
 
     listing = os.path.join(frames, "concat.txt")
     with open(listing, "w", encoding="utf-8") as fh:
