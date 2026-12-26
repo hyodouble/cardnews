@@ -13,3 +13,11 @@ CODEX_TASK*.md
 
 # Source photos stay on the machine that made them. Only the rendered slides in img/ are pushed.
 assets/**/*.png
+
+# Slides before 2026-12 left the repo on 2026-12-26: GitHub Pages allows 1 GB.
+# They stay on the Mac and in the git history.
+img/2026-08-*/
+img/2026-09-*/
+img/2026-10-*/
+img/2026-11-*/
+2026-*/slides*/

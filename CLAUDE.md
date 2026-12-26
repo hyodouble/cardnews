@@ -43,6 +43,10 @@
 
 `assets/**/*.png` is git-ignored and was removed from the whole history to keep the repo small. Only photos were removed; `content/`, `img/`, prompts and scripts are all still tracked. The photos stay in `assets/<date>/` on the machine that made them, so render a day on that same machine. A clone made before 2026-11-14 has the old history: copy its `assets/` aside, then `git fetch && git reset --hard origin/master`.
 
+## Slides before 2026-12 are not in the repo (2026-12-26)
+
+The public site had grown to 2 GB and GitHub Pages allows 1 GB, so the rendered slides of August to November were taken out of the tree (user decision). They stay in `img/` on the Mac and in the git history. Published posts are not affected: Instagram and Threads keep their own copies. The site grows by about 500 MB a month.
+
 ## Agent skills
 
 ### Issue tracker
