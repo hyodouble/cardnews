@@ -14,6 +14,7 @@ making a second machine able to publish.
 | `make_cards.py` | Renders `content/<date>.json` + `assets/<date>/*.png` into ten 1080×1080 slides |
 | `make_brief.py` | Writes the human-facing README for a day folder |
 | `post.py` | Publishes one carousel to Instagram, the Facebook page and Threads, with a first comment |
+| `prune_slides.py` | Takes slides out of the repo after two months, keeps editions with more than 1,000 views. `run_day.sh` calls it |
 | `publish_today.py` | Publishes a day's carousel if it is ready, does nothing if it is not. Takes an optional date |
 | `register_schedule.ps1` | Registers a daily Windows task that runs `publish_today.py`. Not in use -- publishing is manual |
 | `comment.py` | Puts a comment on a post that is already up, for when a publish-time comment failed |

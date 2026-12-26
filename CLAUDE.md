@@ -43,9 +43,13 @@
 
 `assets/**/*.png` is git-ignored and was removed from the whole history to keep the repo small. Only photos were removed; `content/`, `img/`, prompts and scripts are all still tracked. The photos stay in `assets/<date>/` on the machine that made them, so render a day on that same machine. A clone made before 2026-11-14 has the old history: copy its `assets/` aside, then `git fetch && git reset --hard origin/master`.
 
-## Slides before 2026-12 are not in the repo (2026-12-26)
+## 두 달 지난 그림은 레포에서 뺀다 (2026-12-26 사용자 결정)
 
-The public site had grown to 2 GB and GitHub Pages allows 1 GB, so the rendered slides of August to November were taken out of the tree (user decision). They stay in `img/` on the Mac and in the git history. Published posts are not affected: Instagram and Threads keep their own copies. Since the 2026-12-27 edition the slides are saved as JPG (quality 92, about 4 MB an edition; PNG was 19 MB). Instagram and Threads turn every picture into JPG anyway, so posts look the same.
+- 두 달(61일)이 지난 편의 `img/<날짜>/`를 `prune_slides.py`가 지운다. `run_day.sh`가 편을 낼 때마다 부르므로 따로 할 일은 없다. GitHub Pages가 1GB까지만 되기 때문이다.
+- **Threads 조회수가 1,000회를 넘은 편은 지우지 않는다.** 조회수를 못 읽은 편도 그대로 둔다. Instagram 조회수는 지금 토큰으로 읽을 수 없다.
+- 지우는 것은 레포의 그림뿐이다. **올린 글은 지우지 않는다** (Instagram과 Threads가 그림을 따로 갖고 있다). `content/`와 git 기록도 남는다. 되살리기: `git checkout <지운 커밋>^ -- img/<날짜>`.
+- 2026년 8~11월 그림은 이 규칙이 생기기 전에 한꺼번에 뺐다. 맥의 `img/`에는 남아 있다.
+- 12/27 편부터 그림은 JPG다 (품질 92, 한 편 4MB, PNG는 19MB). Instagram과 Threads가 어차피 JPG로 바꾸므로 화질은 같다.
 
 ## Agent skills
 

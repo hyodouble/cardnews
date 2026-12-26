@@ -62,6 +62,9 @@ slides=$(ls img/"$DATE"/*.jpg 2>/dev/null | wc -l | tr -d ' ')
 echo "10 slides in img/$DATE and in $folder"
 
 step "pushing"
+# Slides leave the repo two months after their day, unless the post did well.
+# A failure here must not stop today's post.
+$PY prune_slides.py || echo "old slides stay for now"
 git add "img/$DATE" "assets/$DATE" "$content"
 # exit 1 from --quiet just means there are staged changes
 if ! git diff --cached --quiet; then

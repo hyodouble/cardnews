@@ -1,4 +1,5 @@
 """Self-check for the parts of post.py that are easy to get wrong."""
+import datetime
 import glob
 import json
 import os
@@ -7,6 +8,7 @@ import tempfile
 import time
 
 import post
+import prune_slides
 import publish_today
 
 
@@ -148,6 +150,14 @@ def test_slides_are_found_as_jpg_or_old_png():
                 assert publish_today.slide_paths("2026-01-01") == [f"img/2026-01-01/01.{expected}"]
         finally:
             os.chdir(here)
+
+
+def test_old_slides_leave_unless_the_post_did_well():
+    views = {"2026-12-01": 1000, "2026-12-02": 1001, "2027-01-07": 5, "2027-01-08": 5}
+    days = [*views, "2026-12-03"]  # the last one has no known count
+    old = prune_slides.old_days(days, datetime.date(2027, 3, 10))
+    assert old == ["2026-12-01", "2026-12-02", "2026-12-03", "2027-01-07"]
+    assert prune_slides.leaving(old, views) == ["2026-12-01", "2027-01-07"]
 
 
 def test_windows_paths_become_urls():
