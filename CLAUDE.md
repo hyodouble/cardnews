@@ -37,7 +37,7 @@
 ## 역할 분담
 - Claude: 주제 내용과 사진 프롬프트(`content/<날짜>.json`, `photo_prompts`) 작성과 검수. **Opus 최대로 한다** (시작 전에 `opus-max` 스킬, 2026-12-27~).
 - 이미지 생성·저장(`assets/<날짜>/<key>.png`)은 Haiku 서브에이전트 `gemini-image-maker`(~/.claude/agents/)가 Chrome Gemini로 한다 (2026-12-01~, 토큰 절약). `Agent(subagent_type="gemini-image-maker", prompt="<날짜>")`로 부르고, 돌아온 `assets/<날짜>/sheet.png` 한 장으로 Claude가 검수(글씨·얼굴·키와 슬라이드 일치)한 뒤 `make_cards.py`로 렌더한다. 불량 키만 파일을 지우고 다시 부른다.
-- 발행과 발행 기록은 Sonnet 서브에이전트 `uploader`가 **낮은 수준**으로 한다 (2026-12-27~). 날짜와 사용자가 "올려"라고 한 말을 그대로 넘긴다. 발행 전 승인 규칙은 그대로다.
+- 발행과 발행 기록은 Sonnet 서브에이전트 `uploader`가 **낮은 수준**으로 한다 (2026-12-27~). 사용자가 "올려"나 "카드뉴스 발행해"라고 하면 메인은 먼저 읽지 않고 그 말 그대로 바로 넘긴다. 날짜와 상태는 에이전트가 확인한다. 에이전트가 멈춰도 메인이 직접 발행하지 않는다. 발행 전 승인 규칙은 그대로다.
 - 서브에이전트가 Chrome 도구를 못 쓰거나 실패하면 Claude가 같은 절차로 직접 만든다. Codex는 Gemini 로그인 실패가 반복돼 쓰지 않는다.
 
 ## Source photos are not in the repo (2026-11-14)
