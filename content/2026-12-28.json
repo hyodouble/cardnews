@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-28",
+  "weekday": "월요일",
+  "topic": "Newlyweds in Korea who put off registering their marriage. A wedding has no legal force; a marriage starts when the form is filed. 19.6% of the couples who registered in 2025 had waited a year or more, mostly over home loans and new-apartment draws. The price: no right to inherit, and nothing stops the partner from marrying someone else.",
+  "title": "In Korea, Many Newlyweds Stay Single on Paper",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "JUST MARRIED?",
+      "headline": "In Korea, many newlyweds **stay single on paper.**",
+      "note": "The wedding happened. The government just doesn't know yet."
+    },
+    {
+      "type": "content",
+      "headline": "The wedding **doesn't count**",
+      "body": "In Korea, a wedding has no legal power. You're married once you hand in a form at a local government office, signed by you both and two adult witnesses. There's no deadline."
+    },
+    {
+      "type": "content",
+      "headline": "**1 in 5** waits a year or more",
+      "body": "Of all the couples who registered in 2025, 19.6% had waited at least a year to do it. That's 47,096 couples. Back in 2014, it was about 1 in 10."
+    },
+    {
+      "type": "content",
+      "headline": "Two incomes, **one limit**",
+      "body": "Take one state-backed home loan. A single person could earn up to ₩60 million a year. A married couple, ₩85 million together. Two people on ₩50 million each? Fine, until they registered."
+    },
+    {
+      "type": "content",
+      "headline": "One couple waited **four years**",
+      "body": "A man in Daegu had his wedding in 2021. He and his wife had a baby in 2022. They registered in late 2025, after each of them got a first-home loan as a single person."
+    },
+    {
+      "type": "content",
+      "headline": "**Fake singles** get caught",
+      "body": "Waiting is legal. Hiding a spouse who owns a home so you can win a new apartment isn't. In November, the government reported 18 suspected cases. It can mean up to three years in prison."
+    },
+    {
+      "type": "content",
+      "headline": "Then came **the invitation**",
+      "body": "Last week, a radio law show told a woman's story. A friend sent her a wedding invitation. The groom was her own husband. They had a wedding nine years ago but never registered. She can't stop him."
+    },
+    {
+      "type": "content",
+      "headline": "No papers, **no inheritance**",
+      "body": "If one partner dies, the other has no legal right to inherit. In June, the same show heard from a woman who had lived with a man for 25 years. After his funeral, his children told her to move out."
+    },
+    {
+      "type": "content",
+      "headline": "Now the rules **are changing**",
+      "body": "In August, the president said he'd go through 22 \"marriage penalties\" one by one. That home loan is already easier to get. Couples who register from January may also get ₩1 million. Would you still wait?"
+    },
+    {
+      "type": "cta",
+      "headline": "Korea, explained **by a Korean.**",
+      "body": "Follow for the context behind the things Korea does.",
+      "button": "FOLLOW @whatshotkorea",
+      "layout": "Headline and button centered low.",
+      "graphic": "A bridal bouquet left on a bench outside a plain public office, gently blurred behind the text.",
+      "design_note": "Use the account's established CTA treatment and amber highlight."
+    }
+  ],
+  "caption": "In Korea, the wedding and the marriage can be years apart.\n\nAlmost 1 in 5 couples who registered in 2025 had waited a year or more. Many do it for a better shot at a home. But if one of them dies first, the other has no legal right to inherit.\n\nWould you wait, or sign the papers right away?",
+  "hashtags": [
+    "#korea",
+    "#southkorea",
+    "#koreanwedding",
+    "#koreanculture",
+    "#seoul",
+    "#newlyweds",
+    "#koreatips",
+    "#explainkorea",
+    "#whatshotkorea",
+    "#marriage"
+  ],
+  "reply": "Unregistered couples do have some rights. If they split up, they can divide what they built together. If one dies, the other can claim a survivor's pension after proving they lived as a married couple. Where you live, does the wedding itself make you married, or is it the paperwork?",
+  "fact_check": [
+    "2장: 민법 제812조, 혼인은 신고함으로써 효력이 생기고 당사자 쌍방과 성년 증인 2명이 연서한 서면으로 함. 신고를 미루는 것 자체는 불법이 아님 (매일일보 2026.6.7).",
+    "3장: 1년 이상 늦게 신고 2022년 29,348건(15.3%), 2023년 16.8%, 2024년 19.0%, 2025년 47,096건(19.6%), 분모는 그해 전체 혼인신고 240,326건 (문진석 의원실, 국가데이터처 자료, 베이비뉴스 2026.9.8). 2014년 10.9% (정일영 의원실, 기호일보 2025.10.14).",
+    "4장: 디딤돌대출 일반 기준 연 6천만원, 신혼가구 부부합산 8.5천만원 (주택도시기금 내집마련디딤돌대출 안내). 생애최초는 7천만원. 지금은 합산 8.5천만원을 넘어도 부부 중 1인이 6천만원 이하면 가능해서 과거형으로 씀. 미루는 이유 1위는 '미혼인 상태가 신혼집 마련에 유리해서' 56.8% (가연 2025 조사, 미신고자는 500명 중 8.8%라 표본이 작아 카드에는 안 씀).",
+    "5장: 대구 중구청 공무원(가명, 43세). 2021년 8월 결혼식, 2022년 첫아이, 2025년 11월 혼인신고. 각자 미혼 상태에서 생애최초 대출을 받은 뒤 신고 (영남일보 2026.5.20).",
+    "6장: 국토교통부 2026.11.10 부정청약 합동점검, 의심 354건 중 위장미혼 18건. 확정되면 3년 이하 징역 또는 3천만원 이하 벌금 (세계일보 2026.11.10).",
+    "7장: YTN 라디오 '조인섭 변호사의 상담소' 2026.12.24. 9년 전 결혼식과 신혼여행, 남편이 신고를 미룸, 대학 동창이 모바일 청첩장을 보냄. 변호사: 남편의 혼인신고를 막을 방법은 없고 위자료와 재산분할은 가능 (머니투데이 2026.12.24). 12월 28일 발행 기준 last week.",
+    "8장: 민법 제1003조의 배우자는 법률혼만 해당, 헌재 2024.3.28 2020헌바494 합헌. 25년 사실혼 사연은 같은 프로그램 2026.6.26. 유언이나 증여는 별개라 no legal right로 씀.",
+    "9장: 대통령 2026.8.8 X 글, 결혼 페널티 22개 과제를 하나씩 살펴보겠다고 함 (시사저널). 디딤돌 완화는 주택도시기금 안내에 반영됨(시행일 표시 없음). 혼인지원금 부부당 100만원은 2027.1.1 이후 신고분, 예산은 12.2 통과했지만 근거 법은 12월 중순까지 상임위에 있어 may로 씀 (웨딩뉴스 2026.12.3).",
+    "댓글: 사실혼 재산분할은 머니투데이 2026.12.24, 유족연금은 YTN 2026.6.26 변호사 설명. 다른 나라 비교 없음."
+  ],
+  "photo_prompts": {
+    "hook": "Realistic editorial photograph of a Korean bride in a white dress and a groom in a dark suit seen from behind, walking away down a flower-lined wedding hall aisle, while in the foreground a blank paper form and a pen lie untouched on a small table, soft chandelier light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content2": "Realistic editorial photograph of a hand sliding a blank paper form across the counter of a plain Korean public office, a small white bridal bouquet lying next to it, cool daylight, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content3": "Realistic editorial photograph, high angle, of five small pairs of plain gold wedding rings on a pale wooden table, all five pairs placed in the upper third of the frame, four pairs close together on the left and one pair alone in the center right with a clear gap, wide empty margin on the right side and a large empty table surface below, soft side light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content4": "Realistic editorial photograph of two hands pushing two separate piles of coins together in front of one small wooden model house on a kitchen table, warm lamp light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content5": "Realistic editorial photograph of a man and a woman seen from behind with a toddler standing between them, looking out of the large window of an empty new Korean apartment, plain moving boxes on the floor, morning light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content6": "Realistic editorial photograph of a close-up of a hand hiding a gold wedding ring in a half-open wooden drawer, a set of apartment keys lying on top of the cabinet, dim evening light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content7": "Realistic editorial photograph of a Korean woman in her thirties with straight black hair, seen from directly behind, sitting alone at a small dining table in a modern Korean apartment kitchen at night, holding up a blank cream wedding invitation card in the upper half of the frame, her own gold ring lying on the table, white kitchen cabinets, one warm pendant lamp, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content8": "Realistic editorial photograph of two old armchairs side by side in a small Korean living room, one empty, an elderly woman's hand resting on the empty one, a small packed suitcase on the floor, grey daylight, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "content9": "Realistic editorial photograph of two hands of a young couple holding one pen together over a blank paper form on a wooden desk, winter morning sunlight, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+    "cta": "Realistic editorial photograph of a white bridal bouquet left on a wooden bench outside a plain modern public office building, warm late afternoon light, softly blurred, no people, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay."
+  }
+}
