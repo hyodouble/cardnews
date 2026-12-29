@@ -365,6 +365,7 @@ python -c "import os,post; post.load_env(); ig=os.environ['IG_USER_ID']; print(p
 | 2026-11-17 (화) | Fan death: the 1927 newspaper warning, 2006 consumer agency alert, door-open and timer habits, what science says | published via API to Instagram, Facebook and Threads on 2026-11-18; Threads failed once fetching slide 04 and went up on retry; Instagram and Threads first comments went up, Facebook's was refused with OAuth 200 |
 | 2026-12-27 (일) | Inheriting a parent's debt: the three month window to refuse it | published via API to Instagram and Threads on 2026-12-27; Instagram and Threads first comments went up |
 | 2026-12-28 (월) | Newlyweds who put off registering their marriage: home loan limits, no right to inherit | published via API to Instagram and Threads on 2026-12-28; Instagram and Threads first comments went up |
+| 2026-12-29 (화) | Giving up a year to retake the college entrance exam | published via API to Threads on 2026-12-29 with the first comment; Instagram failed (media upload error 2207032), not posted |
 
 ## License
 
