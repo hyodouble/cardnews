@@ -1,0 +1,100 @@
+{
+ "date": "2027-01-01",
+ "weekday": "금요일",
+ "topic": "The divorce waiting period in Korea. A couple who both agree to divorce still has to wait one month, or three months with a minor child, before a judge confirms it. Then they have to report it themselves, or it never happened.",
+ "title": "In Korea, You Can't Get Divorced Right Away",
+ "slides": [
+  {
+   "type": "hook",
+   "kicker": "DIVORCE",
+   "headline": "In Korea, you can't get divorced **right away.**",
+   "note": "Even when you both want it."
+  },
+  {
+   "type": "content",
+   "headline": "First, the court **makes you wait**",
+   "body": "If you both agree to divorce, you apply together at family court and get a briefing. Then the clock starts. It's one month, or three months if you have a minor child or a baby on the way."
+  },
+  {
+   "type": "content",
+   "headline": "It started as **a test**",
+   "body": "Courts began trying short waits in 2005. In Busan, the share of couples who dropped their divorce went from about 6% to 24%. In June 2008, the wait became law across the country."
+  },
+  {
+   "type": "content",
+   "headline": "You go to court **twice, together**",
+   "body": "Once to apply, and once after the wait to say you still want it. If either of you misses both of the dates you're given, the application is dropped. You start again from the beginning."
+  },
+  {
+   "type": "content",
+   "headline": "With kids, **there's more to do**",
+   "body": "You hand in a plan for who raises them and who pays. If it's bad for the child, the court can tell you to fix it. At Suwon Family Court, both parents also have to finish a class, or the application is dropped."
+  },
+  {
+   "type": "content",
+   "headline": "You're **still married**",
+   "body": "A man kept seeing a married woman after she and her husband applied for divorce. He said the marriage was already over. A Busan court disagreed and told him to pay the husband ₩15 million."
+  },
+  {
+   "type": "content",
+   "headline": "The court says yes. **You're still married**",
+   "body": "The divorce only counts once one of you reports it to a local government office. You have three months. If nobody does, the court's confirmation expires and you're back at the start."
+  },
+  {
+   "type": "content",
+   "headline": "Everyone knows **\"See you in four weeks\"**",
+   "body": "That's how a mediator ended the episodes of Love and War, a long-running TV drama about couples on the edge of divorce. Today there's a reality show named after the waiting period itself."
+  },
+  {
+   "type": "content",
+   "headline": "There is **a way to skip it**",
+   "body": "If there's violence or another urgent reason, a judge can shorten the wait or drop it. Everyone else waits, even if they decided years ago. Should two adults who already agree have to wait?"
+  },
+  {
+   "type": "cta",
+   "headline": "Korea, explained **by a Korean.**",
+   "body": "Follow for the context behind the things Korea does.",
+   "button": "FOLLOW @whatshotkorea",
+   "layout": "Headline and button centered low.",
+   "graphic": "Two empty chairs by a window in soft morning light, gently blurred behind the text.",
+   "design_note": "Use the account's established CTA treatment and amber highlight."
+  }
+ ],
+ "caption": "In Korea, a couple can agree to divorce and still have to wait.\n\nIt's one month, or three if they have a minor child. Then they go back to court together and say it again. And if nobody reports it within three months after that, they're still married.\n\nIs that a good idea, or none of the court's business?",
+ "hashtags": [
+  "#korea",
+  "#southkorea",
+  "#koreanculture",
+  "#divorce",
+  "#marriage",
+  "#koreanfamily",
+  "#koreatips",
+  "#explainkorea",
+  "#whatshotkorea",
+  "#seoul"
+ ],
+ "reply": "About 88,000 couples divorced in Korea in 2025. Around 68,000 of them did it by agreement, which is the kind with the waiting period. If one person says no, it becomes a lawsuit instead. How long does a divorce take where you live?",
+ "fact_check": [
+  "2장: 민법 제836조의2 제2항. 이혼 안내를 받은 날부터 양육할 자녀(임신 중 포함)가 있으면 3개월, 없으면 1개월. 부부가 함께 출석해 신청 (찾기쉬운 생활법령정보 csmSeq=233). 자녀가 3개월 안에 성년이 되면 기간이 달라지는 예외는 생략.",
+  "3장: 2005년부터 법원별 1~3주 시범 실시, 부산은 3주 의무화 뒤 월평균 취하 비율 5.9%에서 24% (Korea Times 2007.5.7, 대법원 자료). 2008년 6월 22일 전국 시행. 원인을 단정하지 않고 수치만 씀.",
+  "4장: 신청과 확인 때 부부가 함께 출석. 일방 또는 쌍방이 확인기일에 2회 불출석하면 취하 간주, 다시 신청해야 함 (가족관계등록규칙 제77조, 서울 법원 FAQ).",
+  "5장: 양육과 친권자 결정 협의서 제출, 자녀 복리에 반하면 보정 명령 (생활법령정보). 수원가정법원은 부모 모두 자녀 양육 안내 교육 수료, 신청 후 3개월 안에 한 명이라도 미이수면 취하 간주 (수원가정법원 안내자료). 법원마다 운영이 다를 수 있어 수원으로 한정함.",
+  "6장: 부산가정법원, 협의이혼 신청 뒤에도 만남을 이어 간 남성에게 위자료 1,500만 원 (머니투데이 2021.12.30). 신청 전부터 알던 사이라 kept seeing으로 씀.",
+  "7장: 확인서 등본을 받은 날부터 3개월 안에 한 사람이라도 신고해야 효력, 지나면 확인 효력 상실 (가족관계등록법 제75조, 생활법령정보).",
+  "8장: KBS 사랑과 전쟁, 조정위원 신구의 '4주 후에 뵙겠습니다' (비즈한국 16300). JTBC 이혼숙려캠프, 2026년 12월 방영 중 (세계일보 2026.12.4).",
+  "9장: 폭력 등 급박한 사정이 있으면 단축 또는 면제 (민법 제836조의2 제3항).",
+  "댓글: 2025년 이혼 8만 8천 건, 협의이혼 6만 8천 건, 재판이혼 2만 건 (국가데이터처 2026.3.19 브리핑). 다른 나라 비교 없음."
+ ],
+ "photo_prompts": {
+  "hook": "Realistic editorial photograph of two plain gold wedding rings lying a little apart on a pale wooden table in the upper half of the frame, the hands of a Korean man and a Korean woman resting on opposite sides of the table, bright soft window light, only hands and sleeves visible, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+  "content2": "Realistic editorial photograph of a Korean couple in their thirties seen from behind sitting on a long wooden bench in a bright plain government hallway, one empty seat between them, winter coats on, clean white walls, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+  "content3": "Realistic editorial photograph of a plain glass hourglass with pale sand running, standing on a wooden desk in the upper half of the frame, a closed plain folder beside it, bright daylight from a window, no people, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+  "content4": "Realistic editorial photograph of a Korean man and a Korean woman in winter coats seen from behind walking up wide stone steps to a large plain modern building, an arm's length apart, clear winter morning light, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+  "content5": "Realistic editorial photograph of a small pair of children's sneakers between a pair of men's shoes and a pair of women's shoes on the floor of a bright Korean apartment entrance, seen from above, no people, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+  "content6": "Realistic editorial photograph of a cafe table by a window seen close up, the hand of a Korean woman wearing a plain gold wedding ring next to a coffee cup, the hand of a man without a ring reaching across the table toward it, warm daylight, only hands and sleeves visible, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+  "content7": "Realistic editorial photograph of one completely blank white sheet of paper lying alone on a clean public office counter, an empty chair in front of the counter, bright even light, no people, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+  "content8": "Realistic editorial photograph of a cozy Korean living room in the evening seen from behind a sofa, the backs of the heads of an older Korean couple watching a television whose screen shows only a soft warm blur, a bowl of cut fruit on the low table, warm and well lit, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+  "content9": "Realistic editorial photograph of a plain wooden door standing half open at the end of a bright hallway, strong daylight coming through the opening onto the floor, no people, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay.",
+  "cta": "Realistic editorial photograph of two empty wooden chairs side by side near a large window in soft morning light, a quiet Korean living room, softly blurred, no people, square 1:1, no text, no letters, no numbers, no readable signs, no logos, no brand names, no faces visible, blank phone screens, calm lower third for text overlay."
+ }
+}
