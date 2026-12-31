@@ -1,11 +1,13 @@
 """Self-check for the parts of post.py that are easy to get wrong."""
 import datetime
 import glob
+import io
 import json
 import os
 import sys
 import tempfile
 import time
+from unittest.mock import patch
 
 import post
 import prune_slides
@@ -165,6 +167,77 @@ def test_windows_paths_become_urls():
     base = os.environ["BASE_URL"].rstrip("/")
     url = f"{base}/{os.path.join('img', 'a.png').replace(os.sep, '/')}"
     assert url == "https://hyodouble.github.io/cardnews/img/a.png", url
+
+
+def test_content_controls_image_count_and_order():
+    day = {"slides": [{}] * 10}
+    paths = [f"img/day/{i:02}.jpg" for i in range(1, 11)]
+    assert publish_today.valid_slides(day, paths)
+    for wrong in (paths[:1], paths[:-1], paths[::-1], paths[:-1] + ["img/day/11.jpg"]):
+        assert not publish_today.valid_slides(day, wrong)
+    assert not publish_today.valid_slides({}, paths[:1])
+    assert publish_today.valid_slides({"format": "single image greeting"}, ["greeting.png"])
+
+
+def test_publish_today_stops_incomplete_cards_and_reports_partial_success():
+    day = {"title": "test", "caption": "test", "hashtags": [], "slides": [{}] * 10}
+    paths = [f"img/day/{i:02}.jpg" for i in range(1, 11)]
+    results = {"instagram": {"status": "success", "post_id": "ig"},
+               "threads": {"status": "failed"}}
+    for files, expected, calls in ((paths[:1], 1, 0), (paths, 2, 1)):
+        with patch.object(publish_today.os, "chdir"), \
+             patch.object(publish_today.os.path, "exists", return_value=True), \
+             patch.object(publish_today, "slide_paths", return_value=files), \
+             patch.object(publish_today, "log") as log, \
+             patch("builtins.open", return_value=io.StringIO(json.dumps(day))), \
+             patch.object(post, "main", return_value=results) as publisher:
+            assert publish_today.main(["publish_today.py", "2099-01-01"]) == expected
+            assert publisher.call_count == calls
+            assert not any(": done" in call.args[0] for call in log.call_args_list)
+
+
+def test_publish_results_keep_platforms_and_comments_separate():
+    env = {"BASE_URL": "https://test.invalid", "IG_USER_ID": "ig", "PAGE_TOKEN": "fake",
+           "THREADS_USER_ID": "th", "THREADS_TOKEN": "fake"}
+    cases = [
+        (None, None, None, True, ("success", "success"), 0),
+        (RuntimeError("prepare"), None, None, True, ("failed", "success"), 2),
+        (RuntimeError("prepare"), RuntimeError("prepare"), None, True, ("failed", "failed"), 1),
+        (post.PublishUncertain("response lost"), None, None, True, ("uncertain", "success"), 2),
+        (None, None, None, False, ("success", "unconfigured"), 2),
+        (None, None, RuntimeError("comment"), True, ("success", "success"), 2),
+    ]
+    with tempfile.NamedTemporaryFile() as image:
+        image.write(b"picture")
+        image.flush()
+        for ig_error, th_error, reply_error, configured, states, code in cases:
+            credentials = {**env, "THREADS_USER_ID": "th" if configured else ""}
+            with patch.dict(os.environ, credentials, clear=True), \
+                 patch.object(post, "load_env"), \
+                 patch.object(post, "fresh_threads_token", side_effect=lambda token: token), \
+                 patch.object(post.urllib.request, "urlopen", return_value=io.BytesIO(b"picture")), \
+                 patch.object(post, "post_instagram", side_effect=ig_error, return_value={"id": "ig-post"}), \
+                 patch.object(post, "post_threads", side_effect=th_error, return_value={"id": "th-post"}), \
+                 patch.object(post, "reply_graph", side_effect=reply_error, return_value={"id": "ig-comment"}), \
+                 patch.object(post, "reply_threads", return_value={"id": "th-comment"}):
+                results = post.main(["post.py", "--reply", "reply", "caption", image.name])
+            assert tuple(r["status"] for r in results.values()) == states, results
+            assert post.exit_code(results) == code, results
+            if states[0] == "success":
+                assert results["instagram"]["post_id"] == "ig-post"
+            if reply_error:
+                assert results["instagram"]["reply"]["status"] == "failed"
+
+
+def test_publish_response_errors_are_uncertain_not_safe_to_retry():
+    for result, error in (({}, None), (None, RuntimeError("connection lost"))):
+        with patch.object(post, "call", return_value=result, side_effect=error):
+            try:
+                post.publish_call("https://test.invalid/publish", {})
+            except post.PublishUncertain:
+                pass
+            else:
+                raise AssertionError("a sent publish request needs manual verification")
 
 
 if __name__ == "__main__":

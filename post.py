@@ -27,6 +27,29 @@ GRAPH = "https://graph.facebook.com/v21.0"
 THREADS = "https://graph.threads.net/v1.0"
 
 
+class PublishUncertain(RuntimeError):
+    """A publish request was sent but its outcome could not be confirmed."""
+
+
+def publish_call(url, params):
+    try:
+        result = call(url, params)
+        if not result.get("id"):
+            raise RuntimeError("publish response has no post id")
+        return result
+    except Exception as exc:
+        raise PublishUncertain(str(exc)) from exc
+
+
+def exit_code(results):
+    """0: all complete, 2: some published but incomplete, 1: none confirmed."""
+    if results and all(r["status"] == "success" and
+                       r.get("reply", {}).get("status", "success") == "success"
+                       for r in results.values()):
+        return 0
+    return 2 if any(r["status"] == "success" for r in results.values()) else 1
+
+
 def load_env(path=".env"):
     if not os.path.exists(path):
         return
@@ -112,7 +135,7 @@ def post_instagram(images, caption, ig_id, token):
                          {**images[0], "caption": caption,
                           "access_token": token})["id"]
         wait_ready(GRAPH, container, token)
-        return call(f"{GRAPH}/{ig_id}/media_publish",
+        return publish_call(f"{GRAPH}/{ig_id}/media_publish",
                     {"creation_id": container, "access_token": token})
     children = [
         call(f"{GRAPH}/{ig_id}/media",
@@ -126,7 +149,7 @@ def post_instagram(images, caption, ig_id, token):
         "access_token": token,
     })["id"]
     wait_ready(GRAPH, parent, token)
-    return call(f"{GRAPH}/{ig_id}/media_publish",
+    return publish_call(f"{GRAPH}/{ig_id}/media_publish",
                 {"creation_id": parent, "access_token": token})
 
 
@@ -177,7 +200,7 @@ def post_threads(images, caption, user_id, token, topic=""):
                          {"media_type": "IMAGE", **images[0], **text,
                           "access_token": token})["id"]
         wait_ready(THREADS, container, token)
-        return call(f"{THREADS}/{user_id}/threads_publish",
+        return publish_call(f"{THREADS}/{user_id}/threads_publish",
                     {"creation_id": container, "access_token": token})
     children = [
         call(f"{THREADS}/{user_id}/threads",
@@ -196,13 +219,13 @@ def post_threads(images, caption, user_id, token, topic=""):
         "access_token": token,
     })["id"]
     wait_ready(THREADS, parent, token)
-    return call(f"{THREADS}/{user_id}/threads_publish",
+    return publish_call(f"{THREADS}/{user_id}/threads_publish",
                 {"creation_id": parent, "access_token": token})
 
 
 def reply_graph(post_id, text, _target_id, token):
     """Instagram and Facebook both take a comment on the published object."""
-    return call(f"{GRAPH}/{post_id}/comments", {"message": text, "access_token": token})
+    return publish_call(f"{GRAPH}/{post_id}/comments", {"message": text, "access_token": token})
 
 
 def reply_threads(post_id, text, user_id, token):
@@ -214,7 +237,7 @@ def reply_threads(post_id, text, user_id, token):
         "access_token": token,
     })["id"]
     wait_ready(THREADS, container, token)
-    return call(f"{THREADS}/{user_id}/threads_publish",
+    return publish_call(f"{THREADS}/{user_id}/threads_publish",
                 {"creation_id": container, "access_token": token})
 
 
@@ -256,28 +279,39 @@ def main(argv, alts=(), topic=""):
         ("threads", functools.partial(post_threads, topic=topic), reply_threads,
          os.environ.get("THREADS_USER_ID"), threads_token),
     ]
-    posted = 0
+    results = {}
     for name, fn, replier, target_id, token in targets:
         # A platform still waiting on its credentials must not block the others.
         if not target_id or not token:
+            results[name] = {"status": "unconfigured"}
             print(f"{name} skipped: missing id or token in .env", file=sys.stderr)
             continue
         try:
             result = fn(images, caption, target_id, token)
-            posted += 1
+            results[name] = {"status": "success", "post_id": result["id"]}
             print(name, result)
         except Exception as exc:  # one dead platform must not block the others
-            print(f"{name} FAILED: {exc}", file=sys.stderr)
+            status = "uncertain" if isinstance(exc, PublishUncertain) else "failed"
+            results[name] = {"status": status, "error": str(exc)}
+            print(f"{name} {status}: {exc}", file=sys.stderr)
             continue
         if not reply:
             continue
         try:
             # The post is already up; a failed comment is not worth aborting on.
-            print(name, "reply", replier(result["id"], reply, target_id, token))
+            comment = replier(result["id"], reply, target_id, token)
+            results[name]["reply"] = {"status": "success", "post_id": comment["id"]}
+            print(name, "reply", comment)
         except Exception as exc:
+            results[name]["reply"] = {
+                "status": "uncertain" if isinstance(exc, PublishUncertain) else "failed",
+                "error": str(exc),
+            }
             print(f"{name} reply FAILED: {exc}", file=sys.stderr)
-    return posted
+    return results
 
 
 if __name__ == "__main__":
-    main(sys.argv)
+    results = main(sys.argv)
+    print(json.dumps(results, ensure_ascii=False))
+    sys.exit(exit_code(results))

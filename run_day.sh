@@ -107,7 +107,8 @@ echo
 if [ "$published" = 0 ]; then
     printf '\033[32mpublished. Mark the day in the README table.\033[0m\n'
 else
-    printf '\033[33mpublish_today.py reported a failure. Read publish.log.\033[0m\n'
+    printf '\033[33mpublishing incomplete (possibly partial). Read platform results and post IDs in publish.log.\033[0m\n'
     echo "Instagram can answer 403 and post anyway, so check before retrying:"
     echo "  $PY -c \"import os,post; post.load_env(); ig=os.environ['IG_USER_ID']; print(post.call(f'{post.GRAPH}/{ig}/media',{'fields':'id,timestamp','limit':'3','access_token':os.environ['PAGE_TOKEN']},'GET'))\""
 fi
+exit "$published"

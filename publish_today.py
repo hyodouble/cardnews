@@ -45,6 +45,15 @@ def slide_paths(date):
     return sorted(glob.glob(f"img/{date}/*.jpg") or glob.glob(f"img/{date}/*.png"))
 
 
+def valid_slides(day, paths):
+    if day.get("format") == "single image greeting":
+        return not day.get("slides") and len(paths) == 1
+    slides = day.get("slides", [])
+    return (len(slides) == SLIDES and len(paths) == SLIDES
+            and [os.path.splitext(os.path.basename(p))[0] for p in paths]
+            == [f"{i:02}" for i in range(1, SLIDES + 1)])
+
+
 def main(argv):
     os.chdir(os.path.dirname(os.path.abspath(__file__)))
     date = argv[1] if len(argv) > 1 else datetime.date.today().isoformat()
@@ -60,8 +69,8 @@ def main(argv):
     # A greeting day is one image; a carousel day is ten. Anything in between is
     # a half-rendered day and must not go up.
     paths = slide_paths(date)
-    if len(paths) not in (1, SLIDES):
-        log(f"{date}: img/{date} has {len(paths)} images, needs 1 or {SLIDES}")
+    if not valid_slides(day, paths):
+        log(f"{date}: images do not match content; needs ordered 01–10 slides or an explicit single image greeting")
         return 1
 
     caption = day["caption"] + "\n\n" + " ".join(day["hashtags"])
@@ -72,7 +81,7 @@ def main(argv):
 
     log(f"{date}: publishing {day['title']}")
     try:
-        posted = post.main(argv, [alt_text(s) for s in day.get("slides", [])],
+        results = post.main(argv, [alt_text(s) for s in day.get("slides", [])],
                            topic=day.get("threads_topic", "Korea"))
     except SystemExit as exc:  # post.py exits on unreachable images
         log(f"{date}: post.py stopped -- {exc}")
@@ -80,11 +89,10 @@ def main(argv):
     except Exception as exc:
         log(f"{date}: FAILED -- {exc}")
         return 1
-    if not posted:
-        log(f"{date}: FAILED -- every platform refused, nothing went up")
-        return 1
-    log(f"{date}: done")
-    return 0
+    code = post.exit_code(results)
+    log(f"{date}: {'done' if code == 0 else 'incomplete; check before retrying'} -- "
+        + json.dumps(results, ensure_ascii=False))
+    return code
 
 
 if __name__ == "__main__":

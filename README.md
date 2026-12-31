@@ -90,6 +90,18 @@ python publish_today.py                # today
 python publish_today.py 2026-09-06     # a specific day
 ```
 
+The content must contain ten slides and images named `01` through `10`, in
+order. Only content marked `"format": "single image greeting"` may publish a
+single image. An incomplete render stops before any publish call.
+
+`publish.log` records each platform's status (`success`, `failed`,
+`unconfigured`, or `uncertain`), confirmed post IDs, and separate comment
+results. Exit code `0` means all requested posts and comments completed;
+`2` means at least one post succeeded but the run is incomplete; `1` means no
+post was confirmed or validation failed. Both day scripts preserve this code.
+Check each platform before retrying an incomplete run: a lost publish response
+can still mean the post is live. The scripts do not automatically retry posts.
+
 **Publishing is manual.** There was a daily 08:00 Windows task; it was removed on
 2026-09-04 so that the day's post is a decision rather than a default -- the
 morning a carousel went viral, the next one was already firing on its own. The

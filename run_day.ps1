@@ -104,8 +104,9 @@ Write-Host ""
 if ($published -eq 0) {
     Write-Host "published. Mark the day in the README table." -ForegroundColor Green
 } else {
-    Write-Host "publish_today.py reported a failure. Read publish.log." -ForegroundColor Yellow
+    Write-Host "Publishing incomplete (possibly partial). Read platform results and post IDs in publish.log." -ForegroundColor Yellow
     Write-Host "Instagram can answer 403 and post anyway, so check before retrying:"
     Write-Host "  python -c ""import os,post; post.load_env(); ig=os.environ['IG_USER_ID']; print(post.call(f'{post.GRAPH}/{ig}/media',{'fields':'id,timestamp','limit':'3','access_token':os.environ['PAGE_TOKEN']},'GET'))"""
 }
 Write-Host "Facebook's first comment does not go up through the API. Paste the 'reply' from $content by hand."
+exit $published
