@@ -367,6 +367,7 @@ python -c "import os,post; post.load_env(); ig=os.environ['IG_USER_ID']; print(p
 | 2026-12-28 (월) | Newlyweds who put off registering their marriage: home loan limits, no right to inherit | published via API to Instagram and Threads on 2026-12-28; Instagram and Threads first comments went up |
 | 2026-12-29 (화) | Giving up a year to retake the college entrance exam | published via API to Instagram and Threads on 2026-12-29; Instagram and Threads first comments went up (Instagram on the second try after media upload error 2207032) |
 | 2026-12-30 (수) | Moving costs more on the days the wandering ghost is away (son eomneun nal) | published via API to Instagram and Threads on 2026-12-30; Instagram and Threads first comments went up |
+| 2026-12-31 (목) | Everyone reaches drinking age on the same day, January 1 | published via API to Instagram and Threads on 2026-12-31; Instagram and Threads first comments went up |
 
 ## License
 
