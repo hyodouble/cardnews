@@ -381,6 +381,7 @@ python -c "import os,post; post.load_env(); ig=os.environ['IG_USER_ID']; print(p
 | 2026-12-30 (수) | Moving costs more on the days the wandering ghost is away (son eomneun nal) | published via API to Instagram and Threads on 2026-12-30; Instagram and Threads first comments went up |
 | 2026-12-31 (목) | Everyone reaches drinking age on the same day, January 1 | published via API to Instagram and Threads on 2026-12-31; Instagram and Threads first comments went up |
 | 2027-01-01 (금) | New Year greeting: a red sheep in hanbok at the first sunrise (single image) | published via API to Instagram and Threads on 2027-01-01; Instagram and Threads first comments went up |
+| 2027-01-02 (토) | The divorce waiting period: one month, or three with a minor child | published via API to Instagram and Threads on 2027-01-02; Instagram and Threads first comments went up |
 
 ## License
 
